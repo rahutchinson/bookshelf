@@ -503,6 +503,13 @@
   "publisher": "Casemate Publishers & Book Distributors, LLC",
   "src": "openlibrary"
  },
+ "isbn:9781631498770": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 224,
+  "publisher": "Liveright",
+  "src": "openlibrary"
+ },
  "isbn:9781645060895": {
   "fetched": "2026-12-06",
   "publisher": "pyr",

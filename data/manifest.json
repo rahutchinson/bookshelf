@@ -1107,5 +1107,17 @@
   "spine_hash": "ecfafeff605847fc3727b7585da429e21885fbfa",
   "spine_src": "gen",
   "spine_w": 104
+ },
+ "kfafcb23d6a": {
+  "added": "2026-12-06",
+  "color": "#eae7e0",
+  "cover_ar": 0.662,
+  "cover_sha1": "21ff97c707d5a1d8e39ca0049173dcb6a329b5f7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10302909-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#020202",
+  "spine_hash": "283e09a7bc308be1b7b76cd9f229a23b287f3eb4",
+  "spine_src": "gen",
+  "spine_w": 71
  }
 }
