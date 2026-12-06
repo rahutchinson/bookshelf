@@ -1044,6 +1044,22 @@
    "isbn": "9780813595832",
    "link": "https://openlibrary.org/isbn/9780813595832",
    "cover_url": "https://covers.openlibrary.org/b/id/8810436-L.jpg"
+  },
+  {
+   "title": "Reasons to Stay Alive",
+   "authors": [
+    "Matt Haig"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781782116820",
+   "link": "https://openlibrary.org/isbn/9781782116820",
+   "cover_url": "https://covers.openlibrary.org/b/id/12784013-L.jpg"
   }
  ]
 }
