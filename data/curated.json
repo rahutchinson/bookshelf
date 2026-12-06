@@ -1093,6 +1093,22 @@
    "isbn": "9780140255263",
    "link": "https://openlibrary.org/isbn/9780140255263",
    "cover_url": "https://covers.openlibrary.org/b/id/99355-L.jpg"
+  },
+  {
+   "title": "Meditations",
+   "authors": [
+    "Marcus Aurelius"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780486298238",
+   "link": "https://openlibrary.org/isbn/9780486298238",
+   "cover_url": "https://covers.openlibrary.org/b/id/312285-L.jpg"
   }
  ]
 }
