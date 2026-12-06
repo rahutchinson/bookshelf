@@ -344,6 +344,13 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "isbn:9780691204529": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 296,
+  "publisher": "Princeton University Press",
+  "src": "openlibrary"
+ },
  "isbn:9780735214507": {
   "binding": "paperback",
   "fetched": "2026-12-06",

@@ -568,6 +568,18 @@
   "spine_src": "gen",
   "spine_w": 71
  },
+ "k5024f1ab0e": {
+  "added": "2026-12-06",
+  "color": "#bf4434",
+  "cover_ar": 0.644,
+  "cover_sha1": "7a49d4f149fbcb7309ea88aa0c7011a7ddb08aaa",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10304662-L.jpg",
+  "spine_bg": "#e97a75",
+  "spine_fg": "#ffffff",
+  "spine_hash": "39e31535fe00afc77acbb4b65aa7aab8496d7fce",
+  "spine_src": "gen",
+  "spine_w": 87
+ },
  "k60b8d83acb": {
   "added": "2026-12-06",
   "color": "#614b37",
