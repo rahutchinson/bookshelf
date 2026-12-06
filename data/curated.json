@@ -966,6 +966,22 @@
    "isbn": "9780804172721",
    "link": "https://openlibrary.org/isbn/9780804172721",
    "cover_url": "https://covers.openlibrary.org/b/id/12723878-L.jpg"
+  },
+  {
+   "title": "Monk and Robot",
+   "authors": [
+    "Becky Chambers BS.MEd."
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781250386335",
+   "link": "https://openlibrary.org/isbn/9781250386335",
+   "cover_url": "https://covers.openlibrary.org/b/id/15033460-L.jpg"
   }
  ]
 }
