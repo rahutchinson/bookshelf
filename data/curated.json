@@ -1076,6 +1076,23 @@
    "isbn": "9781786892690",
    "link": "https://openlibrary.org/isbn/9781786892690",
    "cover_url": "https://covers.openlibrary.org/b/id/8797940-L.jpg"
+  },
+  {
+   "title": "Why We Do What We Do",
+   "authors": [
+    "Edward L. Deci",
+    "Richard Flaste"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780140255263",
+   "link": "https://openlibrary.org/isbn/9780140255263",
+   "cover_url": "https://covers.openlibrary.org/b/id/99355-L.jpg"
   }
  ]
 }
