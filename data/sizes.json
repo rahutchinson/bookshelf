@@ -285,6 +285,12 @@
   "t_cm": 2.03,
   "w_cm": 13.0
  },
+ "isbn:9780140255263": {
+  "fetched": "2026-12-06",
+  "pages": 240,
+  "publisher": "Penguin (Non-Classics)",
+  "src": "openlibrary"
+ },
  "isbn:9780241756409": {
   "fetched": "2026-12-06",
   "h_cm": 18.0,
