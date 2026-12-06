@@ -785,15 +785,14 @@
    "rating": 4,
    "note": "",
    "genre": "Sci-Fi",
-   "isbn": "",
+   "isbn": "9780063382930",
    "link": "",
-   "cover_url": "https://m.media-amazon.com/images/I/91v+uOTqnzL._SY466_.jpg"
+   "cover_url": "https://covers.openlibrary.org/b/id/15150067-L.jpg"
   },
   {
    "title": "Suspicion",
    "authors": [
-    "Seicho Matsumoto",
-    "Jesse Kirkwood"
+    "Seicho Matsumoto"
    ],
    "formats": [
     "physical"
@@ -807,7 +806,7 @@
    "cover_url": "https://covers.openlibrary.org/b/id/15110658-L.jpg"
   },
   {
-   "title": "How To Live Safely In A Science Fictional Universe A Novel",
+   "title": "How to Live Safely in a Science Fictional Universe",
    "authors": [
     "Charles Yu"
    ],
@@ -825,7 +824,7 @@
   {
    "title": "Finder",
    "authors": [
-    "Suzzanne Palmer"
+    "Suzanne Palmer"
    ],
    "formats": [
     "physical"
@@ -836,7 +835,7 @@
    "genre": "",
    "isbn": "9780756421069",
    "link": "",
-   "cover_url": ""
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0756421063.01.LZZZZZZZ.jpg"
   },
   {
    "title": "Masters of Doom",
@@ -903,10 +902,9 @@
    "cover_url": "https://covers.openlibrary.org/b/id/10665174-L.jpg"
   },
   {
-   "title": "Just Visiting This Planet, Revised and Updated for the Twenty-First Century",
+   "title": "Just Visiting This Planet",
    "authors": [
-    "Neil deGrasse Tyson",
-    "Stephen J. Tyson"
+    "Neil deGrasse Tyson"
    ],
    "formats": [
     "physical"
@@ -917,7 +915,7 @@
    "genre": "",
    "isbn": "9781665019811",
    "link": "https://openlibrary.org/isbn/9781665019811",
-   "cover_url": ""
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1665019816.01.LZZZZZZZ.jpg"
   },
   {
    "title": "Womb",
@@ -933,12 +931,12 @@
    "genre": "",
    "isbn": "9780063157637",
    "link": "https://openlibrary.org/isbn/9780063157637",
-   "cover_url": ""
+   "cover_url": "https://covers.openlibrary.org/b/id/13300991-L.jpg"
   },
   {
    "title": "Love Triangle",
    "authors": [
-    "Matt Patker"
+    "Matt Parker"
    ],
    "formats": [
     "physical"
@@ -949,7 +947,7 @@
    "genre": "",
    "isbn": "9780593418116",
    "link": "",
-   "cover_url": ""
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0593418115.01.LZZZZZZZ.jpg"
   },
   {
    "title": "The Body",
@@ -970,7 +968,7 @@
   {
    "title": "Monk and Robot",
    "authors": [
-    "Becky Chambers BS.MEd."
+    "Becky Chambers"
    ],
    "formats": [
     "physical"
@@ -984,7 +982,7 @@
    "cover_url": "https://covers.openlibrary.org/b/id/15033460-L.jpg"
   },
   {
-   "title": "Ode to the half-broken",
+   "title": "Ode to the Half-Broken",
    "authors": [
     "Suzanne Palmer"
    ],
@@ -997,12 +995,12 @@
    "genre": "",
    "isbn": "9780756419585",
    "link": "",
-   "cover_url": ""
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0756419581.01.LZZZZZZZ.jpg"
   },
   {
    "title": "Dark Diamond",
    "authors": [
-    "Neal L. Asher"
+    "Neal Asher"
    ],
    "formats": [
     "physical"
@@ -1014,22 +1012,6 @@
    "isbn": "9781645060895",
    "link": "https://openlibrary.org/isbn/9781645060895",
    "cover_url": "https://covers.openlibrary.org/b/id/14860191-L.jpg"
-  },
-  {
-   "title": "The Dispossessed [50th Anniversary Edition]",
-   "authors": [
-    "Ursula K. Le Guin"
-   ],
-   "formats": [
-    "physical"
-   ],
-   "status": "unread",
-   "rating": 0,
-   "note": "",
-   "genre": "",
-   "isbn": "9780063382930",
-   "link": "https://openlibrary.org/isbn/9780063382930",
-   "cover_url": "https://covers.openlibrary.org/b/id/15150067-L.jpg"
   }
  ]
 }
