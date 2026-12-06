@@ -363,6 +363,11 @@
   "t_cm": 3.05,
   "w_cm": 16.3
  },
+ "isbn:9781645060895": {
+  "fetched": "2026-12-06",
+  "publisher": "pyr",
+  "src": "openlibrary"
+ },
  "isbn:9781665019811": {
   "fetched": "2026-12-06",
   "pages": 344,
