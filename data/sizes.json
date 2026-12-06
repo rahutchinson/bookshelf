@@ -270,6 +270,16 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "isbn:9780060894085": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "h_cm": 24.1,
+  "pages": 344,
+  "publisher": "Harper Perennial",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 3.05,
+  "w_cm": 16.8
+ },
  "isbn:9780063157637": {
   "fetched": "2026-12-06",
   "publisher": "HarperCollins Publishers",
