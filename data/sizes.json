@@ -270,6 +270,11 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "isbn:9780063157637": {
+  "fetched": "2026-12-06",
+  "publisher": "HarperCollins Publishers",
+  "src": "openlibrary"
+ },
  "isbn:9780241756409": {
   "fetched": "2026-12-06",
   "h_cm": 18.0,

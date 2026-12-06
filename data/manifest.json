@@ -775,5 +775,13 @@
   "spine_hash": "1593b8a84b2d33d8a236e3bef226e2a3e2695da8",
   "spine_src": "gen",
   "spine_w": 81
+ },
+ "kf717df34a3": {
+  "added": "2026-12-06",
+  "spine_bg": "#3a3c46",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "c4c188711298468282b13f701229e2270cf5f666",
+  "spine_src": "gen",
+  "spine_w": 104
  }
 }
