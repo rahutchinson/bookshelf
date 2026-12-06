@@ -167,12 +167,21 @@ select.mini { display: none; }
 }
 .bk.face:hover .sp, .bk.face:focus-visible .sp { transform: translateY(calc(-.3 * var(--cm))); }
 
-.obj { /* a stoneware vase: the one thing on the shelves that is not a book */
-  flex: none; width: calc(7.6 * var(--cm)); height: calc(12.6 * var(--cm)); margin-left: calc(1.6 * var(--cm));
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 126'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%2356676a'/%3E%3Cstop offset='.26' stop-color='%23b4c4c1'/%3E%3Cstop offset='.48' stop-color='%238a9d9c'/%3E%3Cstop offset='1' stop-color='%2338464a'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%237d6347'/%3E%3Cstop offset='.26' stop-color='%23d6bd97'/%3E%3Cstop offset='.5' stop-color='%23b3976f'/%3E%3Cstop offset='1' stop-color='%235b452e'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='0' x2='0' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff' stop-opacity='.1'/%3E%3Cstop offset='.35' stop-color='%23000' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23000' stop-opacity='.3'/%3E%3C/linearGradient%3E%3CclipPath id='p'%3E%3Cpath d='M28 3h20v15c0 13 24 22 24 58 0 27-10 43-18 48H22C14 119 4 103 4 76 4 40 28 31 28 18z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url%28%23p%29'%3E%3Crect width='76' height='126' fill='url%28%23a%29'/%3E%3Cpath d='M0 84c14 5 24-3 38 1s24 4 38-1v42H0z' fill='url%28%23b%29'/%3E%3Crect width='76' height='126' fill='url%28%23c%29'/%3E%3C/g%3E%3Cellipse cx='38' cy='3.6' rx='10' ry='2.4' fill='%23232b2d'/%3E%3Cpath d='M28 3.6a10 2.4 0 0 1 20 0' fill='none' stroke='%23cfdcd9' stroke-width='.8' opacity='.7'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+/* Ryan's LEGO: GM cars and Star Wars models, drawn to real size (knicks/*.svg) */
+.knicks { flex: none; display: flex; align-items: flex-end; gap: calc(.9 * var(--cm)); padding: 0 calc(.3 * var(--cm)); }
+.knick {
+  flex: none; width: calc(var(--kw) * var(--cm)); height: calc(var(--kh) * var(--cm));
+  background: center bottom / 100% 100% no-repeat; filter: drop-shadow(0 calc(.15 * var(--cm)) calc(.2 * var(--cm)) rgba(0,0,0,.25));
 }
+.k-corvette { background-image: url("knicks/corvette.svg"); }
+.k-camaro { background-image: url("knicks/camaro.svg"); }
+.k-hummer { background-image: url("knicks/hummer.svg"); }
+.k-xwing { background-image: url("knicks/xwing.svg"); }
+.k-tie { background-image: url("knicks/tie.svg"); }
+.k-astromech { background-image: url("knicks/astromech.svg"); }
+.k-trooper { background-image: url("knicks/trooper.svg"); }
 .stack { position: relative; }
-.stack .obj { position: absolute; margin: 0; left: calc(var(--ox) * var(--cm)); bottom: calc(var(--oy) * var(--cm)); }
+.stack .knick.on-pile { position: absolute; left: calc(var(--ox) * var(--cm)); bottom: calc(var(--oy) * var(--cm)); }
 
 .end { /* metal bookend, flush against the last book */
   flex: none; position: relative; width: calc(1.2 * var(--cm)); height: calc(13 * var(--cm));

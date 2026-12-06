@@ -80,7 +80,22 @@ const STACK_N = 3;       // books in a pile
 const TALL = 27;         // cm: taller books lie flat when there is room, so they do not set the shelf height
 const END_W = 3.5;       // bookend: 1.2 cm upright + 2.2 cm foot
 const FACE_GAP = 1.4;
-const OBJ_W = 7.6;       // the vase
+// Ryan's LEGO on the shelves: General Motors cars and Star Wars models, at real size (cm)
+const KNICK = {
+  corvette:  { name: "LEGO Chevrolet Corvette", w: 16, h: 4.6 },
+  camaro:    { name: "LEGO Chevrolet Camaro", w: 15, h: 4.8 },
+  hummer:    { name: "LEGO GMC Hummer EV", w: 15, h: 7 },
+  xwing:     { name: "LEGO X-wing", w: 11, h: 8.6 },
+  tie:       { name: "LEGO TIE fighter", w: 9.6, h: 9 },
+  astromech: { name: "LEGO astromech droid", w: 4.6, h: 7.4 },
+  trooper:   { name: "LEGO stormtrooper minifigure", w: 2.2, h: 4.4 },
+};
+const KGAP = 0.9;                                    // cm between models
+const SETS = [["corvette", "trooper"], ["xwing", "astromech"], ["camaro", "trooper"], ["tie"], ["hummer", "astromech"]];
+const CARS = ["corvette", "camaro", "hummer"];
+const setW = (ids) => ids.reduce((a, id) => a + KNICK[id].w + KGAP, 0) + 0.6;
+// as much of a set as fits in `room` cm (models are dropped from the end of the set)
+const fitSet = (ids, room) => { const out = ids.slice(); while (out.length && setW(out) > room) out.pop(); return out; };
 const HEAD = 3.2;        // cm of air above the tallest book
 
 // Split items into N contiguous shelves. `cost(r, i, j)` is the length of
@@ -143,6 +158,11 @@ function plan(list, W, usableMax, box, pad = 0) {
   // lvl 2: every device, plus room kept for a lean or a bookend where one is wanted;
   // 1: the devices without that room; 0: books only (a too-tall book still lies flat)
   let N = 1, lvl = 2;
+  // the LEGO for shelf r, sized to the shelf: a full set on long shelves, one model on medium, a figure on short
+  const setFor = (r) => {
+    const set = SETS[r % SETS.length];
+    return kMax >= 70 ? set : kMax >= 48 ? set.slice(0, 1) : [set.length > 1 ? set[1] : "trooper"];
+  };
   const shape = (r, i, j) => {
     const last = r === N - 1;
     let end = j, face = -1, pop = 0, pileLen = 0, faceW = 0, spare = 0, lean = null;
@@ -162,10 +182,10 @@ function plan(list, W, usableMax, box, pad = 0) {
       } else if (face < 0) spare = END_W;        // room for a bookend
     } else if (lvl && roomy && N >= 5 && r % 3 === 1 && j - i >= 8 + STACK_N && similar(STACK_N)) {
       pop = STACK_N; pileLen = similar(STACK_N) + 0.6; end -= pop;
-    } else if (r % 3 === 0 && r <= 6 && j - i > 3) {  // room for the end book to lean on the side wall
+    } else if (r % 3 === 1 && r <= 6 && j - i > 3) {  // room for the end book to lean on the side wall
       lean = r % 2 ? "left" : "right";
       spare = 0.1 * items[lean === "left" ? i : j - 1].h;
-    }
+    } else spare = setW(setFor(r));               // room for some LEGO
     const solid = pre[end] - pre[i] + (pileLen ? pileLen + 0.3 : 0) + faceW;
     return { end, face, pop, pileLen, lean, solid, used: solid + (lvl === 2 ? spare : 0) };
   };
@@ -180,7 +200,15 @@ function plan(list, W, usableMax, box, pad = 0) {
     return null;
   };
   if (box) {                           // the case is given: as few of its shelves as hold the books, evenly full
-    for (N = clamp(Math.ceil(total / kMax), 1, Math.max(n, 1)); ; N++) {
+    const N0 = clamp(Math.ceil(total / kMax), 1, Math.max(n, 1));
+    // one more shelf is worth it to keep the LEGO and the other touches
+    for (N = N0; N <= Math.min(N0 + (W < 900 ? 2 : 1), n) && !cuts; N++) {
+      lvl = 2;
+      const got = partition(n, N, (r, i, j) => shape(r, i, j).used, pre, kMax - 0.25);
+      if (got) cuts = got.cuts;
+    }
+    if (cuts) N--;
+    else for (N = N0; ; N++) {
       const got = fit();
       if (got) { cuts = got.cuts; break; }
       if (N >= n) { cuts = Array.from({ length: n + 1 }, (_, i) => i); N = n; break; }
@@ -206,7 +234,8 @@ function plan(list, W, usableMax, box, pad = 0) {
   const rows = [];
   for (let r = 0; r < N; r++) {
     const i = cuts[r], j = cuts[r + 1], sh = shape(r, i, j);
-    const row = { up: items.slice(i, sh.end), stack: null, face: sh.face < 0 ? null : items[sh.face], want: sh.lean, lean: null, end: false };
+    const row = { up: items.slice(i, sh.end), stack: null, face: sh.face < 0 ? null : items[sh.face], want: sh.lean, lean: null, end: false,
+      kset: r < N - 1 && !sh.lean && !sh.pileLen ? setFor(r) : null };
     if (sh.pileLen) {
       row.stack = items.slice(sh.end, sh.end + sh.pop).concat(r === N - 1 ? big : []).sort((a, b) => b.h - a.h || b.t - a.t);
     }
@@ -223,12 +252,34 @@ function plan(list, W, usableMax, box, pad = 0) {
 
   // spend each shelf's leftover on purpose
   let leans = 0;
+  // LEGO for a shelf with `room` cm free: no model twice in the case, and fill most of the gap
+  const usedK = new Set();
+  let usedCar = false;
+  const pickSet = (room, ri) => {
+    const all = [...SETS, ...Object.keys(KNICK).map((id) => [id])];
+    const isCar = (ids) => ids.some((id) => CARS.includes(id));
+    const wantCar = ri % 2 === 0 || !usedCar;          // GM car and Star Wars shelves take turns
+    const order = all.map((_, i) => all[(i + ri * 3) % all.length])
+      .sort((a, b) => (isCar(b) === wantCar) - (isCar(a) === wantCar));
+    const fresh = order.filter((ids) => ids.every((id) => !usedK.has(id)) && setW(ids) <= room);
+    const fits = fresh.length ? fresh : order.filter((ids) => setW(ids) <= room);
+    if (!fits.length) return null;
+    return fits.find((ids) => setW(ids) >= room * 0.55) || fits.reduce((a, b) => (setW(b) > setW(a) ? b : a));
+  };
   const finish = (row, ri) => {
     const n = row.up.length;
     if (row.gap === undefined) {
       const extra = Math.min(row.left / Math.max(n, 1), 0.06); // a hair more air between books
       row.gap = GAP + extra;
       row.left -= extra * n;
+    }
+    if (row.kset && !row.knicks) {                 // LEGO first, where this shelf was meant to hold some
+      const ks = pickSet(row.left, ri);
+      if (ks) {
+        row.knicks = ks; row.kside = ri % 2 ? "left" : "right"; row.left -= setW(ks);
+        ks.forEach((id) => { usedK.add(id); if (CARS.includes(id)) usedCar = true; });
+        return;
+      }
     }
     if (row.stack || row.face || !n || row.lean || row.end) return;
     const side = row.want || (leans % 2 ? "left" : "right");
@@ -245,18 +296,44 @@ function plan(list, W, usableMax, box, pad = 0) {
   rows.forEach(finish);
   // one object: on the free end of an oversize book at the bottom of a pile, or in the space left on the last shelf
   const lastRow = rows[rows.length - 1];
-  const pileRow = rows.find((row) => row.stack && row.stack.length > 1 && row.stack[0].h - row.stack[1].h >= OBJ_W + 2.4);
-  if (pileRow) pileRow.obj = { x: pileRow.stack[1].h + 0.5 + (pileRow.stack[0].h - pileRow.stack[1].h - OBJ_W) * 0.55, y: pileRow.stack[0].t };
-  else if (wide && rows.length > 1 && lastRow.left - (lastRow.end ? END_W : 0) >= OBJ_W + 2.5) lastRow.obj = { x: 0, y: 0 };
+  // a figure stands on the pile; a GM car parks in the room left on the last shelf
+  const pileRow = rows.find((row) => row.stack && row.stack.length);
+  if (pileRow) {
+    const top = pileRow.stack.reduce((a, it) => a + it.t, 0), len = pileRow.stack[pileRow.stack.length - 1].h;
+    const fig = ["astromech", "trooper"].sort((a, b) => usedK.has(a) - usedK.has(b)).find((id) => KNICK[id].w + 1 <= len);
+    if (fig) pileRow.obj = { ids: [fig], x: Math.max(0.4, len * 0.62 - KNICK[fig].w / 2), y: top };
+  }
+  const room = lastRow.left - (lastRow.end ? END_W : 0);
+  const car = [...CARS.filter((id) => !usedK.has(id)), ...CARS].map((id) => [id]).find((ids) => setW(ids) + 0.4 <= room);
+  if (rows.length > 1 && car) { lastRow.car = car; lastRow.left -= setW(car); }
 
   rows.forEach((row) => {
     const pileH = row.stack ? row.stack.reduce((a, it) => a + it.t, 0) : 0;
     const tallest = Math.max(pileH, row.face ? row.face.h : 0, ...row.up.map((it) => it.h));
     row.bayh = Math.max(upH + HEAD, tallest + 2);   // every shelf the same height unless a giant has to stand
     row.sig = [row.up, row.stack || [], row.face ? [row.face] : []].map((l) => l.map((it) => it.b.id).join(",")).join("|") +
-      "|" + (row.end ? "e" : "") + (row.obj ? "o" + row.obj.x.toFixed(1) + "," + row.obj.y.toFixed(1) : "");
+      "|" + (row.end ? "e" : "") + (row.obj ? "o" + row.obj.ids + row.obj.x.toFixed(1) + "," + row.obj.y.toFixed(1) : "") +
+      "|" + (row.knicks || []).join(",") + (row.kside || "") + "|" + (row.car || []).join(",");
   });
   return { K, S, rows, fw: box.fw };
+}
+
+function knickEl(id) {
+  const k = KNICK[id];
+  const el = document.createElement("div");
+  el.className = "knick k-" + id;
+  el.title = k.name;
+  el.setAttribute("role", "img");
+  el.setAttribute("aria-label", k.name);
+  el.style.setProperty("--kw", k.w);
+  el.style.setProperty("--kh", k.h);
+  return el;
+}
+function knickGroup(ids) {
+  const g = document.createElement("div");
+  g.className = "knicks";
+  for (const id of ids) g.append(knickEl(id));
+  return g;
 }
 
 // The case for a window width: planned once from the whole library, whatever is filtered or sorted.
@@ -336,16 +413,20 @@ function renderShelves(list) {
         for (const it of row.stack) s.append(bookEl(it.b));
         r.append(s);
       }
-      const vase = () => {
-        const o = Object.assign(document.createElement("div"), { className: "obj" });
+      if (row.obj) {                                   // figure on top of the pile
+        const o = knickEl(row.obj.ids[0]);
+        o.classList.add("on-pile");
         o.style.setProperty("--ox", row.obj.x.toFixed(2));
         o.style.setProperty("--oy", row.obj.y.toFixed(2));
-        return o;
-      };
-      if (row.obj && row.obj.y) r.lastChild.append(vase());
+        r.lastChild.append(o);
+      }
       if (row.face) r.append(bookEl(row.face.b));
+      if (row.knicks) {
+        const g = knickGroup(row.knicks);
+        if (row.kside === "left") r.prepend(g); else r.append(g);
+      }
       if (row.end) r.append(Object.assign(document.createElement("div"), { className: "end" }));
-      if (row.obj && !row.obj.y) r.append(vase());
+      if (row.car) r.append(knickGroup(row.car));
       bay.append(r);
       const plank = document.createElement("div"); plank.className = "plank";
       frag.append(bay, plank);
