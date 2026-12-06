@@ -1350,6 +1350,22 @@
    "isbn": "9780465023943",
    "link": "https://openlibrary.org/isbn/9780465023943",
    "cover_url": "https://covers.openlibrary.org/b/id/298532-L.jpg"
+  },
+  {
+   "title": "Feynman's Rainbow",
+   "authors": [
+    "Leonard Mlodinow"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780307946492",
+   "link": "https://openlibrary.org/isbn/9780307946492",
+   "cover_url": "https://covers.openlibrary.org/b/id/288490-L.jpg"
   }
  ]
 }
