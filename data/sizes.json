@@ -410,6 +410,13 @@
   "t_cm": 2.29,
   "w_cm": 20.1
  },
+ "isbn:9780997316001": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 180,
+  "publisher": "Code Energy LLC",
+  "src": "openlibrary"
+ },
  "isbn:9781250357465": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
