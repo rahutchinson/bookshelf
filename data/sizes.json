@@ -135,6 +135,12 @@
   "publisher": "Tor.com",
   "src": "openlibrary"
  },
+ "isbn:076539409X": {
+  "fetched": "2026-12-06",
+  "pages": 400,
+  "publisher": "Tor Books",
+  "src": "openlibrary"
+ },
  "isbn:1250757983": {
   "binding": "paperback",
   "fetched": "2026-12-06",
@@ -161,6 +167,13 @@
   "fetched": "2026-12-06",
   "pages": 244,
   "publisher": "Flatiron Books: An Oprah Book",
+  "src": "openlibrary"
+ },
+ "isbn:1416555439": {
+  "binding": "mass",
+  "fetched": "2026-12-06",
+  "pages": 464,
+  "publisher": "Baen",
   "src": "openlibrary"
  },
  "isbn:1449373321": {

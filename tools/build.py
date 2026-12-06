@@ -42,7 +42,7 @@ import sizes  # noqa: E402
 import spinegen  # noqa: E402
 
 COVER_MAX = (360, 540)
-PHOTO_VERSION = "3"    # bump to re-process every spine photo
+PHOTO_VERSION = "4"    # bump to re-process every spine photo
 PHOTO_KEEP = 2000      # px on the long side kept of an original in photo-spines/
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
 MANUAL_KEYS = ("h_cm", "w_cm", "t_cm", "pages", "binding", "trim")
@@ -194,6 +194,7 @@ def curated_books(path):
             "added": "",
             "isbn": b.get("isbn", ""),
             "link": b.get("link", ""),
+            "aliases": b.get("old_ids") or [],     # ids this book had before a rename: old links keep working
             "_cover_url": b.get("cover_url") or None,
             "_manual": {k: b[k] for k in MANUAL_KEYS if b.get(k)},
             "_spine": b.get("spine") or {},
@@ -242,8 +243,16 @@ def merge(cal, cur):
         matched += 1
         b["series"] = b["series"] or c["series"]
         b["formats"] = sorted(set(b["formats"]) | set(c["formats"]))
-        for f in ("note", "link", "isbn"):
+        for f in ("note", "link"):
             b[f] = b[f] or c[f]
+        # the shelf draws the paper copy: its ISBN decides the size, the ebook's is kept aside
+        if c["isbn"] and b["isbn"] != c["isbn"] and set(c["formats"]) & {"physical"}:
+            if b["isbn"]:
+                b["ebook_isbn"] = b["isbn"]
+            b["isbn"] = c["isbn"]
+        else:
+            b["isbn"] = b["isbn"] or c["isbn"]
+        b["aliases"] = c["aliases"]
         if c["status"] != "unread":
             b["status"] = c["status"]
         b["rating"] = c["rating"] or b["rating"]
@@ -271,12 +280,43 @@ def write_json(path, obj, pretty=True):
     os.replace(tmp, path)
 
 
+def book_keys(b):
+    """The names a book goes by in the keyed tables, weakest first: ISBN, title slug, id."""
+    return [k for k in (sizes.norm_isbn(b.get("isbn")), sizes.slug(sizes.spine_title(b["title"])), b["id"]) if k]
+
+
 def keyed(table, b):
-    """An entry of an id/slug/ISBN-keyed table for this book, or {}."""
-    for k in (b["id"], sizes.slug(sizes.spine_title(b["title"])), sizes.norm_isbn(b.get("isbn"))):
-        if k and isinstance(table.get(k), dict):
-            return table[k]
-    return {}
+    """This book's entry in an id/slug/ISBN-keyed table. Every matching entry
+    counts: field by field the id beats the slug, which beats the ISBN, so
+    adding one measurement under another key never drops the rest."""
+    out = {}
+    for k in book_keys(b):
+        e = table.get(k)
+        if not isinstance(e, dict):
+            continue
+        for f, v in e.items():
+            out[f] = {**out[f], **v} if isinstance(v, dict) and isinstance(out.get(f), dict) else v
+    return out
+
+
+def manual_size(overrides, b, own):
+    """Size fields set by hand for this book, with where each one came from:
+    an overrides entry's own "source" (default: Ryan's measurement) covers only
+    the fields in that entry; fields in curated.json are always measurements."""
+    out, src = {}, {}
+    for e in [overrides.get(k) for k in book_keys(b)] + [own]:
+        if isinstance(e, dict):
+            for f in MANUAL_KEYS:
+                if e.get(f):
+                    out[f], src[f] = e[f], "manual" if e is own else e.get("source", "manual")
+    return {**out, "sources": src}
+
+
+def warn_unmatched(name, table, books):
+    known = {k.lower() for b in books for k in book_keys(b)}
+    for k, v in table.items():
+        if isinstance(v, dict) and k.lower() not in known:
+            print(f"data/{name}: \"{k}\" matches no book (use the id, ISBN or title slug); it is ignored", file=sys.stderr)
 
 
 def attach_covers(books, covers_dir, manifest, offline, overrides):
@@ -410,10 +450,7 @@ def attach_sizes(books, repo, manifest, photos, overrides, offline, nightly=Fals
         write_json(cache_path, cache)
     for b in books:
         m = manifest[b["id"]]
-        manual = {k: v for k, v in keyed(overrides, b).items() if k in MANUAL_KEYS + ("source",)}
-        own = b.pop("_manual", {})
-        if own:  # fields in curated.json are Ryan's own measurements
-            manual = {**manual, **own, "source": "manual"}
+        manual = manual_size(overrides, b, b.pop("_manual", {}))
         args = (b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)))
         suspect = bool(m.get("cover_suspect"))
         base = sizes.resolve(*args, suspect_cover=suspect)      # the size without any photo
@@ -468,7 +505,7 @@ def attach_spines(books, repo, manifest, photos, overrides, styles):
         if m.get("spine_hash") != digest or not dest.exists() or not m.get("spine_w"):
             if photo:
                 img = spinegen.from_photo(photo, trim, expect)
-                info = {"bg": b["color"] or "#555555", "fg": "#ffffff"}
+                info = {"bg": spinegen.photo_color(img), "fg": "#ffffff"}
                 quality = 86
             else:
                 cover = repo / "covers" / f"{b['id']}.jpg"
@@ -512,6 +549,8 @@ def main():
     books, matched = merge(cal, cur)
     for b in books:
         b.pop("_taken", None)
+        if not b.get("aliases"):
+            b.pop("aliases", None)
 
     manifest = read_json(data / "manifest.json", {})
     seen = set(manifest)
@@ -519,6 +558,8 @@ def main():
     styles = read_json(data / "spine-style.json", {})
     today = date.today().isoformat()
 
+    warn_unmatched("overrides.json", overrides, books)
+    warn_unmatched("spine-style.json", styles, books)
     attach_covers(books, repo / "covers", manifest, a.offline, overrides)
     photos = find_photos(books, repo / "photo-spines")
     attach_sizes(books, repo, manifest, photos, overrides, a.offline, a.nightly)

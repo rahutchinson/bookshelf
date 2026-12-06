@@ -294,7 +294,7 @@ def resolve(b, cover_ar, manual, looked, photo_ar=None, suspect_cover=False):
 
     def pick(field):
         if manual.get(field):
-            src[field] = manual.get("source", "manual")
+            src[field] = (manual.get("sources") or {}).get(field) or manual.get("source", "manual")
             return manual[field]
         if looked.get(field):
             src[field] = "lookup"

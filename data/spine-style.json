@@ -203,10 +203,11 @@
  },
  "k8d3fa1d2dd": {
   "#": "Best Coffee",
-  "font": "light",
-  "fg": "#d29b62",
+  "font": "sans",
+  "fg": "#e3b27c",
   "bg": "#1d494c",
-  "track": 0.06
+  "track": 0.06,
+  "case": "upper"
  },
  "c4": {
   "#": "Discipline Is Destiny",
@@ -231,8 +232,8 @@
  "k0776abcf3b": {
   "#": "Ride of a Lifetime",
   "font": "geo",
-  "fg": "#e2b23f",
-  "bg": "#2a2c33",
+  "fg": "#f3cf68",
+  "bg": "#62656c",
   "accent": "#ffffff",
   "track": 0.14
  },
@@ -278,8 +279,17 @@
   "#": "Death's End",
   "font": "heavy",
   "fg": "#ffffff",
-  "bg": "#b3141a",
-  "accent": "#ffffff"
+  "accent": "#ffffff",
+  "zones": [
+   [
+    0,
+    "#120909"
+   ],
+   [
+    0.7,
+    "#c2161b"
+   ]
+  ]
  },
  "c9": {
   "#": "Dark Forest",
@@ -369,10 +379,10 @@
  },
  "k4b8b55ef66": {
   "#": "Remote Control",
-  "font": "techno",
-  "fg": "#2b3223",
+  "font": "russo",
+  "fg": "#1c2217",
   "bg": "#ccd4c1",
-  "accent": "#2b3223"
+  "accent": "#1c2217"
  },
  "k8659947e9d": {
   "#": "Infomocracy",

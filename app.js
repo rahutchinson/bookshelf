@@ -16,12 +16,16 @@ function rgb(hex) {
   const n = parseInt(hex.slice(1), 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
-function hue(hex) {
+// Sort key for "Color": the spine colour that is drawn. Coloured spines run round the
+// wheel from red; whites, greys and blacks have no hue, so they follow, light to dark.
+function colorKey(hex) {
   const [r, g, b] = rgb(hex).map((v) => v / 255);
-  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
-  if (d < 0.08) return 400 + (1 - mx) * 100; // greys/blacks/whites go to the end
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn, l = (mx + mn) / 2;
+  const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
+  if (d < 0.1 || sat < 0.18 || l < 0.1 || l > 0.93) return 1000 + (1 - l) * 100;
   const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
-  return (h * 60 + 360) % 360;
+  const deg = (h * 60 + 360 + 15) % 360;          // deep reds just below 360 stay with the reds
+  return Math.floor(deg / 24) * 24 + (1 - l) * 23; // bands of one colour, each light to dark
 }
 function textOn(hex) {
   const [r, g, b] = rgb(hex);
@@ -56,7 +60,7 @@ function filtered() {
     author: byAuthor,
     title: (a, b) => noArt(a.title).localeCompare(noArt(b.title)),
     added: (a, b) => (b.added || "").localeCompare(a.added || "") || byAuthor(a, b),
-    color: (a, b) => hue(a.color || a._color) - hue(b.color || b._color),
+    color: (a, b) => colorKey(a._color) - colorKey(b._color) || byAuthor(a, b),
   }[state.sort];
   return list.sort(by);
 }
@@ -81,11 +85,10 @@ const HEAD = 3.2;        // cm of air above the tallest book
 
 // Split items into N contiguous shelves. `cost(r, i, j)` is the length of
 // shelf r holding items i..j-1 including whatever it ends with (Infinity if it
-// cannot). With `fill` the shelves are `cap` long and are filled in order, the
-// last one taking what is left. Otherwise: first find the smallest possible
+// cannot). First find the smallest possible
 // longest shelf, then, among those layouts, the one whose shelves are most
 // evenly full.
-function partition(n, N, cost, pre, cap, fill) {
+function partition(n, N, cost, pre, cap) {
   const run = (limit, score) => {
     const f = Array.from({ length: N + 1 }, () => new Float64Array(n + 1).fill(Infinity));
     const arg = Array.from({ length: N + 1 }, () => new Int32Array(n + 1));
@@ -109,10 +112,6 @@ function partition(n, N, cost, pre, cap, fill) {
     for (let r = N, j = n; r >= 1; r--) { j = arg[r][j]; cuts.unshift(j); }
     return cuts;
   };
-  if (fill) {
-    const g = run(cap, (prev, c, r) => prev + (N - r + 0.05) * (cap - Math.min(c, cap)));   // spare room goes to the lowest shelf that can take it
-    return g.best === Infinity ? null : { cuts: cutsOf(g.arg), longest: cap };
-  }
   const a = run(cap, (prev, c) => Math.max(prev, c));
   if (a.best === Infinity) return null;
   const lim = a.best + 1e-6;
@@ -131,7 +130,8 @@ function plan(list, W, usableMax, box, pad = 0) {
   const roomy = kWin >= 60;                       // and for one book standing face-out
   const all = list.map((b) => ({ b, t: Math.max(b._t, minT), h: b._h }));
   // a book too tall for the shelves lies flat under a small pile wherever a shelf is long enough for it
-  const big = all.length >= 8 ? all.filter((it) => it.h > TALL && it.h + 14 <= kWin).sort((a, b) => b.h - a.h).slice(0, 2) : [];
+  // and a good row of upright books beside it
+  const big = all.length >= 8 ? all.filter((it) => it.h > TALL && it.h + 22 <= kWin).sort((a, b) => b.h - a.h).slice(0, 2) : [];
   const items = big.length ? all.filter((it) => !big.includes(it)) : all;
   const n = items.length;
   const pre = [0];
@@ -171,17 +171,17 @@ function plan(list, W, usableMax, box, pad = 0) {
   };
 
   let cuts = null, K = kMax, S = box ? box.S : S0;
-  const fit = (fill) => {
+  const fit = () => {
     for (lvl = 2; lvl >= 0; lvl--) {   // the spare room, then the devices, are given up before another shelf is added
-      const got = partition(n, N, (r, i, j) => shape(r, i, j).used, pre, kMax - 0.25, fill);
+      const got = partition(n, N, (r, i, j) => shape(r, i, j).used, pre, kMax - 0.25);
       if (got) return got;
     }
     lvl = 0;
     return null;
   };
-  if (box) {                           // the case is given: fill its shelves in order
+  if (box) {                           // the case is given: as few of its shelves as hold the books, evenly full
     for (N = clamp(Math.ceil(total / kMax), 1, Math.max(n, 1)); ; N++) {
-      const got = fit(true);
+      const got = fit();
       if (got) { cuts = got.cuts; break; }
       if (N >= n) { cuts = Array.from({ length: n + 1 }, (_, i) => i); N = n; break; }
     }
@@ -189,14 +189,14 @@ function plan(list, W, usableMax, box, pad = 0) {
     const nMin = W >= 900 ? Math.min(3, Math.floor(total / 34)) : W >= 600 ? Math.min(2, Math.floor(total / 36)) : 1;
     let longest = kMax - 0.25;
     for (N = clamp(Math.max(nMin, Math.ceil(total / kMax)), 1, Math.max(n, 1)); N < n; N++) {
-      const got = fit(false);
+      const got = fit();
       if (got) { longest = got.longest; break; }
     }
     // a little slack, so another sort order of the same books still fits the same number of shelves
     K = clamp((longest + 0.25) * 1.025, Math.min(kMax * 0.84, 36), kMax);
-    // a case that is nearly full width is stretched to fill it (books up to 12% larger, 20% on a phone);
+    // a case that is nearly full width is stretched to fill it (books up to 12% larger, 20% below 900 px);
     // otherwise the books keep their size and the case is narrower
-    const grow = kMax / K <= (W < 600 ? 1.2 : 1.12) ? kMax / K : 1;
+    const grow = kMax / K <= (W < 900 ? 1.2 : 1.12) ? kMax / K : 1;
     const upH = Math.max(0, ...all.filter((it) => it.h <= TALL).map((it) => it.h));
     return { K, S: S0 * grow, upH, fw: Math.min(1, (K * S0 * grow + (W - usableMax)) / W) };
   }
@@ -212,6 +212,13 @@ function plan(list, W, usableMax, box, pad = 0) {
     }
     row.left = K - sh.solid;
     rows.push(row);
+  }
+  // the devices were given up to fit this order on the shelves: if the last shelf still ends up
+  // with room to spare, its last book is turned cover-out after all
+  const lr = rows[N - 1];
+  if (roomy && lr && !lr.face && lr.up.length >= 4) {
+    const it = lr.up[lr.up.length - 1], more = it.h * it.b._ar + FACE_GAP - it.t - GAP;
+    if (it.h <= TALL && lr.left - more >= 3) { lr.up.pop(); lr.face = it; lr.left -= more; }
   }
 
   // spend each shelf's leftover on purpose
@@ -395,7 +402,6 @@ function renderShelves(list) {
 function renderCovers(list) {
   const caseEl = $("#case");
   caseEl.classList.remove("shelfview");
-  document.documentElement.style.removeProperty("--topw");
   caseEl.hidden = !list.length;
   hidePull();
   lastSig = "";
@@ -536,7 +542,8 @@ function wireShelf() {
     el.tabIndex = 0;
     if (el.matches(":focus-visible")) { pull.pointer = "mouse"; showPull(el); }
   });
-  caseEl.addEventListener("focusout", (e) => { if (bk(e) && pull.id === e.target.dataset.id) hidePull(); });
+  // (a tap on the pulled-out cover also takes focus off the book: touch is dismissed by the pointerdown above instead)
+  caseEl.addEventListener("focusout", (e) => { if (pull.pointer === "mouse" && bk(e) && pull.id === e.target.dataset.id) hidePull(); });
 
   // click / Enter / Space open the card; on touch the first tap only pulls the book out
   caseEl.addEventListener("click", (e) => {
@@ -601,7 +608,11 @@ function wireShelf() {
     if (w === lastW) return;
     lastW = w;
     cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(() => { hidePull(); if (state.view === "shelf") renderShelves(lastList); });
+    raf = requestAnimationFrame(() => {
+      hidePull();
+      if (state.view === "shelf") renderShelves(lastList);
+      else document.documentElement.style.removeProperty("--topw");   // the case it was measured from is not on screen
+    });
   }).observe(caseEl);
 }
 
@@ -672,6 +683,7 @@ async function main() {
   }
   state.books = data.books.map(prep);
   state.byId = new Map(state.books.map((b) => [b.id, b]));
+  for (const b of state.books) for (const old of b.aliases || []) if (!state.byId.has(old)) state.byId.set(old, b); // links to a renamed book
   const n = (f) => state.books.filter(f).length;
   const span = (txt, cls) => Object.assign(document.createElement("span"), { textContent: txt, className: cls || "" });
   $("#stats").replaceChildren(   // the middle part is dropped on narrow phones, so the line never cuts off mid-word

@@ -65,6 +65,13 @@ def check_fonts(fonts_dir):
 
 # ---- colour ----------------------------------------------------------------
 
+def photo_color(img):
+    """The typical colour of a photographed spine (shown before the image loads
+    and on the edges of the pulled-out book)."""
+    px = list(img.convert("RGB").resize((8, 48)).getdata())
+    return "#%02x%02x%02x" % tuple(sorted(c[i] for c in px)[len(px) // 2] for i in range(3))
+
+
 def _hex(c):
     return "#%02x%02x%02x" % tuple(int(round(v)) for v in c)
 

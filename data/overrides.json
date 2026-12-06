@@ -1,5 +1,5 @@
 {
- "_readme": "Sizes, spine tweaks and cover pins that beat every lookup. Key: book id, title slug (lower-case, hyphens) or ISBN; one entry per book (the id wins, then the slug, then the ISBN). Fields: h_cm, w_cm, t_cm, pages, binding (paperback|hardcover), trim (mm|b|trade|large|hc|tech|oversize), spine {font, case, fg, bg, zones, accent, title, author, track, size, mark}, cover: \"keep\" (the committed covers/<id>.jpg is never replaced by Calibre's). Values you measured yourself need no 'source'. source=lookup marks a published edition spec. source=estimate marks the usual trim size of that ISBN's edition as best known, NOT verified against the book: it replaces the generic format guess, the build still lists the book as unmeasured, and your own measurement should overwrite it.",
+ "_readme": "Sizes, spine tweaks and cover pins that beat every lookup. Key: book id, title slug (lower-case, hyphens) or ISBN; several entries for one book are merged field by field (the id wins, then the slug, then the ISBN); a key that matches no book is reported by the build. Fields: h_cm, w_cm, t_cm, pages, binding (paperback|hardcover), trim (mm|b|trade|large|hc|tech|oversize), spine {font, case, fg, bg, zones, accent, title, author, track, size, mark}, cover: \"keep\" (the committed covers/<id>.jpg is never replaced by Calibre's). Values you measured yourself need no 'source'. source=lookup marks a published edition spec. source=estimate marks the usual trim size of that ISBN's edition as best known, NOT verified against the book: it replaces the generic format guess, the build still lists the book as unmeasured, and your own measurement should overwrite it.",
  "humankind": {
   "pages": 480,
   "binding": "hardcover",
@@ -187,6 +187,7 @@
   "source": "estimate"
  },
  "c2": {
-  "cover": "keep"
+  "cover": "keep",
+  "binding": "hardcover"
  }
 }

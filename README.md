@@ -16,10 +16,13 @@ To add a paper book, append to `data/curated.json` and run `python3 tools/build.
 | --- | --- |
 | A photo of the real spine | `photo-spines/<id, ISBN or title-slug>.jpg`, see `photo-spines/README.md` |
 | A better cover | `cover_url` on the book's entry in `data/curated.json` (flat front-cover art, not a product photo) |
-| Measured size | `h_cm`, `w_cm`, `t_cm`, `pages`, `binding`, `trim` on the book's entry in `data/curated.json`, or in `data/overrides.json` keyed by id, title slug or ISBN (for Calibre books) |
+| Measured size | `h_cm`, `w_cm`, `t_cm`, `pages`, `binding`, `trim` on the book's entry in `data/curated.json`, or in `data/overrides.json` keyed by id, title slug or ISBN (for Calibre books). Entries under several keys for one book are merged field by field; a key that matches no book is reported |
+| Renamed a curated book | add `"old_ids": ["<old id>"]` to its entry so old `#id` links still open it |
 | Spine typeface and colours | `data/spine-style.json` (font class, case, fg, bg or colour blocks, title). Review with `python3 tools/spine_sheet.py /tmp/sheet`, which puts every cover next to its spine |
 
 Sizes come from, in order: your own measurements, a spine photo (thickness), an ISBN lookup (Open Library, then Google Books), and last an estimate. `size.source` in `books.json` says which. An estimate is the usual trim size of that ISBN's edition where `data/overrides.json` has one (entries marked `"source": "estimate"`: best knowledge, not checked against the book), otherwise the usual size of the format (hardcover, mass-market, technical, or plain trade paperback) from binding, publisher, tags and cover shape. Nothing is random beyond 2.5 mm of per-book variation. The build lists every book whose height is still an estimate; a ruler and `h_cm` / `t_cm` in `data/overrides.json` settle it.
+
+For a book that is both a Calibre ebook and a paper copy, the paper copy's ISBN (from `data/curated.json`) decides the size; Calibre's is kept as `ebook_isbn`.
 
 `"cover": "keep"` in `data/overrides.json` pins a hand-picked `covers/<id>.jpg` so Calibre's cover never replaces it.
 
