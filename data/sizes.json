@@ -270,6 +270,15 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "isbn:9780241756409": {
+  "fetched": "2026-12-06",
+  "h_cm": 18.0,
+  "pages": 96,
+  "publisher": "Penguin Books, Limited",
+  "src": "openlibrary",
+  "t_cm": 1.0,
+  "w_cm": 11.0
+ },
  "isbn:9780765397539": {
   "fetched": "2026-12-06",
   "pages": 158,
