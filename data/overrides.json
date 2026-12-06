@@ -1,0 +1,48 @@
+{
+ "_readme": "Sizes and spine tweaks that beat every lookup. Key: book id, title slug (lower-case, hyphens) or ISBN. Fields: h_cm, w_cm, t_cm, pages, binding (paperback|hardcover), trim (mm|b|trade|large|hc|tech|oversize), spine {font, case, fg, bg, zones, accent, title, author, track, size, mark}. Values you measured yourself need no 'source'; the seeds below are published edition specs, marked source=lookup.",
+ "humankind": {
+  "pages": 480,
+  "binding": "hardcover",
+  "h_cm": 24.1,
+  "source": "lookup"
+ },
+ "thing-explainer": {
+  "pages": 64,
+  "binding": "hardcover",
+  "h_cm": 33.0,
+  "w_cm": 22.9,
+  "t_cm": 1.5,
+  "trim": "oversize",
+  "source": "lookup"
+ },
+ "designing-data-intensive-applications": {
+  "pages": 616,
+  "binding": "paperback",
+  "h_cm": 23.3,
+  "w_cm": 17.8,
+  "t_cm": 3.3,
+  "trim": "tech",
+  "source": "lookup"
+ },
+ "dune": {
+  "binding": "paperback",
+  "h_cm": 17.5,
+  "trim": "mm",
+  "pages": 535,
+  "source": "lookup"
+ },
+ "the-icarus-hunt": {
+  "binding": "paperback",
+  "h_cm": 17.5,
+  "trim": "mm",
+  "pages": 457,
+  "source": "lookup"
+ },
+ "i-robot": {
+  "binding": "paperback",
+  "h_cm": 17.5,
+  "trim": "mm",
+  "pages": 272,
+  "source": "lookup"
+ }
+}

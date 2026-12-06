@@ -1,0 +1,373 @@
+{
+ "isbn:0143120530": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 307,
+  "publisher": "Penguin Books",
+  "src": "openlibrary"
+ },
+ "isbn:0316452505": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 640,
+  "publisher": "Orbit",
+  "src": "openlibrary"
+ },
+ "isbn:0349411905": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "publisher": "Grand Central Publishing",
+  "src": "openlibrary"
+ },
+ "isbn:0441172717": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 18.0,
+  "pages": 535,
+  "publisher": "Ace Books",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 3.0,
+  "w_cm": 11.0
+ },
+ "isbn:0525537090": {
+  "fetched": "2026-12-06",
+  "pages": 307,
+  "publisher": "Riverhead Books",
+  "src": "openlibrary"
+ },
+ "isbn:0544668251": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 65,
+  "publisher": "Houghton Mifflin Harcourt",
+  "src": "openlibrary"
+ },
+ "isbn:0553418025": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 20.3,
+  "pages": 388,
+  "publisher": "Broadway Books",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 7.62,
+  "w_cm": 12.7
+ },
+ "isbn:0553448145": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 20.2,
+  "pages": 352,
+  "publisher": "Ballantine Books",
+  "src": "openlibrary",
+  "t_cm": 2.2,
+  "w_cm": 13.2
+ },
+ "isbn:0553573918": {
+  "fetched": "2026-12-06",
+  "pages": 457,
+  "publisher": "Spectra/Bantam Books",
+  "src": "openlibrary"
+ },
+ "isbn:0553900331": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 17.7,
+  "pages": 272,
+  "publisher": "Simon & Schuster",
+  "src": "openlibrary+openlibrary-editions",
+  "w_cm": 11.0
+ },
+ "isbn:0593135202": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "h_cm": 24.2,
+  "pages": 496,
+  "publisher": "Ballantine Books",
+  "src": "openlibrary",
+  "t_cm": 3.9,
+  "w_cm": 16.2
+ },
+ "isbn:0593138767": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 304,
+  "publisher": "Rodale Books",
+  "src": "openlibrary"
+ },
+ "isbn:0593139135": {
+  "fetched": "2026-12-06",
+  "h_cm": 21.5,
+  "pages": 304,
+  "publisher": "Potter/Ten Speed/Harmony/Rodale",
+  "src": "openlibrary+openlibrary-editions",
+  "w_cm": 15.2
+ },
+ "isbn:0593241312": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "h_cm": 23.5,
+  "pages": 368,
+  "publisher": "Random House",
+  "src": "openlibrary",
+  "t_cm": 3.5,
+  "w_cm": 18.5
+ },
+ "isbn:0765377063": {
+  "fetched": "2026-12-06",
+  "h_cm": 24.0,
+  "pages": 432,
+  "publisher": "Eesti Raamat",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 2.9,
+  "w_cm": 14.5
+ },
+ "isbn:076537708X": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 512,
+  "publisher": "Tor, A Tom Doherty Associates Book",
+  "src": "openlibrary"
+ },
+ "isbn:0765392364": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 400,
+  "publisher": "Tor.com",
+  "src": "openlibrary"
+ },
+ "isbn:1250757983": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 320,
+  "publisher": "Picador",
+  "src": "openlibrary"
+ },
+ "isbn:1250768721": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 208,
+  "publisher": "Tordotcom",
+  "src": "openlibrary"
+ },
+ "isbn:125077280X": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 160,
+  "publisher": "Tor.com",
+  "src": "openlibrary"
+ },
+ "isbn:1250800463": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 244,
+  "publisher": "Flatiron Books: An Oprah Book",
+  "src": "openlibrary"
+ },
+ "isbn:1449373321": {
+  "fetched": "2026-12-06",
+  "pages": 624,
+  "publisher": "O'Reilly Media",
+  "src": "openlibrary"
+ },
+ "isbn:1453297871": {
+  "fetched": "2026-12-06",
+  "pages": 296,
+  "publisher": "Open Road Integrated Media, Inc.",
+  "src": "openlibrary"
+ },
+ "isbn:145329788X": {
+  "fetched": "2026-12-06",
+  "pages": 346,
+  "publisher": "Open Road Integrated Media, Inc.",
+  "src": "openlibrary"
+ },
+ "isbn:1501111116": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 368,
+  "publisher": "Scribner",
+  "src": "openlibrary"
+ },
+ "isbn:1524743461": {
+  "fetched": "2026-12-06",
+  "pages": 352,
+  "publisher": "Penguin Publishing Group",
+  "src": "openlibrary"
+ },
+ "isbn:1524759791": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 336,
+  "publisher": "Ballantine Books",
+  "src": "openlibrary"
+ },
+ "isbn:1544512287": {
+  "fetched": "2026-12-06",
+  "publisher": "Lioncrest Publishing",
+  "src": "openlibrary"
+ },
+ "isbn:1680680587": {
+  "fetched": "2026-12-06",
+  "pages": 308,
+  "publisher": "Ethan Ellenberg Literary Agency",
+  "src": "openlibrary"
+ },
+ "isbn:1680680595": {
+  "fetched": "2026-12-06",
+  "pages": 311,
+  "publisher": "Worldbuilders Press",
+  "src": "openlibrary"
+ },
+ "isbn:1680680889": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 342,
+  "publisher": "Ethan Ellenberg Literary Agency",
+  "src": "openlibrary"
+ },
+ "isbn:1680682261": {
+  "fetched": "2026-12-06",
+  "publisher": "Ethan Ellenberg Literary Agency",
+  "src": "openlibrary"
+ },
+ "isbn:1784727245": {
+  "fetched": "2026-12-06",
+  "pages": 224,
+  "publisher": "Octopus Publishing Group",
+  "src": "openlibrary"
+ },
+ "isbn:1800246706": {
+  "fetched": "2026-12-06",
+  "publisher": "Head of Zeus",
+  "src": "openlibrary"
+ },
+ "isbn:1984854135": {
+  "fetched": "2026-12-06",
+  "pages": 288,
+  "publisher": "Random House Publishing Group",
+  "src": "openlibrary"
+ },
+ "isbn:199957950X": {
+  "fetched": "2026-12-06",
+  "pages": 160,
+  "publisher": "Self published",
+  "src": "openlibrary"
+ },
+ "isbn:9729982570": {
+  "fail": true,
+  "retry_after": "2027-01-05"
+ },
+ "isbn:9780765397539": {
+  "fetched": "2026-12-06",
+  "pages": 158,
+  "publisher": "Tor",
+  "src": "openlibrary"
+ },
+ "isbn:9781416520658": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "h_cm": 24.4,
+  "pages": 352,
+  "publisher": "Baen",
+  "src": "openlibrary",
+  "t_cm": 3.05,
+  "w_cm": 16.3
+ },
+ "isbn:9781786694676": {
+  "fetched": "2026-12-06",
+  "pages": 496,
+  "publisher": "Head of Zeus",
+  "src": "openlibrary"
+ },
+ "isbn:9798825379012": {
+  "fail": true,
+  "retry_after": "2027-01-05"
+ },
+ "isbn:9798834830399": {
+  "fail": true,
+  "retry_after": "2027-01-05"
+ },
+ "title:artificial-condition|wells": {
+  "fetched": "2026-12-06",
+  "pages": 163,
+  "src": "openlibrary-search"
+ },
+ "title:daemon|suarez": {
+  "fetched": "2026-12-06",
+  "pages": 540,
+  "src": "openlibrary-search"
+ },
+ "title:day-zero|cargill": {
+  "fetched": "2026-12-06",
+  "pages": 304,
+  "src": "openlibrary-search"
+ },
+ "title:discipline-is-destiny|holiday": {
+  "fetched": "2026-12-06",
+  "pages": 312,
+  "src": "openlibrary-search"
+ },
+ "title:empire-of-things|trentmann": {
+  "fetched": "2026-12-06",
+  "pages": 880,
+  "src": "openlibrary-search"
+ },
+ "title:humankind|bregman": {
+  "fetched": "2026-12-06",
+  "pages": 480,
+  "src": "openlibrary-search"
+ },
+ "title:it-ain-t-over|kerns": {
+  "fetched": "2026-12-06",
+  "pages": 424,
+  "src": "openlibrary-search"
+ },
+ "title:lamb|moore": {
+  "fetched": "2026-12-06",
+  "pages": 440,
+  "src": "openlibrary-search"
+ },
+ "title:seveneves|stephenson": {
+  "fetched": "2026-12-06",
+  "pages": 861,
+  "src": "openlibrary-search"
+ },
+ "title:the-cybernetic-tea-shop|katz": {
+  "fetched": "2026-12-06",
+  "pages": 116,
+  "src": "openlibrary-search"
+ },
+ "title:the-dispossessed|guin": {
+  "fail": true,
+  "retry_after": "2027-01-05"
+ },
+ "title:the-end-of-everything|mack": {
+  "fetched": "2026-12-06",
+  "pages": 240,
+  "src": "openlibrary-search"
+ },
+ "title:the-midnight-library|haig": {
+  "fetched": "2026-12-06",
+  "pages": 304,
+  "src": "openlibrary-search"
+ },
+ "title:the-ride-of-a-lifetime|iger": {
+  "fetched": "2026-12-06",
+  "pages": 288,
+  "src": "openlibrary-search"
+ },
+ "title:the-rosie-project|simsion": {
+  "fetched": "2026-12-06",
+  "pages": 326,
+  "src": "openlibrary-search"
+ },
+ "title:the-science-of-stuck|frank": {
+  "fail": true,
+  "retry_after": "2027-01-05"
+ },
+ "title:wakers|card": {
+  "fetched": "2026-12-06",
+  "pages": 400,
+  "src": "openlibrary-search"
+ }
+}

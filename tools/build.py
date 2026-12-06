@@ -1,15 +1,29 @@
-"""Build data/books.json and covers/ from a Calibre library + data/curated.json.
+"""Build data/books.json, covers/ and spines/ from a Calibre library + data/curated.json.
 
-usage: python3 tools/build.py [--calibre DIR] [--appdb FILE] [--repo DIR]
+usage: python3 tools/build.py [--calibre DIR] [--appdb FILE] [--repo DIR] [--offline]
 
 --calibre   a (partial) copy of the Calibre library: metadata.db plus each
-            book's folder with cover.jpg. Omit to build from curated only.
+            book's folder with cover.jpg. Omit to keep the Calibre books from
+            the last sync (the normal way to run it on the laptop).
 --appdb     Calibre-Web's app.db, for read status (book_read_link).
+--offline   skip cover downloads and size lookups.
+
+Everything derived is committed and depends only on committed inputs, so the
+laptop and the nightly server produce the same files:
+  covers/<id>.jpg      written once, then the source of colour and spine
+  data/sizes.json      size lookups (never asked twice)
+  data/manifest.json   per book: cover hash, colour, spine hash. A spine is
+                       re-rendered only when its hash changes.
+  data/overrides.json  measured sizes / spine tweaks, keyed by id, slug or ISBN
+  data/spine-style.json  hand-set spine typeface and colours per book
+  photo-spines/        photos of real spines; one of these replaces the
+                       generated spine (see photo-spines/README.md)
 """
 import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import sqlite3
 import sys
@@ -21,13 +35,14 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dims import attach_sizes  # noqa: E402
-from spine.generator import Book as SpineBook, generate_single_spine  # noqa: E402
+import sizes  # noqa: E402
+import spinegen  # noqa: E402
 
 COVER_MAX = (360, 540)
-PX_PER_CM = 9          # CSS pixels per real centimetre on the shelf
-SPINE_SCALE = 2        # spine images are rendered at 2x for sharp text
-SPINE_VERSION = "3"    # bump to re-render every spine
+PHOTO_VERSION = "1"    # bump to re-process every spine photo
+PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
+MANUAL_KEYS = ("h_cm", "w_cm", "t_cm", "pages", "binding", "trim")
+DERIVED = ("cover", "cover_ar", "color", "size", "spine", "spine_src", "spine_w", "spine_bg", "spine_fg", "files")
 
 
 def norm_title(t, subtitle=False):
@@ -98,7 +113,6 @@ def calibre_books(lib, appdb):
 
     authors = many("SELECT l.book, a.name FROM books_authors_link l JOIN authors a ON a.id=l.author ORDER BY l.id")
     tags = many("SELECT l.book, t.name FROM books_tags_link l JOIN tags t ON t.id=l.tag")
-    fmts = many("SELECT book, format FROM data")
     series = dict(db.execute("SELECT l.book, s.name FROM books_series_link l JOIN series s ON s.id=l.series"))
     pubs = dict(db.execute("SELECT l.book, p.name FROM books_publishers_link l JOIN publishers p ON p.id=l.publisher"))
     rating = dict(db.execute("SELECT l.book, r.rating FROM books_ratings_link l JOIN ratings r ON r.id=l.rating"))
@@ -125,7 +139,6 @@ def calibre_books(lib, appdb):
             "series": series.get(bid, ""),
             "series_index": r["series_index"] if bid in series else None,
             "formats": ["ebook"],
-            "files": sorted(f.lower() for f in fmts.get(bid, [])),
             "status": {1: "completed", 2: "reading"}.get(read.get(bid), "unread"),
             "rating": round((rating.get(bid) or 0) / 2),
             "note": "",
@@ -152,7 +165,6 @@ def curated_books(path):
             "series": "",
             "series_index": None,
             "formats": b.get("formats") or ["physical"],
-            "files": [],
             "status": b.get("status", "unread"),
             "rating": b.get("rating", 0),
             "note": b.get("note", ""),
@@ -164,6 +176,8 @@ def curated_books(path):
             "isbn": b.get("isbn", ""),
             "link": b.get("link", ""),
             "_cover_url": b.get("cover_url") or None,
+            "_manual": {k: b[k] for k in MANUAL_KEYS if b.get(k)},
+            "_spine": b.get("spine") or {},
         })
     return out
 
@@ -215,82 +229,167 @@ def merge(cal, cur):
         b["rating"] = c["rating"] or b["rating"]
         b["tags"] = sorted(set(b["tags"]) | set(c["tags"]))
         b["_cover_url"] = c.get("_cover_url")
+        b["_manual"], b["_spine"] = c.get("_manual", {}), c.get("_spine", {})
     return merged, matched
 
 
-def attach_covers(books, covers_dir, cache_dir):
+def sha1_file(path):
+    return hashlib.sha1(Path(path).read_bytes()).hexdigest()
+
+
+def read_json(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def write_json(path, obj, pretty=True):
+    """Atomic: a crash never leaves a half-written file."""
+    tmp = path.with_name(path.name + ".tmp")
+    if pretty:
+        tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    else:
+        tmp.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    os.replace(tmp, path)
+
+
+def keyed(table, b):
+    """An entry of an id/slug/ISBN-keyed table for this book, or {}."""
+    for k in (b["id"], sizes.slug(sizes.spine_title(b["title"])), sizes.norm_isbn(b.get("isbn"))):
+        if k and isinstance(table.get(k), dict):
+            return table[k]
+    return {}
+
+
+def attach_covers(books, covers_dir, manifest, offline):
+    """Write covers/<id>.jpg when its source is new; colour and shape always come
+    from the committed file, so every machine agrees."""
     covers_dir.mkdir(exist_ok=True)
-    cache_dir.mkdir(parents=True, exist_ok=True)
-    colors_file = cache_dir / "colors.json"
-    colors = json.loads(colors_file.read_text()) if colors_file.exists() else {}
-    keep = set()
     for b in books:
         src, url = b.pop("_cover_src", None), b.pop("_cover_url", None)
         dest = covers_dir / f"{b['id']}.jpg"
-        b["cover"], b["color"] = None, None
-        img = None
+        m = manifest.setdefault(b["id"], {})
         try:
             if src and src.exists():
-                stamp = f"{src.stat().st_mtime_ns}:{src.stat().st_size}"
-                if colors.get(b["id"], {}).get("stamp") != stamp or not dest.exists():
-                    img = Image.open(src)
-                    save_cover(img, dest)
-                    colors[b["id"]] = {"stamp": stamp, "color": spine_color(img)}
-            elif dest.exists() and (b["id"].startswith("c") or b["id"] not in colors):
-                # no newer source here (local build, or a cache from another machine): keep it
-                if b["id"] not in colors:
-                    colors[b["id"]] = {"stamp": "kept", "color": spine_color(Image.open(dest))}
+                stamp = "file:" + sha1_file(src)
+                # a cover already here with no recorded source is adopted as it is
+                if not dest.exists() or m.get("cover_src", stamp) != stamp:
+                    save_cover(Image.open(src), dest)
+                m["cover_src"] = stamp
             elif url:
                 stamp = "url:" + url
-                if colors.get(b["id"], {}).get("stamp") != stamp or not dest.exists():
-                    req = urllib.request.Request(url, headers={"User-Agent": "bookshelf-build/1.0"})
-                    img = Image.open(BytesIO(urllib.request.urlopen(req, timeout=20).read()))
-                    save_cover(img, dest)
-                    colors[b["id"]] = {"stamp": stamp, "color": spine_color(img)}
+                if not dest.exists() or m.get("cover_src", stamp) != stamp:
+                    if offline:
+                        raise RuntimeError("offline")
+                    req = urllib.request.Request(url, headers={"User-Agent": "bookshelf-build/2.0"})
+                    save_cover(Image.open(BytesIO(urllib.request.urlopen(req, timeout=20).read())), dest)
+                m["cover_src"] = stamp
         except Exception as e:  # a bad cover shouldn't sink the build
             print(f"cover failed for {b['title']!r}: {e}", file=sys.stderr)
-        if dest.exists() and b["id"] in colors:
-            b["cover"] = f"covers/{b['id']}.jpg"
-            b["color"] = colors[b["id"]]["color"]
-            keep.add(dest.name)
-    for f in covers_dir.glob("*.jpg"):
-        if f.name not in keep:
-            f.unlink()
-    colors_file.write_text(json.dumps({k: v for k, v in colors.items() if f"{k}.jpg" in keep}))
+        b["cover"], b["color"], b["cover_ar"] = None, None, 0.66
+        if dest.exists():
+            sha = sha1_file(dest)
+            if m.get("cover_sha1") != sha or "color" not in m or "cover_ar" not in m:
+                with Image.open(dest) as im:
+                    m["color"] = spine_color(im)
+                    m["cover_ar"] = round(im.width / im.height, 4)
+                m["cover_sha1"] = sha
+            b["cover"] = f"covers/{b['id']}.jpg?v={sha[:8]}"
+            b["color"], b["cover_ar"] = m["color"], m["cover_ar"]
+        else:
+            for k in ("cover_sha1", "color", "cover_ar"):
+                m.pop(k, None)
 
 
-def attach_spines(books, repo, cache_dir):
-    """Render a spine image per book from its cover, sized to the real book."""
+def find_photos(books, photo_dir):
+    """photo-spines/<id | isbn | slug>.(jpg|jpeg|png|webp) -> {book id: path}."""
+    files = {}
+    if photo_dir.is_dir():
+        for f in sorted(photo_dir.iterdir()):
+            if f.suffix.lower() in PHOTO_EXT:
+                files.setdefault(f.stem.lower(), f)
+    out, used = {}, set()
+    for b in books:
+        for k in (b["id"], sizes.norm_isbn(b.get("isbn")).lower(), sizes.slug(sizes.spine_title(b["title"]))):
+            if k and k in files:
+                if k in used:
+                    print(f"photo-spines/{files[k].name} matches more than one book; name it by id", file=sys.stderr)
+                    break
+                out[b["id"]] = files[k]
+                used.add(k)
+                break
+    for k, f in files.items():
+        if k not in used:
+            print(f"photo-spines/{f.name} matches no book (use the id, ISBN or title slug)", file=sys.stderr)
+    return out
+
+
+def attach_sizes(books, repo, manifest, photos, overrides, offline):
+    cache_path = repo / "data" / "sizes.json"
+    cache = read_json(cache_path, {})
+    before = json.dumps(cache, sort_keys=True)
+    if not offline:
+        sizes.lookup_all(books, cache)
+    if json.dumps(cache, sort_keys=True) != before:
+        write_json(cache_path, cache)
+    for b in books:
+        m = manifest[b["id"]]
+        manual = {k: v for k, v in keyed(overrides, b).items() if k in MANUAL_KEYS + ("source",)}
+        own = b.pop("_manual", {})
+        if own:  # fields in curated.json are Ryan's own measurements
+            manual = {**manual, **own, "source": "manual"}
+        photo_ar = None
+        if b["id"] in photos:
+            sha = sha1_file(photos[b["id"]])
+            if m.get("photo_sha1") != sha or not m.get("photo_w"):
+                m["photo_w"] = spinegen.from_photo(photos[b["id"]]).width
+                m["photo_sha1"] = sha
+            photo_ar = m["photo_w"] / spinegen.H
+        else:
+            m.pop("photo_sha1", None)
+            m.pop("photo_w", None)
+        b["size"] = sizes.resolve(b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)), photo_ar)
+
+
+def attach_spines(books, repo, manifest, photos, overrides, styles):
+    """A spine per book: the real photo when there is one, else drawn from the cover.
+    Files are touched only when the inputs' hash changes."""
     out = repo / "spines"
     out.mkdir(exist_ok=True)
-    cache_file = cache_dir / "spines.json"
-    cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
-    keep = set()
+    fonts = repo / "tools" / "fonts"
+    rendered = 0
     for b in books:
-        sz = b["size"]
-        w = round(sz["t_cm"] * PX_PER_CM * SPINE_SCALE)
-        h = round(sz["h_cm"] * PX_PER_CM * SPINE_SCALE)
+        m = manifest[b["id"]]
         dest = out / f"{b['id']}.webp"
-        cover_path = repo / b["cover"] if b["cover"] else None
-        stamp = f"{SPINE_VERSION}:{w}x{h}:{b['title']}:{','.join(b['authors'])}:" + (
-            str(cover_path.stat().st_size) if cover_path and cover_path.exists() else "-")
-        if cache.get(b["id"]) != stamp or not dest.exists():
-            try:
-                cover = Image.open(cover_path).convert("RGB") if cover_path and cover_path.exists() else None
-                img = generate_single_spine(SpineBook(b["id"], b["title"], b["authors"], b["tags"]), cover, w, h)
-                img.save(dest, "WEBP", quality=86, method=6)
-                cache[b["id"]] = stamp
-            except Exception as e:
-                print(f"spine failed for {b['title']!r}: {e}", file=sys.stderr)
-        if dest.exists():
-            b["spine"] = f"spines/{b['id']}.webp"
-            keep.add(dest.name)
+        style = {k: v for k, v in keyed(styles, b).items() if not k.startswith("#")}
+        style.update(keyed(overrides, b).get("spine") or {})
+        style.update(b.pop("_spine", None) or {})
+        photo = photos.get(b["id"])
+        if photo:
+            parts = ["photo", PHOTO_VERSION, m["photo_sha1"]]
         else:
-            b["spine"] = None
-    for f in out.glob("*.webp"):
-        if f.name not in keep:
-            f.unlink()
-    cache_file.write_text(json.dumps({k: v for k, v in cache.items() if f"{k}.webp" in keep}))
+            sz = b["size"]
+            parts = [spinegen.GEN_VERSION, m.get("cover_sha1", "-"), style.get("title") or sizes.spine_title(b["title"]),
+                     spinegen.surname(b["authors"]), str(sz["h_cm"]), str(sz["t_cm"]), sz["binding"],
+                     json.dumps(style, sort_keys=True), ""]
+        digest = hashlib.sha1("|".join(parts).encode()).hexdigest()
+        if m.get("spine_hash") != digest or not dest.exists() or not m.get("spine_w"):
+            if photo:
+                img = spinegen.from_photo(photo)
+                info = {"bg": b["color"] or "#555555", "fg": "#ffffff"}
+                quality = 86
+            else:
+                cover = repo / "covers" / f"{b['id']}.jpg"
+                img, info = spinegen.render(b, cover if cover.exists() else None, fonts, style)
+                quality = 82
+            tmp = dest.with_name(dest.name + ".tmp")
+            img.save(tmp, "WEBP", quality=quality, method=6)
+            os.replace(tmp, dest)
+            m.update(spine_hash=digest, spine_w=img.width, spine_src="photo" if photo else "gen",
+                     spine_bg=info["bg"], spine_fg=info["fg"])
+            rendered += 1
+        b["spine"] = f"spines/{b['id']}.webp?v={digest[:8]}"
+        b["spine_src"], b["spine_w"] = m["spine_src"], m["spine_w"]
+        b["spine_bg"], b["spine_fg"] = m["spine_bg"], m["spine_fg"]
+    return rendered
 
 
 def main():
@@ -298,34 +397,59 @@ def main():
     ap.add_argument("--calibre", type=Path)
     ap.add_argument("--appdb", type=Path)
     ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parent.parent)
+    ap.add_argument("--offline", action="store_true")
     a = ap.parse_args()
+    repo, data = a.repo, a.repo / "data"
+
+    missing = spinegen.check_fonts(repo / "tools" / "fonts")
+    if missing:
+        sys.exit("missing fonts in tools/fonts: " + ", ".join(missing))
 
     if a.calibre:
         cal = calibre_books(a.calibre, a.appdb)
     else:  # no library copy here: keep the Calibre books from the last sync
-        prev = a.repo / "data" / "books.json"
+        prev = data / "books.json"
         cal = [b for b in json.loads(prev.read_text())["books"] if b["id"].startswith("c")] if prev.exists() else []
         for b in cal:
-            for k in ("cover", "color", "size", "spine"):
+            for k in DERIVED:
                 b.pop(k, None)
-    cur = curated_books(a.repo / "data" / "curated.json")
+    cur = curated_books(data / "curated.json")
     books, matched = merge(cal, cur)
     for b in books:
         b.pop("_taken", None)
-    attach_covers(books, a.repo / "covers", a.repo / ".cache")
-    attach_sizes(books, a.repo / ".cache" / "dims.json")
-    attach_spines(books, a.repo, a.repo / ".cache")
+
+    manifest = read_json(data / "manifest.json", {})
+    overrides = read_json(data / "overrides.json", {})
+    styles = read_json(data / "spine-style.json", {})
+    today = date.today().isoformat()
+
+    attach_covers(books, repo / "covers", manifest, a.offline)
+    photos = find_photos(books, repo / "photo-spines")
+    attach_sizes(books, repo, manifest, photos, overrides, a.offline)
+    rendered = attach_spines(books, repo, manifest, photos, overrides, styles)  # raises on any failure
+
+    for b in books:
+        m = manifest[b["id"]]
+        if not b["added"]:  # curated books: the day the build first saw them
+            b["added"] = m.setdefault("added", today)
     books.sort(key=lambda b: (last_name(b["authors"]), b["series"], b["series_index"] or 0, b["title"].lower()))
     meta = {"calibre": len(cal), "curated": len(cur), "matched": matched, "total": len(books)}
-    out = a.repo / "data" / "books.json"
-    built = date.today().isoformat()
+    out = data / "books.json"
+    built = today
     if out.exists():  # keep the old date when nothing changed, so sync makes no empty commits
         old = json.loads(out.read_text())
         if old.get("books") == json.loads(json.dumps(books)) and old.get("stats") == meta:
             built = old.get("built", built)
-    payload = {"built": built, "stats": meta, "books": books}
-    out.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
-    print(json.dumps(meta))
+
+    # everything worked: now drop files of books that are gone, then publish
+    ids = {b["id"] for b in books}
+    for folder, ext in ((repo / "covers", ".jpg"), (repo / "spines", ".webp")):
+        for f in folder.iterdir():
+            if (f.suffix == ext and f.stem not in ids) or f.suffix == ".tmp":
+                f.unlink()
+    write_json(data / "manifest.json", {k: v for k, v in manifest.items() if k in ids})
+    write_json(out, {"built": built, "stats": meta, "books": books}, pretty=False)
+    print(json.dumps({**meta, "spines_rendered": rendered}))
 
 
 if __name__ == "__main__":

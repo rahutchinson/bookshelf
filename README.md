@@ -2,8 +2,26 @@
 
 My bookshelf, live at https://shelf.hutchcloud.com. Ebooks come from Calibre (Calibre-Web on rypy); paper, Kindle and Audible books are hand-kept in `data/curated.json`. A book in both is shown once, with the curated status, rating and note.
 
-- `tools/build.py` builds `data/books.json` and `covers/` from a Calibre library copy and the curated list. Only metadata and covers are published, never book files.
+The page draws a bookcase seen straight on. Every book is drawn at its real size, with a spine made from its own cover (or a photo of the real spine); hover, focus or tap pulls a book out to show the cover.
+
+- `tools/build.py` builds `data/books.json`, `covers/` and `spines/` from a Calibre library copy and the curated list. Only metadata and covers are published, never book files.
 - `tools/sync.sh` runs nightly on the Optiplex (`tools/systemd/`): rsyncs `metadata.db` and covers from rypy, rebuilds, pushes if changed. Settings in `~/.config/bookshelf.env`.
-- The site is static (GitHub Pages from `main`). Preview: `python3 -m http.server`.
+- The site is static (GitHub Pages from `main`), no build step. Preview: `python3 -m http.server`.
 
 To add a paper book, append to `data/curated.json` and run `python3 tools/build.py` (without `--calibre` it keeps the Calibre books from the last sync).
+
+## Making a book look like the real one
+
+| What | Where |
+| --- | --- |
+| A photo of the real spine | `photo-spines/<id, ISBN or title-slug>.jpg`, see `photo-spines/README.md` |
+| Measured size | `h_cm`, `w_cm`, `t_cm`, `pages`, `binding`, `trim` on the book's entry in `data/curated.json`, or in `data/overrides.json` keyed by id, title slug or ISBN (for Calibre books) |
+| Spine typeface and colours | `data/spine-style.json` (font class, case, fg, bg or colour blocks, title). Review with `python3 tools/spine_sheet.py /tmp/sheet`, which puts every cover next to its spine |
+
+Sizes come from, in order: your own measurements, a spine photo (thickness), an ISBN lookup (Open Library, then Google Books), and last an estimate from the binding, publisher and cover shape. `size.source` in `books.json` says which.
+
+## Why the build output is the same on every machine
+
+Everything derived is committed and depends only on committed inputs: `covers/<id>.jpg` is the source of colours and spines, `data/sizes.json` holds the size lookups (a book is never asked about twice), the fonts are in `tools/fonts/`, and `data/manifest.json` records a hash of each spine's inputs. A spine is re-rendered only when that hash changes, so the nightly job draws spines for new books and leaves the rest alone. To redraw every generated spine, bump `GEN_VERSION` in `tools/spinegen.py`.
+
+Fonts in `tools/fonts/` are under the SIL Open Font License (`tools/fonts/licenses/`).

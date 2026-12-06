@@ -1,0 +1,518 @@
+{
+ "_readme": "Hand-set spine design per book, chosen by looking at each cover (review with tools/spine_sheet.py). Key: book id, title slug or ISBN. font: one of the classes in tools/spinegen.py FACES. case: upper|asis|lower. fg/bg/accent: hex (accent colours the author). zones: [[start 0-1, hex], ...] hard-edged colour blocks top to bottom. track: letter-spacing in em. title/author: text overrides. Books not listed get colours and a typeface worked out from the cover.",
+ "k3a7aabd9f6": {
+  "#": "Uncomfortable Conversations",
+  "font": "slab",
+  "case": "upper",
+  "fg": "#1d1410",
+  "zones": [
+   [
+    0,
+    "#f7b48a"
+   ],
+   [
+    0.26,
+    "#f58a3c"
+   ],
+   [
+    0.52,
+    "#b9b9bb"
+   ],
+   [
+    0.76,
+    "#101010"
+   ]
+  ],
+  "accent": "#f58a3c",
+  "track": 0.06,
+  "title": "Uncomfortable Conversations with a Black Man"
+ },
+ "c12": {
+  "#": "I, Robot",
+  "font": "serifcaps",
+  "fg": "#f4ecd8",
+  "bg": "#7c1712",
+  "accent": "#e9b34a"
+ },
+ "k0f87dcbcfa": {
+  "#": "The Undying",
+  "font": "cond",
+  "fg": "#1b1b1b",
+  "bg": "#fbf9f3",
+  "title": "The Undying",
+  "track": 0.08
+ },
+ "k952302f50b": {
+  "#": "Humankind",
+  "font": "anton",
+  "case": "asis",
+  "fg": "#111111",
+  "bg": "#ffffff",
+  "accent": "#e6007e"
+ },
+ "k6af98d22e9": {
+  "#": "Hundred-Page ML",
+  "font": "heavy",
+  "fg": "#b9cbdc",
+  "bg": "#3a3a3c",
+  "accent": "#f08a4b",
+  "title": "The Hundred-Page Machine Learning Book"
+ },
+ "c5": {
+  "#": "Wakers",
+  "font": "light",
+  "fg": "#f1f1f1",
+  "bg": "#14161a",
+  "track": 0.12
+ },
+ "c6": {
+  "#": "Day Zero",
+  "font": "serifcaps",
+  "fg": "#f6e9dc",
+  "bg": "#8c2a1c",
+  "accent": "#f3b58a"
+ },
+ "k2def3147f3": {
+  "#": "Recursion",
+  "font": "bebas",
+  "fg": "#f1e42a",
+  "bg": "#2a2a2b"
+ },
+ "k110efc4bf7": {
+  "#": "White Noise",
+  "font": "serifcaps",
+  "fg": "#161616",
+  "zones": [
+   [
+    0,
+    "#f7f4ec"
+   ],
+   [
+    0.86,
+    "#e8642c"
+   ]
+  ],
+  "accent": "#161616",
+  "track": 0.06
+ },
+ "k9572abc031": {
+  "#": "Immune",
+  "font": "geo",
+  "fg": "#1d1a4f",
+  "bg": "#fab81e",
+  "track": 0.08
+ },
+ "k0ee63ce6d8": {
+  "#": "GRIT",
+  "font": "heavy",
+  "fg": "#e0161c",
+  "bg": "#e8e8e8",
+  "accent": "#4a4a4a"
+ },
+ "kb77abe316b": {
+  "#": "Comfort Crisis",
+  "font": "oswald",
+  "fg": "#111111",
+  "bg": "#ffffff",
+  "accent": "#d2232a",
+  "track": 0.05
+ },
+ "kc783601014": {
+  "#": "Moonwalking",
+  "font": "cond",
+  "fg": "#22302b",
+  "zones": [
+   [
+    0,
+    "#bfe3d2"
+   ],
+   [
+    0.3,
+    "#f3ecb0"
+   ],
+   [
+    0.52,
+    "#f1c2b5"
+   ],
+   [
+    0.78,
+    "#cfe6c4"
+   ]
+  ],
+  "track": 0.06
+ },
+ "c8": {
+  "#": "Science of Stuck",
+  "font": "serif",
+  "fg": "#ffffff",
+  "bg": "#1b9ad6",
+  "accent": "#f5e04a"
+ },
+ "kbdb0919655": {
+  "#": "Can't Hurt Me",
+  "font": "light",
+  "fg": "#c9a04a",
+  "bg": "#15110d",
+  "track": 0.06
+ },
+ "k05f6f28dd1": {
+  "#": "Absolutely Remarkable Thing",
+  "font": "anton",
+  "fg": "#f4ea2a",
+  "bg": "#1f49d8"
+ },
+ "kf535484f7b": {
+  "#": "Dispossessed",
+  "font": "bebas",
+  "fg": "#f2e6c8",
+  "bg": "#121212",
+  "accent": "#e23b2e",
+  "author": "Le Guin"
+ },
+ "k7dfa76fc77": {
+  "#": "Midnight Library",
+  "font": "cond",
+  "fg": "#f3dfae",
+  "bg": "#0f2a44",
+  "accent": "#e9783a",
+  "track": 0.06
+ },
+ "k923a999b55": {
+  "#": "Against All Odds",
+  "font": "russo",
+  "fg": "#4cc9b8",
+  "bg": "#14181d",
+  "accent": "#d7dde0"
+ },
+ "k3cbe4e2c01": {
+  "#": "With Grimm Resolve",
+  "font": "russo",
+  "fg": "#b9d6d3",
+  "bg": "#1b1d21",
+  "accent": "#d7dde0"
+ },
+ "ke755c669d8": {
+  "#": "Dune",
+  "font": "geo",
+  "fg": "#c5edf5",
+  "bg": "#e9562a",
+  "accent": "#1a1410",
+  "track": 0.1
+ },
+ "k8d3fa1d2dd": {
+  "#": "Best Coffee",
+  "font": "light",
+  "fg": "#d29b62",
+  "bg": "#1d494c",
+  "track": 0.06
+ },
+ "c4": {
+  "#": "Discipline Is Destiny",
+  "font": "heavy",
+  "fg": "#1c56a8",
+  "zones": [
+   [
+    0,
+    "#b8892d"
+   ],
+   [
+    0.035,
+    "#f6ecd9"
+   ],
+   [
+    0.965,
+    "#b8892d"
+   ]
+  ],
+  "accent": "#1c56a8"
+ },
+ "k0776abcf3b": {
+  "#": "Ride of a Lifetime",
+  "font": "geo",
+  "fg": "#e2b23f",
+  "bg": "#2a2c33",
+  "accent": "#ffffff",
+  "track": 0.14
+ },
+ "c19": {
+  "#": "Cybernetic Tea Shop",
+  "font": "thin",
+  "case": "asis",
+  "fg": "#cda95e",
+  "bg": "#2b3a30"
+ },
+ "c20": {
+  "#": "It Ain't Over",
+  "font": "techno",
+  "fg": "#f08a2e",
+  "bg": "#1c1611",
+  "accent": "#e6e0d6"
+ },
+ "kdd83dd6c72": {
+  "#": "DDIA",
+  "font": "serif",
+  "fg": "#1c1c1c",
+  "zones": [
+   [
+    0,
+    "#c8102e"
+   ],
+   [
+    0.085,
+    "#ffffff"
+   ]
+  ],
+  "accent": "#c8102e",
+  "title": "Designing Data-Intensive Applications"
+ },
+ "c15": {
+  "#": "Ball Lightning",
+  "font": "geo",
+  "fg": "#ffffff",
+  "bg": "#1c2052",
+  "accent": "#e9402f"
+ },
+ "kf44c0f0c2e": {
+  "#": "Death's End",
+  "font": "heavy",
+  "fg": "#ffffff",
+  "bg": "#b3141a",
+  "accent": "#ffffff"
+ },
+ "c9": {
+  "#": "Dark Forest",
+  "font": "heavy",
+  "fg": "#f5a11c",
+  "bg": "#191313",
+  "accent": "#ffffff",
+  "title": "The Dark Forest"
+ },
+ "c2": {
+  "#": "Three-Body Problem",
+  "font": "heavy",
+  "fg": "#a7d477",
+  "bg": "#1c4c96",
+  "accent": "#ffffff",
+  "title": "The Three-Body Problem"
+ },
+ "k1d64bbf1aa": {
+  "#": "End of Everything",
+  "font": "bebas",
+  "fg": "#f1e7d0",
+  "bg": "#0e1b3d",
+  "accent": "#e88b2e"
+ },
+ "kb20f8c9286": {
+  "#": "Greenlights",
+  "font": "serifcaps",
+  "fg": "#2b2622",
+  "zones": [
+   [
+    0,
+    "#a9743f"
+   ],
+   [
+    0.11,
+    "#eadfca"
+   ]
+  ],
+  "track": 0.14
+ },
+ "k48c811c740": {
+  "#": "Lamb",
+  "font": "didone",
+  "fg": "#dcb85e",
+  "bg": "#4f3a22",
+  "accent": "#d9553a"
+ },
+ "kb06edda0bb": {
+  "#": "How To",
+  "font": "light",
+  "case": "lower",
+  "fg": "#2fd6c9",
+  "bg": "#171c26",
+  "accent": "#ffffff"
+ },
+ "kd4a81761ce": {
+  "#": "Thing Explainer",
+  "font": "slab",
+  "case": "upper",
+  "fg": "#ffffff",
+  "bg": "#3d4d8a",
+  "accent": "#ffffff",
+  "track": 0.05
+ },
+ "k36a16524b4": {
+  "#": "Me and Sister Bobbie",
+  "font": "slab",
+  "case": "upper",
+  "fg": "#1a1a1a",
+  "bg": "#f4efe3",
+  "accent": "#b07d28"
+ },
+ "k2bdc57c68b": {
+  "#": "Deep Work",
+  "font": "heavy",
+  "fg": "#1d2340",
+  "bg": "#ededed",
+  "accent": "#1d2340"
+ },
+ "k84bd40c24c": {
+  "#": "Heaven's River",
+  "font": "russo",
+  "fg": "#ffffff",
+  "bg": "#0f2c14",
+  "accent": "#86e25c",
+  "author": "Taylor"
+ },
+ "k4b8b55ef66": {
+  "#": "Remote Control",
+  "font": "techno",
+  "fg": "#2b3223",
+  "bg": "#ccd4c1",
+  "accent": "#2b3223"
+ },
+ "k8659947e9d": {
+  "#": "Infomocracy",
+  "font": "square",
+  "fg": "#ffffff",
+  "bg": "#29292b",
+  "accent": "#2aa7e0",
+  "track": 0.1
+ },
+ "k38bf2ec9f6": {
+  "#": "Rosie Project",
+  "font": "anton",
+  "fg": "#ffffff",
+  "bg": "#f4511e",
+  "accent": "#ffe1d2"
+ },
+ "k8160655110": {
+  "#": "Seveneves",
+  "font": "thin",
+  "fg": "#f1f1f1",
+  "bg": "#48484a",
+  "track": 0.22
+ },
+ "c14": {
+  "#": "Daemon",
+  "font": "anton",
+  "case": "asis",
+  "fg": "#111111",
+  "bg": "#8fbdd4",
+  "accent": "#c85a12"
+ },
+ "k287c68e8e8": {
+  "#": "For We Are Many",
+  "font": "russo",
+  "fg": "#45b8ee",
+  "bg": "#10150f",
+  "accent": "#ffffff"
+ },
+ "k6b0f22a88e": {
+  "#": "Singularity Trap",
+  "font": "russo",
+  "fg": "#5aa8e8",
+  "bg": "#1c2028",
+  "accent": "#ffffff",
+  "title": "The Singularity Trap"
+ },
+ "c16": {
+  "#": "We Are Legion",
+  "font": "geo",
+  "fg": "#e2a63a",
+  "bg": "#5a2c12",
+  "accent": "#d6ccc2"
+ },
+ "k0398b6485d": {
+  "#": "Children of Time",
+  "font": "light",
+  "fg": "#f2f2f2",
+  "bg": "#0a0f0d",
+  "accent": "#58d6a0",
+  "track": 0.14
+ },
+ "kd184f06a04": {
+  "#": "Elder Race",
+  "font": "thin",
+  "fg": "#ffffff",
+  "bg": "#6d6a48",
+  "track": 0.12
+ },
+ "c3": {
+  "#": "Empire of Things",
+  "font": "serifcaps",
+  "fg": "#f2efe8",
+  "bg": "#1c1b1e",
+  "track": 0.1
+ },
+ "c18": {
+  "#": "Artemis",
+  "font": "light",
+  "fg": "#f4f4f4",
+  "bg": "#161616",
+  "accent": "#e88a2a",
+  "track": 0.14
+ },
+ "c7": {
+  "#": "Project Hail Mary",
+  "font": "techno",
+  "fg": "#e3bd45",
+  "bg": "#0c0c0c",
+  "accent": "#ffffff"
+ },
+ "c17": {
+  "#": "The Martian",
+  "font": "geo",
+  "fg": "#ffffff",
+  "bg": "#d9601f",
+  "accent": "#ffe9d6",
+  "track": 0.14
+ },
+ "c11": {
+  "#": "Artificial Condition",
+  "font": "square",
+  "fg": "#f4efe6",
+  "bg": "#6b4a2c",
+  "accent": "#e3bd45",
+  "track": 0.16
+ },
+ "k59af30a368": {
+  "#": "Murderbot Diaries",
+  "font": "square",
+  "fg": "#ffffff",
+  "bg": "#56645c",
+  "accent": "#f0a59a",
+  "title": "The Murderbot Diaries",
+  "track": 0.16
+ },
+ "k14d3733885": {
+  "#": "Blackcollar",
+  "font": "bebas",
+  "fg": "#dff3ff",
+  "bg": "#0f3a2c",
+  "accent": "#d8e84a"
+ },
+ "c13": {
+  "#": "Judas Solution",
+  "font": "anton",
+  "fg": "#f2a01e",
+  "bg": "#1d4d57",
+  "accent": "#ffd9a0",
+  "title": "Blackcollar: The Judas Solution"
+ },
+ "k1e173f5296": {
+  "#": "Backlash Mission",
+  "font": "bebas",
+  "fg": "#ffffff",
+  "bg": "#2a1038",
+  "accent": "#d8e84a"
+ },
+ "kb9672de4ca": {
+  "#": "Icarus Hunt",
+  "font": "oswald",
+  "fg": "#7a4a14",
+  "bg": "#f1ece2",
+  "accent": "#141414"
+ }
+}

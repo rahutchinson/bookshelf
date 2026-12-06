@@ -12,6 +12,9 @@ MIRROR="${HOME}/.cache/bookshelf/lib"
 mkdir -p "$MIRROR"
 
 cd "$REPO"
+# start clean: a build that died halfway must not block tonight's pull
+git reset -q --hard
+git clean -fdq data covers spines
 git pull -q --rebase
 
 # metadata.db + every cover.jpg, nothing else (no book files leave rypy)
@@ -25,10 +28,16 @@ if [[ -n "${CALIBRE_APPDB:-}" ]]; then
   args+=(--appdb "${HOME}/.cache/bookshelf/app.db")
 fi
 
-python3 tools/build.py "${args[@]}"
+if ! python3 tools/build.py "${args[@]}"; then
+  echo "build failed; nothing committed" >&2
+  git reset -q --hard
+  git clean -fdq data covers spines
+  exit 1
+fi
 
+# photo-spines/ is only ever committed from the laptop
 git add -A data covers spines
-if git diff --cached --quiet -- data/books.json covers spines; then
+if git diff --cached --quiet -- data covers spines; then
   git reset -q
   echo "no changes"
   exit 0

@@ -18,8 +18,8 @@
     <p class="sub" id="stats">loading…</p>
   </div>
   <div class="controls">
-    <input id="q" type="search" placeholder="Search title, author, series, tag" autocomplete="off">
-    <div class="row">
+    <input id="q" type="search" placeholder="Search title, author, series, tag" autocomplete="off" aria-label="Search books">
+    <div class="chips">
       <div class="seg" id="fmt" role="group" aria-label="Format">
         <button data-v="" class="on">All</button>
         <button data-v="ebook">Ebook</button>
@@ -33,8 +33,6 @@
         <button data-v="reading">Reading</button>
         <button data-v="unread">Unread</button>
       </div>
-    </div>
-    <div class="row">
       <label class="sort">Sort
         <select id="sort">
           <option value="author">Author</option>
@@ -51,8 +49,19 @@
   </div>
 </header>
 
-<main id="case" class="case"></main>
+<main id="case" class="case" aria-label="Bookcase"></main>
 <p class="empty" id="empty" hidden>No books match that.</p>
+
+<!-- one shared pull-out: the hovered / focused / tapped book swings out to show its cover -->
+<div id="pull" hidden>
+  <div class="box">
+    <img class="f-spine" alt="">
+    <div class="f-top"></div>
+    <div class="f-bottom"></div>
+    <img class="f-cover" alt="">
+  </div>
+  <p class="cap" id="pull-cap" aria-live="polite"></p>
+</div>
 
 <dialog id="card">
   <button class="close" aria-label="Close" data-close>×</button>
