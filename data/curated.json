@@ -1173,6 +1173,22 @@
    "isbn": "9780300209570",
    "link": "https://openlibrary.org/isbn/9780300209570",
    "cover_url": "https://covers.openlibrary.org/b/id/14420722-L.jpg"
+  },
+  {
+   "title": "Futureproof",
+   "authors": [
+    "Kevin Roose"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780593133347",
+   "link": "https://openlibrary.org/isbn/9780593133347",
+   "cover_url": "https://covers.openlibrary.org/b/id/14038538-L.jpg"
   }
  ]
 }
