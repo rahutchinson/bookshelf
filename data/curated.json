@@ -1205,6 +1205,22 @@
    "isbn": "9781416954743",
    "link": "https://openlibrary.org/isbn/9781416954743",
    "cover_url": "https://covers.openlibrary.org/b/id/2762502-L.jpg"
+  },
+  {
+   "title": "Secret Houston: A Guide to the Weird, Wonderful, and Obscure",
+   "authors": [
+    "William Dylan Powell"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781681062099",
+   "link": "https://openlibrary.org/isbn/9781681062099",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1681062097.01.LZZZZZZZ.jpg"
   }
  ]
 }
