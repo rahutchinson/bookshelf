@@ -42,6 +42,7 @@ def split_title(title):
     t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", title or "")   # "(… Series)", "[50th Anniversary Edition]"
     t = re.sub(r",\s*(revised|updated|expanded|new edition|anniversary)\b.*$", "", t, flags=re.I)
     t = re.sub(r"\s+a\s+novel\s*$", "", t, flags=re.I)   # "… Universe A Novel"
+    t = re.sub(r"\s+[-–—]+\s+", ": ", t, count=1)          # "Blackcollar - The Judas Solution"
     main, _, sub = t.partition(":")
     sub = sub.strip()
     if NOISE_SUB.search(sub):
