@@ -1302,6 +1302,22 @@
    "isbn": "9780593476093",
    "link": "https://openlibrary.org/isbn/9780593476093",
    "cover_url": "https://covers.openlibrary.org/b/id/14601155-L.jpg"
+  },
+  {
+   "title": "Fierce Conversations",
+   "authors": [
+    "Susan Scott"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780425193372",
+   "link": "https://openlibrary.org/isbn/9780425193372",
+   "cover_url": "https://covers.openlibrary.org/b/id/272648-L.jpg"
   }
  ]
 }
