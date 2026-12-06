@@ -1189,6 +1189,22 @@
    "isbn": "9780593133347",
    "link": "https://openlibrary.org/isbn/9780593133347",
    "cover_url": "https://covers.openlibrary.org/b/id/14038538-L.jpg"
+  },
+  {
+   "title": "Steve & Me",
+   "authors": [
+    "Terri Irwin"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781416954743",
+   "link": "https://openlibrary.org/isbn/9781416954743",
+   "cover_url": "https://covers.openlibrary.org/b/id/2762502-L.jpg"
   }
  ]
 }
