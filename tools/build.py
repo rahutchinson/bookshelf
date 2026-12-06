@@ -270,10 +270,16 @@ def attach_covers(books, covers_dir, manifest, offline):
         try:
             if src and src.exists():
                 stamp = "file:" + sha1_file(src)
-                # a cover already here with no recorded source is adopted as it is
-                if not dest.exists() or m.get("cover_src", stamp) != stamp:
+                # a cover already here with no recorded Calibre source is adopted as it is
+                known = m.get("cover_src", "")
+                if not dest.exists() or (known.startswith("file:") and known != stamp):
                     save_cover(Image.open(src), dest)
                 m["cover_src"] = stamp
+            elif url and b["id"].startswith("c"):
+                # a Calibre book built without the library: its cover belongs to the nightly sync
+                if not dest.exists() and not offline:
+                    req = urllib.request.Request(url, headers={"User-Agent": "bookshelf-build/2.0"})
+                    save_cover(Image.open(BytesIO(urllib.request.urlopen(req, timeout=20).read())), dest)
             elif url:
                 stamp = "url:" + url
                 if not dest.exists() or m.get("cover_src", stamp) != stamp:

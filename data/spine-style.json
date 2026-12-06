@@ -1,5 +1,5 @@
 {
- "_readme": "Hand-set spine design per book, chosen by looking at each cover (review with tools/spine_sheet.py). Key: book id, title slug or ISBN. font: one of the classes in tools/spinegen.py FACES. case: upper|asis|lower. fg/bg/accent: hex (accent colours the author). zones: [[start 0-1, hex], ...] hard-edged colour blocks top to bottom. track: letter-spacing in em. title/author: text overrides. Books not listed get colours and a typeface worked out from the cover.",
+ "_readme": "Hand-set spine design per book, chosen by looking at each cover (review with tools/spine_sheet.py). Key: book id, title slug or ISBN. font: one of the classes in tools/spinegen.py FACES. case: upper|asis|lower. fg/bg/accent: hex (accent colours the author). zones: [[start 0-1, hex], ...] hard-edged colour blocks top to bottom. track: letter-spacing in em. title/author: text overrides. lines: 1 or 2 forces the title onto one or two lines. Books not listed get colours and a typeface worked out from the cover.",
  "k3a7aabd9f6": {
   "#": "Uncomfortable Conversations",
   "font": "slab",
@@ -25,7 +25,8 @@
   ],
   "accent": "#f58a3c",
   "track": 0.06,
-  "title": "Uncomfortable Conversations with a Black Man"
+  "title": "Uncomfortable Conversations with a Black Man",
+  "lines": 2
  },
  "c12": {
   "#": "I, Robot",

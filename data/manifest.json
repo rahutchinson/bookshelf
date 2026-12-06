@@ -5,7 +5,7 @@
   "cover_sha1": "aa1603022c351000fcede6d257e283ba168c2ebb",
   "spine_bg": "#6b4a2c",
   "spine_fg": "#f4efe6",
-  "spine_hash": "8f1f9ec7f8268a1f985fce6223858965cff8b65e",
+  "spine_hash": "184d883968b6c3be132be602e44b59c0aba0ca30",
   "spine_src": "gen",
   "spine_w": 49
  },
@@ -15,7 +15,7 @@
   "cover_sha1": "12b0aa3b5cd483bf459ae8e246ec14c8662b525e",
   "spine_bg": "#7c1712",
   "spine_fg": "#f4ecd8",
-  "spine_hash": "46c1eaa5e7552dfbb1768d25963572fdb93c7eee",
+  "spine_hash": "1867a5658153cd24d6955fbcc4bc94c2e384f4c8",
   "spine_src": "gen",
   "spine_w": 97
  },
@@ -23,10 +23,9 @@
   "color": "#5d3f2d",
   "cover_ar": 0.658,
   "cover_sha1": "779d0235f3114616e040324f40a8612fc073df16",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51aBK9h0l5L.jpg",
   "spine_bg": "#1d4d57",
   "spine_fg": "#f2a01e",
-  "spine_hash": "7fba90990cb5bceb1df4faa8ecd559d2a227a922",
+  "spine_hash": "cff2357e80b7ade0f23cdc98e754a6dafb2b3463",
   "spine_src": "gen",
   "spine_w": 125
  },
@@ -36,7 +35,7 @@
   "cover_sha1": "2db07f243d35a321c7b7566fb6d2b880b6cc19af",
   "spine_bg": "#8fbdd4",
   "spine_fg": "#111111",
-  "spine_hash": "da9b1f4d6c4b72befd0e83a9d43578e9ea6d1d13",
+  "spine_hash": "7ab8b0c8b1efd4a7921003608d9f743325b26de2",
   "spine_src": "gen",
   "spine_w": 146
  },
@@ -44,10 +43,9 @@
   "color": "#475b9c",
   "cover_ar": 0.637,
   "cover_sha1": "8436f337e427f52f65af8e8832aba39909b66acd",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51b8AObCL1L.jpg",
   "spine_bg": "#1c2052",
   "spine_fg": "#ffffff",
-  "spine_hash": "0218f0fa9a8ed9d0d8eca6d81838c57d902c4ebf",
+  "spine_hash": "e305866bce5be26bdc712562f251384b08f458ad",
   "spine_src": "gen",
   "spine_w": 136
  },
@@ -55,10 +53,9 @@
   "color": "#482110",
   "cover_ar": 0.7073,
   "cover_sha1": "a3ef57debeae8bf493576eb6605c03b51159e115",
-  "cover_src": "url:https://m.media-amazon.com/images/I/513erhF-l2L.jpg",
   "spine_bg": "#5a2c12",
   "spine_fg": "#e2a63a",
-  "spine_hash": "7556fb738c8caeb57d0cbffb570b0239df37f49b",
+  "spine_hash": "b6628e28285a50a510c67e3d42f174f72d070a23",
   "spine_src": "gen",
   "spine_w": 74
  },
@@ -66,10 +63,9 @@
   "color": "#dd883d",
   "cover_ar": 0.6574,
   "cover_sha1": "9eef2459d1d7d43c0bfd9ff3be4a6ee38148764f",
-  "cover_src": "url:https://m.media-amazon.com/images/I/4164GkhDBXL.jpg",
   "spine_bg": "#d9601f",
   "spine_fg": "#ffffff",
-  "spine_hash": "9ce789931c4c9bda8ec65890683b1b270330fbd7",
+  "spine_hash": "7b427c6eeabbaeaa2d634bc769dc5ada849bd3f8",
   "spine_src": "gen",
   "spine_w": 105
  },
@@ -77,10 +73,9 @@
   "color": "#252324",
   "cover_ar": 0.6574,
   "cover_sha1": "eff6faae16f6c084bedc9858826020ceba68c983",
-  "cover_src": "url:https://m.media-amazon.com/images/I/41VSLogTOvL.jpg",
   "spine_bg": "#161616",
   "spine_fg": "#f4f4f4",
-  "spine_hash": "97fef95293f96376383438e6dd731d5c73322bf8",
+  "spine_hash": "bb17742049c2e799fe54fdb227a3bd07ae474484",
   "spine_src": "gen",
   "spine_w": 109
  },
@@ -90,7 +85,7 @@
   "cover_sha1": "344ce23dda2c0a002a888cdc7efc5ebb088853c8",
   "spine_bg": "#2b3a30",
   "spine_fg": "#cda95e",
-  "spine_hash": "9d9c52b614fb62df7996b088c4b705c9ddd55a90",
+  "spine_hash": "da438ffff5425bd6007f705642af50718a9c7427",
   "spine_src": "gen",
   "spine_w": 37
  },
@@ -98,10 +93,9 @@
   "color": "#1b3d7a",
   "cover_ar": 0.6608,
   "cover_sha1": "f3579c2af8c4b9b0cd065b58c7f708554f3a2442",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51c6PKzjPLL.jpg",
   "spine_bg": "#1c4c96",
   "spine_fg": "#a7d477",
-  "spine_hash": "1b932e05514c58330fc27e77bb5cc16d950bd4e1",
+  "spine_hash": "890ef0ebad717121b1844c857be693881e67c7f3",
   "spine_src": "gen",
   "spine_w": 121
  },
@@ -111,7 +105,7 @@
   "cover_sha1": "1bf3c295df1975e161e5bcc2423d27228dcb3718",
   "spine_bg": "#1c1611",
   "spine_fg": "#f08a2e",
-  "spine_hash": "d66780728a3003238e8310a2ea3688762af35b59",
+  "spine_hash": "d8d570d6b7cd055625f50b4ffd2fb0180f683ffd",
   "spine_src": "gen",
   "spine_w": 115
  },
@@ -121,7 +115,7 @@
   "cover_sha1": "5b7e48479e54ed98ecd3ae5eae8d704676871818",
   "spine_bg": "#1c1b1e",
   "spine_fg": "#f2efe8",
-  "spine_hash": "943487a134864e1d6236882107b36ab0e27092e5",
+  "spine_hash": "6dee60699ae1c02d329c5026c81d7f8d161a747a",
   "spine_src": "gen",
   "spine_w": 234
  },
@@ -131,7 +125,7 @@
   "cover_sha1": "5bbed16644dfcc700ae8c1c179db325178bdf51d",
   "spine_bg": "#f6ecd9",
   "spine_fg": "#1c56a8",
-  "spine_hash": "271d88e67b390dae88f4d977ed2c9ee37edc9300",
+  "spine_hash": "0e1a554b8ff7ef0c72e537138d5646552101b5f4",
   "spine_src": "gen",
   "spine_w": 87
  },
@@ -141,7 +135,7 @@
   "cover_sha1": "a1ea5bda993c87f9211eb1269e1718bf2c61c119",
   "spine_bg": "#14161a",
   "spine_fg": "#f1f1f1",
-  "spine_hash": "072be8953d17ab15b5a8c5dc338bf28b6be1d907",
+  "spine_hash": "92a867c7ca0590be6c1ff2dd089d8e4e21903729",
   "spine_src": "gen",
   "spine_w": 108
  },
@@ -151,7 +145,7 @@
   "cover_sha1": "fb88fd2b21697adba53c0726db595203ccc0c78e",
   "spine_bg": "#8c2a1c",
   "spine_fg": "#f6e9dc",
-  "spine_hash": "f71ffd10b8a0e1f8825c05db2cc03527afd71e9c",
+  "spine_hash": "2ed85afa00f7ec448b76f9e6e7f573c0926a5b7f",
   "spine_src": "gen",
   "spine_w": 87
  },
@@ -159,10 +153,9 @@
   "color": "#4c4325",
   "cover_ar": 0.663,
   "cover_sha1": "d22b54e9f1bcda737558032e5bfd6d75286f995f",
-  "cover_src": "url:https://m.media-amazon.com/images/I/51T7PRuzilL.jpg",
   "spine_bg": "#0c0c0c",
   "spine_fg": "#e3bd45",
-  "spine_hash": "f10ed4de1c4aab3fe17e0286263adf6cb02c3eb9",
+  "spine_hash": "774bcb972152705e1235591c9f5d75fb1723b9ba",
   "spine_src": "gen",
   "spine_w": 161
  },
@@ -172,7 +165,7 @@
   "cover_sha1": "603df038dc7ec765f46e989bd1e7f805d4337c62",
   "spine_bg": "#1b9ad6",
   "spine_fg": "#ffffff",
-  "spine_hash": "415e9403cbcc816f1861b5bc216f9a1f8b6638ca",
+  "spine_hash": "e294cb6add12ba0834d90a7c7f76760f753a0b68",
   "spine_src": "gen",
   "spine_w": 88
  },
@@ -180,10 +173,9 @@
   "color": "#4a3740",
   "cover_ar": 0.663,
   "cover_sha1": "90bd488195effed617f9becaa484ec9e69e9a54a",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51IUteV-e7L.jpg",
   "spine_bg": "#191313",
   "spine_fg": "#f5a11c",
-  "spine_hash": "cc1d936a8422ca33547499174fba366f5113f7d1",
+  "spine_hash": "96507f7e2b52f1c6e1fb65e50ebb8499ffb57880",
   "spine_src": "gen",
   "spine_w": 133
  },
@@ -195,7 +187,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/P/1447273303.01.jpg",
   "spine_bg": "#0a0f0d",
   "spine_fg": "#f2f2f2",
-  "spine_hash": "fda1dd9ad24754b469d2f937e2fdd4072e687d21",
+  "spine_hash": "6f3439f519cbe5a1f24772fd43cccef29c6303c3",
   "spine_src": "gen",
   "spine_w": 169
  },
@@ -207,7 +199,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/51ggntbLNkL.jpg",
   "spine_bg": "#1f49d8",
   "spine_fg": "#f4ea2a",
-  "spine_hash": "2b51d0965f24090c1e165680af2514d8e2e8ae1c",
+  "spine_hash": "bdceb94298eb47999020c9e8ba391d0f182aa9f8",
   "spine_src": "gen",
   "spine_w": 96
  },
@@ -219,7 +211,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/417Y7P8kW0L.jpg",
   "spine_bg": "#2a2c33",
   "spine_fg": "#e2b23f",
-  "spine_hash": "024b5300f7f63d2dbc09f4f6f4f02f8f879a8630",
+  "spine_hash": "7006bf41d17069e70fadb10a593a8a0e49f0b2c9",
   "spine_src": "gen",
   "spine_w": 71
  },
@@ -231,7 +223,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41u6Gt5MRsL.jpg",
   "spine_bg": "#e8e8e8",
   "spine_fg": "#e0161c",
-  "spine_hash": "d2f207f6b18e83af6f9c1d572fab9b14d5e57a83",
+  "spine_hash": "67f1dbbf5450ac34223e9a9f9d1d6fd77ebd8186",
   "spine_src": "gen",
   "spine_w": 100
  },
@@ -243,7 +235,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41Y44gyo4ZL._SX331_BO1,204,203,200_.jpg",
   "spine_bg": "#fbf9f3",
   "spine_fg": "#1b1b1b",
-  "spine_hash": "864f6d9ede103854823d93848de483a6843b88d7",
+  "spine_hash": "cdf6d0807ae608e0d8f154209b78d00c9167a114",
   "spine_src": "gen",
   "spine_w": 89
  },
@@ -255,7 +247,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/51+2IJjTVdL.jpg",
   "spine_bg": "#f7f4ec",
   "spine_fg": "#161616",
-  "spine_hash": "671fb934666d20035ff5feb16d20e1a1fc1e45fb",
+  "spine_hash": "d164c4a20b8c0cde7125c1300c6940081ed97d48",
   "spine_src": "gen",
   "spine_w": 65
  },
@@ -267,7 +259,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/51NMJVb6ToL.jpg",
   "spine_bg": "#0f3a2c",
   "spine_fg": "#dff3ff",
-  "spine_hash": "1af44ade58495a83ca26f8e1da0ef99393370553",
+  "spine_hash": "5198d0f1eaec1058734cd72bde5889afa12a0a05",
   "spine_src": "gen",
   "spine_w": 80
  },
@@ -279,7 +271,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/61WlAjE4VeL.jpg",
   "spine_bg": "#0e1b3d",
   "spine_fg": "#f1e7d0",
-  "spine_hash": "ca5552440b88c1bbb1fdd56c66c1be9b17d0182f",
+  "spine_hash": "00ac32200ae232d8cc3c6d2acd482d1b5674cc69",
   "spine_src": "gen",
   "spine_w": 68
  },
@@ -291,7 +283,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51pFxsfQ79L.jpg",
   "spine_bg": "#2a1038",
   "spine_fg": "#ffffff",
-  "spine_hash": "ddfe774fe864a2893002e3704e21d1b517c64137",
+  "spine_hash": "f6eafb3017bfc1997b808a2417ecbf0ca8d77fd8",
   "spine_src": "gen",
   "spine_w": 94
  },
@@ -303,7 +295,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51Ifk9JlH-L.jpg",
   "spine_bg": "#10150f",
   "spine_fg": "#45b8ee",
-  "spine_hash": "eb4fb54926938b01b92e731ccb54d35396f31e88",
+  "spine_hash": "da0502d74c59a9331e81d02b1cda69befd41b488",
   "spine_src": "gen",
   "spine_w": 85
  },
@@ -315,7 +307,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41innd7H0aL.jpg",
   "spine_bg": "#ededed",
   "spine_fg": "#1d2340",
-  "spine_hash": "95e751d593550088225211637e42aee86f0c4936",
+  "spine_hash": "e80a9d9fa8ffd0ff39514d03762886cd681f63e9",
   "spine_src": "gen",
   "spine_w": 117
  },
@@ -327,7 +319,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/51HsFY3rRBL.jpg",
   "spine_bg": "#2a2a2b",
   "spine_fg": "#f1e42a",
-  "spine_hash": "ee1ee40699dce5d2c63be9f49796285dbf399a87",
+  "spine_hash": "956c2d877cca4c356746521731aebc50b36550b0",
   "spine_src": "gen",
   "spine_w": 94
  },
@@ -339,7 +331,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41YLxEU6vuL.jpg",
   "spine_bg": "#f4efe3",
   "spine_fg": "#1a1a1a",
-  "spine_hash": "f304576311dd504fa420a44e60e487f319065708",
+  "spine_hash": "2e2a4976db318944cdcb4634e77df6c2b9a0bffc",
   "spine_src": "gen",
   "spine_w": 80
  },
@@ -351,7 +343,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/41rah36BkWL.jpg",
   "spine_bg": "#f4511e",
   "spine_fg": "#ffffff",
-  "spine_hash": "5889d8ffb12d27450a7022f81f90c29a74e4b6eb",
+  "spine_hash": "bd84310d099e2f19bd65ec39c96a8a40b32a6e7e",
   "spine_src": "gen",
   "spine_w": 114
  },
@@ -363,7 +355,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/31SRa7feOPL.jpg",
   "spine_bg": "#e3a57b",
   "spine_fg": "#1d1410",
-  "spine_hash": "00a8ff129b60b63af80482ba58aa02b41689224e",
+  "spine_hash": "efa0344df9708b61763c72dbbdbb62189ecb8f3d",
   "spine_src": "gen",
   "spine_w": 75
  },
@@ -375,7 +367,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/415UN1BCWkL.jpg",
   "spine_bg": "#1b1d21",
   "spine_fg": "#b9d6d3",
-  "spine_hash": "752e7ce87b570efe289fc6086cf95f5ebdce315b",
+  "spine_hash": "5560b619df14e9556bfe4e2c76e4a0b4dadc95c2",
   "spine_src": "gen",
   "spine_w": 81
  },
@@ -387,7 +379,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/61cgzGbiT2L.jpg",
   "spine_bg": "#4f3a22",
   "spine_fg": "#dcb85e",
-  "spine_hash": "278e4a448c4d44ac9446e1ee7d36dbf4a11ca8eb",
+  "spine_hash": "cec853cd357c74db3affff28664e6ca0ea602f0f",
   "spine_src": "gen",
   "spine_w": 119
  },
@@ -399,7 +391,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/416UD4D+vyL.jpg",
   "spine_bg": "#ccd4c1",
   "spine_fg": "#2b3223",
-  "spine_hash": "a25d204997ddaa4ec56e72018148bd68fe3ddc1d",
+  "spine_hash": "3f3d5558579bef2cf537f7885814418844196315",
   "spine_src": "gen",
   "spine_w": 58
  },
@@ -411,7 +403,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/41dlXkDZjXL.jpg",
   "spine_bg": "#56645c",
   "spine_fg": "#ffffff",
-  "spine_hash": "b5390b3d29828a77dcc38882a664af6983a87643",
+  "spine_hash": "2fc2dd87f3ce81d60c2ca6a19160ef3c538069fc",
   "spine_src": "gen",
   "spine_w": 47
  },
@@ -423,7 +415,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/412FWZS6qyL.jpg",
   "spine_bg": "#3a3a3c",
   "spine_fg": "#b9cbdc",
-  "spine_hash": "6ae10e98140c24b18cd800a37b484ad12906db9a",
+  "spine_hash": "9835b19911c886a66a799c47a15b16b6c4e99e0c",
   "spine_src": "gen",
   "spine_w": 41
  },
@@ -435,7 +427,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/41B551UQg0L.jpg",
   "spine_bg": "#1c2028",
   "spine_fg": "#5aa8e8",
-  "spine_hash": "c1a753d63c05337e6ab46058283fe380a6cec365",
+  "spine_hash": "8426577b6330b78f8709d57b1704c2f88cc79767",
   "spine_src": "gen",
   "spine_w": 95
  },
@@ -447,7 +439,7 @@
   "cover_src": "url:https://books.google.com/books/publisher/content?id=ho-rEAAAQBAJ&pg=PP1&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U1WbzKvpGMvYD4ZbMltrIZSN0eyVg&w=1280",
   "spine_bg": "#0f2a44",
   "spine_fg": "#f3dfae",
-  "spine_hash": "db9000d990dd95b3dbf5a591782a088d23a1b330",
+  "spine_hash": "5648df0658bb5e2d0c7f56cade85a6abc3202952",
   "spine_src": "gen",
   "spine_w": 83
  },
@@ -459,7 +451,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41fpZd9nBFL.jpg",
   "spine_bg": "#48484a",
   "spine_fg": "#f1f1f1",
-  "spine_hash": "65d1b78f8833043390794e0ae5313da2fcc94491",
+  "spine_hash": "b09c78ad42e3956352b4fa12127446d18cab80b6",
   "spine_src": "gen",
   "spine_w": 236
  },
@@ -471,7 +463,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg",
   "spine_bg": "#0f2c14",
   "spine_fg": "#ffffff",
-  "spine_hash": "1189dbbea66acf5a6879e3d4ba5803663be1af3a",
+  "spine_hash": "b478b21ecf4aef1b85bdaca1c88f89569ad2b083",
   "spine_src": "gen",
   "spine_w": 85
  },
@@ -483,7 +475,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51NfmrVNKdL.jpg",
   "spine_bg": "#29292b",
   "spine_fg": "#ffffff",
-  "spine_hash": "619dc352fc38c42e8bd707c149cf4c4f0697d0b4",
+  "spine_hash": "2b02c502902ce6777e0055c885de277f27492943",
   "spine_src": "gen",
   "spine_w": 108
  },
@@ -495,7 +487,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/41oEMTAZS8L.jpg",
   "spine_bg": "#1d494c",
   "spine_fg": "#d29b62",
-  "spine_hash": "80cc1827bbd5f1d3e83bc2e5ed9e59c5f6a6adfc",
+  "spine_hash": "2122e26bff6b8c0e822d7197cacace09ecd32578",
   "spine_src": "gen",
   "spine_w": 56
  },
@@ -507,7 +499,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41TgmVhsSrL.jpg",
   "spine_bg": "#14181d",
   "spine_fg": "#4cc9b8",
-  "spine_hash": "dd3ddc54e3654de0ccd46a7f13d4840913131ddf",
+  "spine_hash": "21014848da8ea2fafe29a0471648492cc178fbe4",
   "spine_src": "gen",
   "spine_w": 98
  },
@@ -519,7 +511,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41AufDjJYNL.jpg",
   "spine_bg": "#ffffff",
   "spine_fg": "#111111",
-  "spine_hash": "46c604c7c1a7c6935582259220f1c1b8314aee5f",
+  "spine_hash": "258b61b3814eda7a04d4639e10f4d95db88cdfd2",
   "spine_src": "gen",
   "spine_w": 124
  },
@@ -531,7 +523,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/51N1kXp7tPL.jpg",
   "spine_bg": "#fab81e",
   "spine_fg": "#1d1a4f",
-  "spine_hash": "ea47d99b8e64bd74d5347e46b643dec03ad41d35",
+  "spine_hash": "ad24b2849896abef9f133be6cf9eabd1597645ce",
   "spine_src": "gen",
   "spine_w": 149
  },
@@ -543,7 +535,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41r+aEX8ifL.jpg",
   "spine_bg": "#171c26",
   "spine_fg": "#2fd6c9",
-  "spine_hash": "5798ffc53265df5638c33b4ceb259a57784131b9",
+  "spine_hash": "9bd3463be424e46d9d417d833371e77e69c009d0",
   "spine_src": "gen",
   "spine_w": 74
  },
@@ -555,7 +547,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41xNw77nsCL.jpg",
   "spine_bg": "#eadfca",
   "spine_fg": "#2b2622",
-  "spine_hash": "2e81d88ea466618062304721d6228ebf4723d0ec",
+  "spine_hash": "3d478ea50a07e95a942892f1b9e99745f52fa9eb",
   "spine_src": "gen",
   "spine_w": 79
  },
@@ -567,7 +559,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/415Af7hKffL.jpg",
   "spine_bg": "#ffffff",
   "spine_fg": "#111111",
-  "spine_hash": "cdc73cfc5f0d56cf22d80f100cfbbc72e9c71277",
+  "spine_hash": "843fc7f24725fc11265a595c57f8cf236d3836b7",
   "spine_src": "gen",
   "spine_w": 89
  },
@@ -579,7 +571,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51msm-pvCEL.jpg",
   "spine_bg": "#f1ece2",
   "spine_fg": "#7a4a14",
-  "spine_hash": "68a37b73df15480c8c6d2a49b160f26cd1f59333",
+  "spine_hash": "d71ef17bd978484c769f398254ee0e2449268246",
   "spine_src": "gen",
   "spine_w": 158
  },
@@ -591,7 +583,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41HXEG13EKL.jpg",
   "spine_bg": "#15110d",
   "spine_fg": "#c9a04a",
-  "spine_hash": "7dca9210bb59a208c9681704cbddb25e58f5cb56",
+  "spine_hash": "892b9cb01169ffaacc9dfa4ece473d77790117c2",
   "spine_src": "gen",
   "spine_w": 65
  },
@@ -603,7 +595,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41LTPLNF5tL.jpg",
   "spine_bg": "#e0dbbe",
   "spine_fg": "#22302b",
-  "spine_hash": "66ae2e21c8710e7218db76320accac08287c3e99",
+  "spine_hash": "60f86030f84760b4315e6a9e09cf6d379dfeb2b5",
   "spine_src": "gen",
   "spine_w": 74
  },
@@ -615,7 +607,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/41uyZGQGNIS._SY346_.jpg",
   "spine_bg": "#6d6a48",
   "spine_fg": "#ffffff",
-  "spine_hash": "590d113b94c6ffc1da401d84375969a9b491f38b",
+  "spine_hash": "5bc0a8bac2dc9b849fd6a37ff92d90df6001aeb3",
   "spine_src": "gen",
   "spine_w": 61
  },
@@ -627,7 +619,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51z6Kmz9LwL.jpg",
   "spine_bg": "#3d4d8a",
   "spine_fg": "#ffffff",
-  "spine_hash": "90f6a313a47fed13009b77b0d1b46ed51bf625a2",
+  "spine_hash": "256fce5444e687a503fcbfe1b6232a751b9c1ba9",
   "spine_src": "gen",
   "spine_w": 45
  },
@@ -639,7 +631,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/51ZSpMl1-LL.jpg",
   "spine_bg": "#ffffff",
   "spine_fg": "#1c1c1c",
-  "spine_hash": "6ed07bcf494bcb587e4bbab0d16d0bb27caa8306",
+  "spine_hash": "4e185bc492ce35b795877b1a0a0d12957df28a6d",
   "spine_src": "gen",
   "spine_w": 147
  },
@@ -651,7 +643,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41+L9Q+rCLL.jpg",
   "spine_bg": "#e9562a",
   "spine_fg": "#c5edf5",
-  "spine_hash": "d99d2341282ae2ddd7380533cdcc5faeb62d71a9",
+  "spine_hash": "20c540e63c05a0fc2fe1d58213c44717a7dee3bc",
   "spine_src": "gen",
   "spine_w": 171
  },
@@ -663,7 +655,7 @@
   "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/5113dpyAPxL.jpg",
   "spine_bg": "#b3141a",
   "spine_fg": "#ffffff",
-  "spine_hash": "0a845c3980459007cb5043e71e8bffeb1667b7d1",
+  "spine_hash": "c4cd42e266b8aecccff6d9772c6f6bcb0278d85a",
   "spine_src": "gen",
   "spine_w": 86
  },
@@ -675,7 +667,7 @@
   "cover_src": "url:https://m.media-amazon.com/images/I/91v+uOTqnzL._SY466_.jpg",
   "spine_bg": "#121212",
   "spine_fg": "#f2e6c8",
-  "spine_hash": "8b8e496f7de32a142780eda493113c4453ae44db",
+  "spine_hash": "46e3511ecdb4d60189ff1c0187ece58895b0d453",
   "spine_src": "gen",
   "spine_w": 82
  }

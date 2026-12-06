@@ -23,7 +23,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from sizes import h01, spine_title
 
-GEN_VERSION = "7"   # bump to re-render every generated spine
+GEN_VERSION = "8"   # bump to re-render every generated spine
 H = 1000
 
 # class -> (font file, set the title in capitals by default)
@@ -316,7 +316,7 @@ def render(book, cover_path, fonts_dir, style=None):
         frac = float(style.get("size") or (0.50 + 0.16 * h01(bid, "size")))
         length = bottom - top - int(H * 0.02)
         m = _fit(title, path, length, W * frac, track)
-        if m.height < W * 0.30 and W >= 64 and len(words) > 1:
+        if len(words) > 1 and (style.get("lines") == 2 or (m.height < W * 0.30 and W >= 64 and style.get("lines") != 1)):
             # a long title on a fat spine: two lines read better than one small one
             l1, l2 = _two_lines(words)
             m1, m2 = (_fit(s, path, length, W * 0.30, track) for s in (l1, l2))
