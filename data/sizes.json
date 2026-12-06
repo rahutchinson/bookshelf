@@ -295,6 +295,16 @@
   "publisher": "Tor",
   "src": "openlibrary"
  },
+ "isbn:9780812972153": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 20.1,
+  "pages": 368,
+  "publisher": "Random House Trade Paperbacks",
+  "src": "openlibrary",
+  "t_cm": 2.29,
+  "w_cm": 13.2
+ },
  "isbn:9781416520658": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
