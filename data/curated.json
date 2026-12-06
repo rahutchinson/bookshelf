@@ -1334,6 +1334,22 @@
    "isbn": "9781416520658",
    "link": "https://openlibrary.org/isbn/9781416520658",
    "cover_url": "https://covers.openlibrary.org/b/id/759848-L.jpg"
+  },
+  {
+   "title": "The Meaning of It All",
+   "authors": [
+    "Richard P. Feynman"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780465023943",
+   "link": "https://openlibrary.org/isbn/9780465023943",
+   "cover_url": "https://covers.openlibrary.org/b/id/298532-L.jpg"
   }
  ]
 }
