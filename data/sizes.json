@@ -275,6 +275,16 @@
   "publisher": "HarperCollins Publishers",
   "src": "openlibrary"
  },
+ "isbn:9780063382930": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 16.0,
+  "pages": 384,
+  "publisher": "Harper",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 2.03,
+  "w_cm": 13.0
+ },
  "isbn:9780241756409": {
   "fetched": "2026-12-06",
   "h_cm": 18.0,

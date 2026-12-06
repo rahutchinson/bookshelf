@@ -724,6 +724,18 @@
   "spine_src": "gen",
   "spine_w": 81
  },
+ "kd03046f09f": {
+  "added": "2026-12-06",
+  "color": "#aa3e3f",
+  "cover_ar": 0.6579,
+  "cover_sha1": "e86e5f03af4bccdcea93da9697ef84a6720687ff",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15150067-L.jpg",
+  "spine_bg": "#49614e",
+  "spine_fg": "#a4b1a8",
+  "spine_hash": "d764bc901ead474ee2f1e791ec9bbf859a5aa6f6",
+  "spine_src": "gen",
+  "spine_w": 127
+ },
  "kd184f06a04": {
   "added": "",
   "color": "#2c271b",
