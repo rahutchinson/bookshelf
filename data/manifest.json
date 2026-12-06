@@ -472,6 +472,18 @@
   "spine_src": "gen",
   "spine_w": 92
  },
+ "k3f1cfe2215": {
+  "added": "2026-12-06",
+  "color": "#120607",
+  "cover_ar": 0.666,
+  "cover_sha1": "8a93f88575483c7eb2a8bffd83817bff0842b4bd",
+  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/P/1612001939.01.LZZZZZZZ.jpg",
+  "spine_bg": "#140405",
+  "spine_fg": "#e8e6e4",
+  "spine_hash": "f257d20e0e3233a5689344cf5e84706c245cf130",
+  "spine_src": "gen",
+  "spine_w": 119
+ },
  "k4442f7fe70": {
   "added": "2026-12-06",
   "color": "#ccc9c1",
