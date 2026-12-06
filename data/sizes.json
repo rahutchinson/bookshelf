@@ -347,6 +347,13 @@
   "t_cm": 2.29,
   "w_cm": 13.2
  },
+ "isbn:9780813595832": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 302,
+  "publisher": "Rutgers University Press Classics",
+  "src": "openlibrary"
+ },
  "isbn:9780857501004": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
