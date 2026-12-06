@@ -279,6 +279,12 @@
   "t_cm": 1.0,
   "w_cm": 11.0
  },
+ "isbn:9780307739452": {
+  "fetched": "2026-12-06",
+  "pages": 256,
+  "publisher": "Vintage Books",
+  "src": "openlibrary"
+ },
  "isbn:9780765397539": {
   "fetched": "2026-12-06",
   "pages": 158,

@@ -400,6 +400,18 @@
   "spine_src": "gen",
   "spine_w": 92
  },
+ "k3fb8713a40": {
+  "added": "2026-12-06",
+  "color": "#ee4b3c",
+  "cover_ar": 0.6475,
+  "cover_sha1": "0d1af2697f95e1e2dd742af0ecd66eb8e7bfbe54",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7792089-L.jpg",
+  "spine_bg": "#e94b3c",
+  "spine_fg": "#772520",
+  "spine_hash": "bb35652a9e267c4020c9a093fe35b990bd3d53df",
+  "spine_src": "gen",
+  "spine_w": 71
+ },
  "k48c811c740": {
   "added": "",
   "color": "#59432c",
