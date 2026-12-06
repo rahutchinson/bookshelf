@@ -222,15 +222,15 @@
  },
  "k0776abcf3b": {
   "added": "",
-  "color": "#0b0b0f",
-  "cover_ar": 0.658,
-  "cover_sha1": "6a997a071272ec98e8f80b89eb296d9bbd81cec8",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/417Y7P8kW0L.jpg",
+  "color": "#171616",
+  "cover_ar": 0.6632,
+  "cover_sha1": "61ba4903e18166edb1435dacfb21b0ba317e1bbd",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8788773-L.jpg",
   "spine_bg": "#62656c",
   "spine_fg": "#f3cf68",
-  "spine_hash": "478433c06d9e993b3e2108fc2928f754c953d3c8",
+  "spine_hash": "4f093af3ebacc682535a802e454c8b17361767d2",
   "spine_src": "gen",
-  "spine_w": 80
+  "spine_w": 69
  },
  "k0d87a21214": {
   "added": "2026-12-06",

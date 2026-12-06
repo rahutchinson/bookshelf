@@ -322,6 +322,12 @@
   "t_cm": 3.3,
   "w_cm": 13.7
  },
+ "isbn:9780399592096": {
+  "fetched": "2026-12-06",
+  "pages": 246,
+  "publisher": "Random House",
+  "src": "openlibrary"
+ },
  "isbn:9780486298238": {
   "fetched": "2026-12-06",
   "pages": 99,
