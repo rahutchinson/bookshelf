@@ -869,6 +869,22 @@
    "isbn": "9781250357465",
    "link": "https://openlibrary.org/isbn/9781250357465",
    "cover_url": "https://covers.openlibrary.org/b/id/14855941-L.jpg"
+  },
+  {
+   "title": "Tuesdays with Morrie",
+   "authors": [
+    "Mitch Albom"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780756767662",
+   "link": "https://openlibrary.org/isbn/9780756767662",
+   "cover_url": "https://covers.openlibrary.org/b/id/12560417-L.jpg"
   }
  ]
 }
