@@ -512,6 +512,13 @@
   "publisher": "Gallery Books",
   "src": "openlibrary"
  },
+ "isbn:9781471162381": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 336,
+  "publisher": "Simon & Schuster UK",
+  "src": "openlibrary"
+ },
  "isbn:9781501145254": {
   "fetched": "2026-12-06",
   "pages": 400,
