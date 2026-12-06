@@ -1109,6 +1109,22 @@
    "isbn": "9780486298238",
    "link": "https://openlibrary.org/isbn/9780486298238",
    "cover_url": "https://covers.openlibrary.org/b/id/312285-L.jpg"
+  },
+  {
+   "title": "The Wisdom of Crowds",
+   "authors": [
+    "James Surowiecki"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780385721707",
+   "link": "https://openlibrary.org/isbn/9780385721707",
+   "cover_url": "https://covers.openlibrary.org/b/id/243882-L.jpg"
   }
  ]
 }
