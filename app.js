@@ -35,10 +35,9 @@ const lastName = (b) => {
 const authorStr = (b) => b.authors.join(", ");
 
 function prep(b) {
-  const r = hash(b.id), r2 = hash(b.id + "h");
-  b._color = b.color || CLOTH[Math.floor(r * CLOTH.length)];
-  b._w = Math.round(26 + r * 18 + Math.min(b.title.length, 40) * 0.2);
-  b._h = Math.round(162 + r2 * 46);
+  b._color = b.color || CLOTH[Math.floor(hash(b.id) * CLOTH.length)];
+  const s = b.size || { t_cm: 2.4, h_cm: 21, w_cm: 13.9, binding: "paperback" };
+  b._t = s.t_cm; b._hc = s.h_cm; b._wc = s.w_cm; b._hard = s.binding === "hardcover";
   b._hay = [b.title, authorStr(b), b.series, (b.tags || []).join(" ")].join(" ").toLowerCase();
   return b;
 }
@@ -59,45 +58,122 @@ function filtered() {
   return list.sort(by);
 }
 
-function spine(b) {
+// ---- 3D books ----------------------------------------------------------
+// Sizes are real: SCALE px per cm. A book is a box: spine faces us, the
+// page block is on top, the front cover is the right-hand side.
+let SCALE = 9;
+const SHELF_H = () => Math.round(33 * SCALE); // tallest book ~32 cm
+
+function face(cls, css) {
+  const f = document.createElement("div");
+  f.className = "face " + cls;
+  f.style.cssText = css;
+  return f;
+}
+
+function bookBox(b) {
+  const t = Math.round(b._t * SCALE), h = Math.round(b._hc * SCALE), d = Math.round(b._wc * SCALE);
   const el = document.createElement("button");
-  el.className = "spine " + b.formats.join(" ");
-  el.style.cssText = `--c:${b._color};--t:${textOn(b._color)};--w:${b._w}px;--h:${b._h}px;--fs:${b._w < 32 ? 11 : 13}px`;
+  el.className = "book" + (b._hard ? " hard" : "");
+  el.style.cssText = `--t:${t}px;--h:${h}px;--d:${d}px;--c:${b._color}`;
   el.title = `${b.title} — ${authorStr(b)}`;
-  const st = document.createElement("span");
-  st.className = "st";
-  st.textContent = b.title;
-  const sa = document.createElement("span");
-  sa.className = "sa";
-  sa.textContent = lastName(b).slice(0, 7);
-  el.append(st, sa);
+  el.setAttribute("aria-label", el.title);
+  const spineCss = b.spine ? `background-image:url("${b.spine}")` : "";
+  const coverCss = b.cover ? `background-image:url("${b.cover}")` : "";
+  el.append(
+    face("f-spine", spineCss),
+    face("f-top", ""),
+    face("f-cover", coverCss),
+  );
+  if (!b.spine) {
+    const lab = document.createElement("span");
+    lab.className = "f-label";
+    lab.textContent = b.title;
+    el.firstChild.append(lab);
+  }
   el.onclick = () => open(b);
   return el;
 }
 
+// A short pile of books lying flat, spines out.
+function stack(books) {
+  const el = document.createElement("div");
+  el.className = "stack";
+  const widest = Math.max(...books.map((b) => b._hc));
+  el.style.width = Math.round(widest * SCALE + 6) + "px";
+  books.slice().reverse().forEach((b, i) => {
+    const t = Math.round(b._t * SCALE), h = Math.round(b._hc * SCALE);
+    const lie = document.createElement("button");
+    lie.className = "lying";
+    lie.title = `${b.title} — ${authorStr(b)}`;
+    lie.style.cssText = `--t:${t}px;--h:${h}px;--c:${b._color};--nudge:${Math.round((hash(b.id) - 0.5) * 10)}px`;
+    const img = document.createElement("div");
+    img.className = "lying-spine";
+    if (b.spine) img.style.backgroundImage = `url("${b.spine}")`;
+    lie.append(img);
+    lie.onclick = () => open(b);
+    el.prepend(lie);
+  });
+  return el;
+}
+
+function plant(seed) {
+  const p = document.createElement("div");
+  p.className = "plant p" + (Math.floor(seed * 3));
+  p.innerHTML = '<i class="leaf a"></i><i class="leaf b"></i><i class="leaf c"></i><i class="pot"></i>';
+  return p;
+}
+
 function renderShelves(list) {
   const caseEl = $("#case");
-  const inner = Math.min(caseEl.clientWidth, 1500) - 2 * 28 - 2 * 14; // case border + shelf padding
-  let row = [], used = 0;
-  const rows = [];
-  for (const b of list) {
-    if (used + b._w + 2 > inner && row.length) { rows.push(row); row = []; used = 0; }
-    row.push(b); used += b._w + 2;
+  const vw = caseEl.clientWidth;
+  SCALE = vw < 520 ? 5.5 : vw < 900 ? 7 : 9;
+  caseEl.style.setProperty("--shelf-h", SHELF_H() + "px");
+  const cs = getComputedStyle(caseEl);
+  const inner = vw - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 4 * 18 - 4; // borders + shelf padding
+
+  // turn the list into shelf items: books, an occasional flat stack
+  const items = [];
+  let lastStack = -99;
+  for (let i = 0; i < list.length; i++) {
+    const r = hash(list[i].id + "stack");
+    const run = list.slice(i, i + 2 + Math.floor(r * 2));
+    if (r < 0.12 && i - lastStack > 10 && run.length >= 2 && run.every((b) => b._hc < 26)) {
+      lastStack = i;
+      const pileH = run.reduce((s, b) => s + b._t, 0) * SCALE;
+      if (pileH < SHELF_H() * 0.6) {
+        items.push({ kind: "stack", books: run, w: Math.round(Math.max(...run.map((b) => b._hc)) * SCALE + 6) + 10 });
+        i += run.length - 1;
+        continue;
+      }
+    }
+    items.push({ kind: "book", b: list[i], w: Math.round(list[i]._t * SCALE) + 1 });
   }
-  if (row.length) rows.push(row);
+
+  const rows = [];
+  let row = [], used = 0;
+  for (const it of items) {
+    if (used + it.w > inner && row.length) { rows.push({ row, left: inner - used }); row = []; used = 0; }
+    row.push(it); used += it.w;
+  }
+  if (row.length) rows.push({ row, left: inner - used, last: true });
+
   const frag = document.createDocumentFragment();
-  rows.forEach((r, i) => {
+  rows.forEach(({ row, left, last }, ri) => {
     const shelf = document.createElement("div");
     shelf.className = "shelf";
-    const spines = r.map(spine);
-    // last row: lean the final book on a bookend
-    if (i === rows.length - 1) {
-      if (spines.length > 1) spines[spines.length - 1].classList.add("lean");
-      shelf.append(...spines);
-      const end = document.createElement("div");
-      end.className = "bookend";
-      shelf.append(end);
-    } else shelf.append(...spines);
+    for (const it of row) shelf.append(it.kind === "stack" ? stack(it.books) : bookBox(it.b));
+    const books = shelf.querySelectorAll(":scope > .book");
+    const seed = hash("shelf" + ri + row.length);
+    // a lone gap at the end: lean the last book into it
+    const lastBook = books[books.length - 1];
+    const leanRoom = lastBook ? 0.21 * parseFloat(lastBook.style.getPropertyValue("--h")) + 4 : 0;
+    if (lastBook && left > leanRoom && row.length > 3 && row[row.length - 1].kind === "book") {
+      lastBook.classList.add("lean");
+      left -= leanRoom;
+    }
+    if (left > 110 && (last || seed < 0.5)) shelf.append(plant(seed));
+    if (last) { const end = document.createElement("div"); end.className = "bookend"; shelf.append(end); }
     frag.append(shelf);
   });
   caseEl.replaceChildren(frag);

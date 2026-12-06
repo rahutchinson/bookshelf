@@ -27,8 +27,8 @@ fi
 
 python3 tools/build.py "${args[@]}"
 
-git add -A data covers
-if git diff --cached --quiet -- data/books.json covers; then
+git add -A data covers spines
+if git diff --cached --quiet -- data/books.json covers spines; then
   git reset -q
   echo "no changes"
   exit 0

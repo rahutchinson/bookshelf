@@ -20,7 +20,14 @@ from pathlib import Path
 
 from PIL import Image
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dims import attach_sizes  # noqa: E402
+from spine.generator import Book as SpineBook, generate_single_spine  # noqa: E402
+
 COVER_MAX = (360, 540)
+PX_PER_CM = 9          # CSS pixels per real centimetre on the shelf
+SPINE_SCALE = 2        # spine images are rendered at 2x for sharp text
+SPINE_VERSION = "3"    # bump to re-render every spine
 
 
 def norm_title(t, subtitle=False):
@@ -229,6 +236,10 @@ def attach_covers(books, covers_dir, cache_dir):
                     img = Image.open(src)
                     save_cover(img, dest)
                     colors[b["id"]] = {"stamp": stamp, "color": spine_color(img)}
+            elif dest.exists() and (b["id"].startswith("c") or b["id"] not in colors):
+                # no newer source here (local build, or a cache from another machine): keep it
+                if b["id"] not in colors:
+                    colors[b["id"]] = {"stamp": "kept", "color": spine_color(Image.open(dest))}
             elif url:
                 stamp = "url:" + url
                 if colors.get(b["id"], {}).get("stamp") != stamp or not dest.exists():
@@ -248,6 +259,40 @@ def attach_covers(books, covers_dir, cache_dir):
     colors_file.write_text(json.dumps({k: v for k, v in colors.items() if f"{k}.jpg" in keep}))
 
 
+def attach_spines(books, repo, cache_dir):
+    """Render a spine image per book from its cover, sized to the real book."""
+    out = repo / "spines"
+    out.mkdir(exist_ok=True)
+    cache_file = cache_dir / "spines.json"
+    cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
+    keep = set()
+    for b in books:
+        sz = b["size"]
+        w = round(sz["t_cm"] * PX_PER_CM * SPINE_SCALE)
+        h = round(sz["h_cm"] * PX_PER_CM * SPINE_SCALE)
+        dest = out / f"{b['id']}.webp"
+        cover_path = repo / b["cover"] if b["cover"] else None
+        stamp = f"{SPINE_VERSION}:{w}x{h}:{b['title']}:{','.join(b['authors'])}:" + (
+            str(cover_path.stat().st_size) if cover_path and cover_path.exists() else "-")
+        if cache.get(b["id"]) != stamp or not dest.exists():
+            try:
+                cover = Image.open(cover_path).convert("RGB") if cover_path and cover_path.exists() else None
+                img = generate_single_spine(SpineBook(b["id"], b["title"], b["authors"], b["tags"]), cover, w, h)
+                img.save(dest, "WEBP", quality=86, method=6)
+                cache[b["id"]] = stamp
+            except Exception as e:
+                print(f"spine failed for {b['title']!r}: {e}", file=sys.stderr)
+        if dest.exists():
+            b["spine"] = f"spines/{b['id']}.webp"
+            keep.add(dest.name)
+        else:
+            b["spine"] = None
+    for f in out.glob("*.webp"):
+        if f.name not in keep:
+            f.unlink()
+    cache_file.write_text(json.dumps({k: v for k, v in cache.items() if f"{k}.webp" in keep}))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--calibre", type=Path)
@@ -255,12 +300,21 @@ def main():
     ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parent.parent)
     a = ap.parse_args()
 
-    cal = calibre_books(a.calibre, a.appdb) if a.calibre else []
+    if a.calibre:
+        cal = calibre_books(a.calibre, a.appdb)
+    else:  # no library copy here: keep the Calibre books from the last sync
+        prev = a.repo / "data" / "books.json"
+        cal = [b for b in json.loads(prev.read_text())["books"] if b["id"].startswith("c")] if prev.exists() else []
+        for b in cal:
+            for k in ("cover", "color", "size", "spine"):
+                b.pop(k, None)
     cur = curated_books(a.repo / "data" / "curated.json")
     books, matched = merge(cal, cur)
     for b in books:
         b.pop("_taken", None)
     attach_covers(books, a.repo / "covers", a.repo / ".cache")
+    attach_sizes(books, a.repo / ".cache" / "dims.json")
+    attach_spines(books, a.repo, a.repo / ".cache")
     books.sort(key=lambda b: (last_name(b["authors"]), b["series"], b["series_index"] or 0, b["title"].lower()))
     meta = {"calibre": len(cal), "curated": len(cur), "matched": matched, "total": len(books)}
     out = a.repo / "data" / "books.json"
