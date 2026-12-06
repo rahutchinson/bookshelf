@@ -934,6 +934,22 @@
    "isbn": "9780063157637",
    "link": "https://openlibrary.org/isbn/9780063157637",
    "cover_url": ""
+  },
+  {
+   "title": "Love Triangle",
+   "authors": [
+    "Matt Patker"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780593418116",
+   "link": "",
+   "cover_url": ""
   }
  ]
 }
