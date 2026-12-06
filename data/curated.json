@@ -1238,6 +1238,22 @@
    "isbn": "9781612001937",
    "link": "https://openlibrary.org/isbn/9781612001937",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1612001939.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "Computer Science Distilled",
+   "authors": [
+    "Wladston Ferreira Filho"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780997316001",
+   "link": "https://openlibrary.org/isbn/9780997316001",
+   "cover_url": "https://covers.openlibrary.org/b/id/10194609-L.jpg"
   }
  ]
 }
