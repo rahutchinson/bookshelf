@@ -834,13 +834,13 @@
  },
  "kc783601014": {
   "added": "",
-  "color": "#bcc7aa",
+  "color": "#bdc6aa",
   "cover_ar": 0.652,
-  "cover_sha1": "9f519393c576b798ad71d5e2bc154a232149b384",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41LTPLNF5tL.jpg",
+  "cover_sha1": "d1aa1f36acc75067c0b8becb151dd3b1ef2de843",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10453385-L.jpg",
   "spine_bg": "#e0dbbe",
   "spine_fg": "#22302b",
-  "spine_hash": "aeda0564846df59c9cad616bf215a8cb4cc1adb4",
+  "spine_hash": "ebeb5427b6fb0f9e6f8469c30d9dd280480f3cbd",
   "spine_src": "gen",
   "spine_w": 81
  },
