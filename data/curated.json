@@ -1447,6 +1447,22 @@
    "isbn": "9780525537113",
    "link": "https://openlibrary.org/isbn/9780525537113",
    "cover_url": "https://covers.openlibrary.org/b/id/12598134-L.jpg"
+  },
+  {
+   "title": "As You Wake, Break the Shell",
+   "authors": [
+    "Becky Chambers"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "reading",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780062936066",
+   "link": "https://openlibrary.org/isbn/9780062936066",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0062936069.01.LZZZZZZZ.jpg"
   }
  ]
 }
