@@ -372,6 +372,11 @@
   "publisher": "Dutton",
   "src": "openlibrary"
  },
+ "isbn:9780593655955": {
+  "fetched": "2026-12-06",
+  "publisher": "Penguin Press",
+  "src": "openlibrary"
+ },
  "isbn:9780691204529": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
