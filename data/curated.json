@@ -102,16 +102,16 @@
     "Robert Iger"
    ],
    "formats": [
-    "physical",
-    "audible"
+    "audible",
+    "physical"
    ],
    "status": "unread",
    "rating": 0,
    "note": "Great stories from the leader of Disney.",
    "genre": "bio",
-   "isbn": "",
-   "link": "https://amzn.to/37gC1Jm",
-   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/417Y7P8kW0L.jpg"
+   "isbn": "9780399592096",
+   "link": "https://openlibrary.org/isbn/9780399592096",
+   "cover_url": "https://covers.openlibrary.org/b/id/8788773-L.jpg"
   },
   {
    "title": "Dune",
