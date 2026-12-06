@@ -165,19 +165,37 @@ def b_taken(b):
     return b.get("_taken", False)
 
 
+def title_variants(title):
+    """Keys a Calibre title may be listed under: full, pre-colon, without
+    "(...)" parts, and each parenthetical (e.g. "We Are Legion (We Are Bob)")."""
+    out = {norm_title(title, True), norm_title(title)}
+    bare = re.sub(r"\([^)]*\)", "", title)
+    out |= {norm_title(bare, True), norm_title(bare)}
+    out |= {norm_title(p) for p in re.findall(r"\(([^)]*)\)", title)}
+    return {v for v in out if len(v) >= 4}
+
+
 def merge(cal, cur):
     full = {match_key(b["title"], b["authors"], True): b for b in cal}
-    short = {}
+    loose = {}
     for b in cal:
-        short.setdefault(match_key(b["title"], b["authors"]), []).append(b)
+        unknown = not b["authors"] or b["authors"][0].lower() == "unknown"
+        for v in title_variants(b["title"]):
+            loose.setdefault((v, "" if unknown else last_name(b["authors"])), []).append(b)
     merged, matched = list(cal), 0
     for c in cur:
         b = full.get(match_key(c["title"], c["authors"], True))
-        if not b:  # subtitle-less match, only when it's unambiguous
-            cands = short.get(match_key(c["title"], c["authors"]), [])
-            b = cands[0] if len(cands) == 1 and not b_taken(cands[0]) else None
+        if not b:  # looser keys, only when exactly one untaken book fits
+            cands = []
+            for v in title_variants(c["title"]):
+                for ln in (last_name(c["authors"]), ""):
+                    cands += [x for x in loose.get((v, ln), []) if x not in cands]
+            cands = [x for x in cands if not b_taken(x)]
+            b = cands[0] if len(cands) == 1 else None
         if b:
             b["_taken"] = True
+            if not b["authors"] or b["authors"][0].lower() == "unknown":
+                b["authors"] = c["authors"]
         if not b:
             merged.append(c)
             continue
