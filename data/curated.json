@@ -78,7 +78,7 @@
    "genre": "Sci-Fi",
    "isbn": "0316452505",
    "link": "https://amzn.to/3CvHyaf",
-   "cover_url": "https://m.media-amazon.com/images/P/1447273303.01.jpg"
+   "cover_url": "https://covers.openlibrary.org/b/isbn/0316452505-L.jpg"
   },
   {
    "title": "Deep Work",
@@ -271,7 +271,7 @@
    "genre": "bio",
    "isbn": "0593139135",
    "link": "https://amzn.to/3LKDqXD",
-   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41xNw77nsCL.jpg"
+   "cover_url": "https://covers.openlibrary.org/b/isbn/0593139135-L.jpg"
   },
   {
    "title": "Immune: A Journey into the Mysterious System That Keeps You Alive",
@@ -383,7 +383,7 @@
    "genre": "Sci-Fi",
    "isbn": "1250768721",
    "link": "https://amzn.to/3iktE52",
-   "cover_url": "https://m.media-amazon.com/images/I/41uyZGQGNIS._SY346_.jpg"
+   "cover_url": "https://covers.openlibrary.org/b/isbn/1250768721-L.jpg"
   },
   {
    "title": "Remote Control",

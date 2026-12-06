@@ -32,14 +32,15 @@ from datetime import date
 from io import BytesIO
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sizes  # noqa: E402
 import spinegen  # noqa: E402
 
 COVER_MAX = (360, 540)
-PHOTO_VERSION = "1"    # bump to re-process every spine photo
+PHOTO_VERSION = "2"    # bump to re-process every spine photo
+PHOTO_KEEP = 2000      # px on the long side kept of an original in photo-spines/
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
 MANUAL_KEYS = ("h_cm", "w_cm", "t_cm", "pages", "binding", "trim")
 DERIVED = ("cover", "cover_ar", "color", "size", "spine", "spine_src", "spine_w", "spine_bg", "spine_fg", "files")
@@ -93,6 +94,21 @@ def spine_color(img):
         if score > best_score:
             best, best_score = (r, g, b), score
     return "#%02x%02x%02x" % best
+
+
+def cover_problem(im):
+    """Why a cover file is probably not flat front-cover art, or ''.
+
+    Retailer "packshots" (the book photographed at an angle on white) have a
+    pure white margin all round and an odd shape; real white covers keep a
+    book's shape."""
+    ar = im.width / im.height
+    if 0.58 <= ar <= 0.80:
+        return ""
+    px = im.convert("RGB").resize((90, 90)).load()
+    edge = [px[x, y] for x in range(90) for y in (0, 1, 88, 89)] + [px[x, y] for y in range(90) for x in (0, 1, 88, 89)]
+    white = sum(1 for c in edge if min(c) > 243) / len(edge)
+    return f"white margin all round and shape {ar:.2f} (a product photo, not the flat cover?)" if white > 0.97 else ""
 
 
 def save_cover(img, dest):
@@ -297,32 +313,63 @@ def attach_covers(books, covers_dir, manifest, offline):
                 with Image.open(dest) as im:
                     m["color"] = spine_color(im)
                     m["cover_ar"] = round(im.width / im.height, 4)
+                    why = cover_problem(im)
+                if why:
+                    m["cover_suspect"] = why
+                else:
+                    m.pop("cover_suspect", None)
                 m["cover_sha1"] = sha
             b["cover"] = f"covers/{b['id']}.jpg?v={sha[:8]}"
             b["color"], b["cover_ar"] = m["color"], m["cover_ar"]
+            if m.get("cover_suspect"):
+                print(f"cover check: {b['title']!r} covers/{b['id']}.jpg has a {m['cover_suspect']}; "
+                      "give it a better cover_url", file=sys.stderr)
         else:
-            for k in ("cover_sha1", "color", "cover_ar"):
+            for k in ("cover_sha1", "color", "cover_ar", "cover_suspect"):
                 m.pop(k, None)
 
 
+def shrink_photo(path):
+    """Originals in photo-spines/ are published with the site: keep them to
+    PHOTO_KEEP px on the long side (the spine itself is only 1000 px tall)."""
+    with Image.open(path) as im:
+        if max(im.size) <= PHOTO_KEEP * 1.2:
+            return
+        fmt = im.format
+        im = ImageOps.exif_transpose(im)
+        im.thumbnail((PHOTO_KEEP, PHOTO_KEEP), Image.LANCZOS)
+        if fmt == "JPEG":
+            im = im.convert("RGB")
+        tmp = path.with_name(path.name + ".tmp")
+        im.save(tmp, fmt, **({"quality": 90} if fmt in ("JPEG", "WEBP") else {}))
+    os.replace(tmp, path)
+    print(f"photo-spines/{path.name}: original scaled down to {PHOTO_KEEP} px")
+
+
 def find_photos(books, photo_dir):
-    """photo-spines/<id | isbn | slug>.(jpg|jpeg|png|webp) -> {book id: path}."""
+    """photo-spines/<id | isbn | slug>[-raw].(jpg|jpeg|png|webp) -> {book id: (path, trim)}.
+    "-raw" before the extension means: already cropped to the spine, do not trim."""
     files = {}
     if photo_dir.is_dir():
         for f in sorted(photo_dir.iterdir()):
             if f.suffix.lower() in PHOTO_EXT:
-                files.setdefault(f.stem.lower(), f)
+                stem = f.stem.lower()
+                raw = stem.endswith("-raw")
+                files.setdefault(stem[:-4] if raw else stem, (f, not raw))
+            elif f.is_file() and f.name != "README.md" and not f.name.startswith(".") and f.suffix != ".tmp":
+                print(f"photo-spines/{f.name} is ignored: only {', '.join(PHOTO_EXT)} are read "
+                      "(export iPhone HEIC photos as JPEG)", file=sys.stderr)
     out, used = {}, set()
     for b in books:
         for k in (b["id"], sizes.norm_isbn(b.get("isbn")).lower(), sizes.slug(sizes.spine_title(b["title"]))):
             if k and k in files:
                 if k in used:
-                    print(f"photo-spines/{files[k].name} matches more than one book; name it by id", file=sys.stderr)
+                    print(f"photo-spines/{files[k][0].name} matches more than one book; name it by id", file=sys.stderr)
                     break
                 out[b["id"]] = files[k]
                 used.add(k)
                 break
-    for k, f in files.items():
+    for k, (f, _) in files.items():
         if k not in used:
             print(f"photo-spines/{f.name} matches no book (use the id, ISBN or title slug)", file=sys.stderr)
     return out
@@ -344,15 +391,28 @@ def attach_sizes(books, repo, manifest, photos, overrides, offline):
             manual = {**manual, **own, "source": "manual"}
         photo_ar = None
         if b["id"] in photos:
-            sha = sha1_file(photos[b["id"]])
-            if m.get("photo_sha1") != sha or not m.get("photo_w"):
-                m["photo_w"] = spinegen.from_photo(photos[b["id"]]).width
-                m["photo_sha1"] = sha
+            path, trim = photos[b["id"]]
+            shrink_photo(path)
+            stamp = f"{PHOTO_VERSION}:{int(trim)}:{sha1_file(path)}"
+            if m.get("photo_sha1") != stamp or not m.get("photo_w"):
+                try:
+                    m["photo_w"] = spinegen.from_photo(path, trim).width
+                except spinegen.PhotoError as e:
+                    sys.exit(f"photo-spines/{path.name}: {e}")
+                m["photo_sha1"] = stamp
             photo_ar = m["photo_w"] / spinegen.H
         else:
             m.pop("photo_sha1", None)
             m.pop("photo_w", None)
-        b["size"] = sizes.resolve(b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)), photo_ar)
+        b["size"] = sizes.resolve(b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)), photo_ar,
+                                  suspect_cover=bool(m.get("cover_suspect")))
+        if photo_ar and b["size"]["t_source"] == "photo":
+            # the photo decides the thickness, so a photo that still shows the table must not pass
+            t = b["size"]["h_cm"] * photo_ar
+            if not 0.4 <= t <= 7.5:
+                sys.exit(f"photo-spines/{photos[b['id']][0].name}: would make {b['title']!r} {t:.1f} cm thick "
+                         f"({b['size']['h_cm']} cm tall). Crop the photo to the spine, shoot it on a background "
+                         "that contrasts with it, or set t_cm in data/overrides.json.")
 
 
 def attach_spines(books, repo, manifest, photos, overrides, styles):
@@ -368,9 +428,9 @@ def attach_spines(books, repo, manifest, photos, overrides, styles):
         style = {k: v for k, v in keyed(styles, b).items() if not k.startswith("#")}
         style.update(keyed(overrides, b).get("spine") or {})
         style.update(b.pop("_spine", None) or {})
-        photo = photos.get(b["id"])
+        photo, trim = photos.get(b["id"], (None, True))
         if photo:
-            parts = ["photo", PHOTO_VERSION, m["photo_sha1"]]
+            parts = ["photo", m["photo_sha1"]]
         else:
             sz = b["size"]
             parts = [spinegen.GEN_VERSION, m.get("cover_sha1", "-"), style.get("title") or sizes.spine_title(b["title"]),
@@ -379,7 +439,7 @@ def attach_spines(books, repo, manifest, photos, overrides, styles):
         digest = hashlib.sha1("|".join(parts).encode()).hexdigest()
         if m.get("spine_hash") != digest or not dest.exists() or not m.get("spine_w"):
             if photo:
-                img = spinegen.from_photo(photo)
+                img = spinegen.from_photo(photo, trim)
                 info = {"bg": b["color"] or "#555555", "fg": "#ffffff"}
                 quality = 86
             else:
@@ -425,6 +485,7 @@ def main():
         b.pop("_taken", None)
 
     manifest = read_json(data / "manifest.json", {})
+    seen = set(manifest)
     overrides = read_json(data / "overrides.json", {})
     styles = read_json(data / "spine-style.json", {})
     today = date.today().isoformat()
@@ -436,8 +497,8 @@ def main():
 
     for b in books:
         m = manifest[b["id"]]
-        if not b["added"]:  # curated books: the day the build first saw them
-            b["added"] = m.setdefault("added", today)
+        if not b["added"]:  # curated books: the day the build first saw them ("" for those here from the start)
+            b["added"] = m.setdefault("added", today if b["id"] not in seen and seen else "")
     books.sort(key=lambda b: (last_name(b["authors"]), b["series"], b["series_index"] or 0, b["title"].lower()))
     meta = {"calibre": len(cal), "curated": len(cur), "matched": matched, "total": len(books)}
     out = data / "books.json"
@@ -456,6 +517,10 @@ def main():
     write_json(data / "manifest.json", {k: v for k, v in manifest.items() if k in ids})
     write_json(out, {"built": built, "stats": meta, "books": books}, pretty=False)
     print(json.dumps({**meta, "spines_rendered": rendered}))
+    guess = sorted(sizes.spine_title(b["title"]) for b in books if b["size"]["source"] == "estimate")
+    if guess:
+        print(f"{len(guess)} of {len(books)} heights are estimates (measure and add h_cm / t_cm to "
+              "data/overrides.json): " + "; ".join(guess))
 
 
 if __name__ == "__main__":

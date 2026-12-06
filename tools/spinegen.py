@@ -353,16 +353,150 @@ def render(book, cover_path, fonts_dir, style=None):
 
 # ---- real spine photos -----------------------------------------------------
 
-def from_photo(path):
-    """A photo of a real spine -> upright, trimmed, 1000 px tall RGB image."""
+class PhotoError(Exception):
+    """A spine photo the build cannot use as it is."""
+
+
+def _longest_run(flags, bridge=0):
+    """(start, end) of the longest run of True in a 1-D array, bridging gaps of
+    up to `bridge`; None when there is none."""
+    best, start, gap, last = None, None, 0, None
+    for i, f in enumerate(list(flags) + [False] * (bridge + 1)):
+        if f:
+            if start is None:
+                start = i
+            last, gap = i, 0
+        elif start is not None:
+            gap += 1
+            if gap > bridge:
+                if best is None or last - start > best[1] - best[0]:
+                    best = (start, last + 1)
+                start = None
+    return best
+
+
+def _background(a):
+    """Model the plain surface around the spine. -> (fg mask, strong mask) or None.
+
+    The background is a plane fitted to the outer ring of the photo (so an even
+    lighting falloff is fine) and the tolerance comes from the ring's own noise.
+    """
+    hh, ww = a.shape[:2]
+    m = max(2, round(min(hh, ww) * 0.035))
+    ring = np.zeros((hh, ww), bool)
+    ring[:m] = ring[-m:] = True
+    ring[:, :m] = ring[:, -m:] = True
+    yy, xx = np.mgrid[0:hh, 0:ww]
+    A = np.stack([np.ones(hh * ww), xx.ravel() / ww, yy.ravel() / hh], axis=1)
+    use = ring.ravel().copy()
+    flat = a.reshape(-1, 3)
+    for _ in range(3):                    # fit, drop what is not background, fit again
+        coef = np.linalg.lstsq(A[use], flat[use], rcond=None)[0]
+        res = np.abs(flat - A @ coef).max(axis=1)
+        sigma = 1.4826 * np.median(res[use]) + 0.5
+        keep = ring.ravel() & (res < 3.5 * sigma + 6)
+        if keep.sum() < 0.4 * ring.sum():
+            return None                   # the ring is not one plain surface
+        use = keep
+    tol = max(22.0, 5.0 * sigma)
+    return (res > tol).reshape(hh, ww), (res > 2 * tol).reshape(hh, ww)
+
+
+def _box(fg):
+    hh, ww = fg.shape
+    cols = _longest_run(fg.mean(axis=0) > 0.3, bridge=ww // 100)
+    if not cols:
+        return None
+    rows = _longest_run(fg[:, cols[0]:cols[1]].mean(axis=1) > 0.5, bridge=hh // 100)
+    if not rows:
+        return None
+    cols = _longest_run(fg[rows[0]:rows[1]].mean(axis=0) > 0.6, bridge=ww // 100)
+    if not cols:
+        return None
+    x0, x1, y0, y1 = cols[0], cols[1], rows[0], rows[1]
+    if (y1 - y0) < 0.3 * hh or (x1 - x0) < 4:
+        return None
+    if fg[y0:y1, x0:x1].mean() < 0.82:    # lettering or a pattern, not a solid block
+        return None
+    return x0, y0, x1, y1
+
+
+def _skew(fg, box):
+    """Degrees the spine's long edges are off vertical (positive = top leans right)."""
+    x0, y0, x1, y1 = box
+    pad = max(3, (x1 - x0))
+    lo, hi = max(0, x0 - pad), min(fg.shape[1], x1 + pad)
+    ys = np.arange(y0 + (y1 - y0) // 10, y1 - (y1 - y0) // 10)
+    if len(ys) < 20:
+        return 0.0
+    sub = fg[ys, lo:hi]
+    ok = sub.any(axis=1)
+    if ok.sum() < 20:
+        return 0.0
+    left = sub.argmax(axis=1)[ok]
+    right = (sub.shape[1] - 1 - sub[:, ::-1].argmax(axis=1))[ok]
+    slope = np.median([np.polyfit(ys[ok], e, 1)[0] for e in (left, right)])
+    return float(np.degrees(np.arctan(-slope)))
+
+
+def find_spine(im):
+    """Where the spine is in a photo taken against a plain background.
+
+    -> (image, box). `image` is `im`, turned straight if the book was a little
+    crooked; `box` is (x0, y0, x1, y1) in its pixels, or None when there is no
+    plain background around a solid block: the photo is already cropped to the
+    spine and is used whole.
+
+    A real spine is a solid rectangle of "not background"; lettering on an
+    already-cropped spine is not, so it is never mistaken for one. Raises
+    PhotoError when a block is found but there is more of the book outside it
+    (a white spine with a red band on a white table, say): guessing there
+    would give the book the wrong thickness.
+    """
+    k = max(1, max(im.size) // 600)
+    for attempt in range(2):
+        small = im.reduce(k) if k > 1 else im
+        got = _background(np.asarray(small).astype(float))
+        if got is None:
+            return im, None
+        fg, strong = got
+        box = _box(fg)
+        if box is None:
+            return im, None
+        deg = _skew(fg, box) if attempt == 0 else 0.0
+        if 0.25 < abs(deg) < 10:          # straighten and look again
+            fill = tuple(int(v) for v in np.median(np.asarray(small)[~fg], axis=0))
+            im = im.rotate(deg, resample=Image.BICUBIC, fillcolor=fill)
+            continue
+        break
+    x0, y0, x1, y1 = box
+    hh, ww = fg.shape
+    if (x1 - x0) > 0.97 * ww and (y1 - y0) > 0.97 * hh:
+        return im, None                   # nothing to trim
+    mx, my = round(ww * 0.04) + 2, round(hh * 0.03) + 2
+    outside = strong.copy()
+    outside[max(0, y0 - my):y1 + my, max(0, x0 - mx):x1 + mx] = False
+    if outside.sum() > max(40, 0.006 * (x1 - x0) * (y1 - y0)):
+        raise PhotoError("cannot tell the spine from the background (use a plain background "
+                         "that contrasts with the spine, or crop the photo to the spine and add -raw to its name)")
+    return im, (int(x0 * k) + k, int(y0 * k) + k, min(im.width, int(x1 * k)) - k, min(im.height, int(y1 * k)) - k)
+
+
+def from_photo(path, trim=True):
+    """A photo of a real spine -> upright, 1000 px tall RGB image.
+
+    With `trim`, a plain background around the spine is cut away (find_spine);
+    a photo already cropped to the spine is left exactly as it is. Raises
+    PhotoError when the photo cannot be used.
+    """
     im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
     if im.width > im.height:             # shot lying down, top of the book to the left
         im = im.transpose(Image.Transpose.ROTATE_270)
-    a = np.asarray(im).astype(int)
-    corner = a[0, 0]
-    diff = np.abs(a - corner).max(axis=2) > 18
-    ys, xs = np.where(diff.any(axis=1))[0], np.where(diff.any(axis=0))[0]
-    if len(ys) and len(xs) and (ys[-1] - ys[0]) > 0.3 * im.height and (xs[-1] - xs[0]) > 4:
-        im = im.crop((int(xs[0]), int(ys[0]), int(xs[-1]) + 1, int(ys[-1]) + 1))
+    if trim:
+        im, box = find_spine(im)
+        if box:
+            im = im.crop(box)
+    if im.width >= im.height:
+        raise PhotoError("the spine could not be found in the photo; crop it to the spine by hand")
     w = max(12, round(im.width * H / im.height))
     return im.resize((w, H), Image.LANCZOS)

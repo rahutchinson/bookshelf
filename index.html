@@ -20,14 +20,27 @@
   <div class="controls">
     <input id="q" type="search" placeholder="Search title, author, series, tag" autocomplete="off" aria-label="Search books">
     <div class="chips">
-      <div class="seg" id="fmt" role="group" aria-label="Format">
+      <select class="mini" id="fmt-s" aria-label="Format">
+        <option value="">All formats</option>
+        <option value="ebook">Ebook</option>
+        <option value="physical">Paper</option>
+        <option value="kindle">Kindle</option>
+        <option value="audible">Audible</option>
+      </select>
+      <select class="mini" id="status-s" aria-label="Status">
+        <option value="">Any status</option>
+        <option value="completed">Read</option>
+        <option value="reading">Reading</option>
+        <option value="unread">Unread</option>
+      </select>
+      <div class="seg wide" id="fmt" role="group" aria-label="Format">
         <button data-v="" class="on">All</button>
         <button data-v="ebook">Ebook</button>
         <button data-v="physical">Paper</button>
         <button data-v="kindle">Kindle</button>
         <button data-v="audible">Audible</button>
       </div>
-      <div class="seg" id="status" role="group" aria-label="Status">
+      <div class="seg wide" id="status" role="group" aria-label="Status">
         <button data-v="" class="on">Any</button>
         <button data-v="completed">Read</button>
         <button data-v="reading">Reading</button>

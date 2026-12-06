@@ -15,13 +15,18 @@ To add a paper book, append to `data/curated.json` and run `python3 tools/build.
 | What | Where |
 | --- | --- |
 | A photo of the real spine | `photo-spines/<id, ISBN or title-slug>.jpg`, see `photo-spines/README.md` |
+| A better cover | `cover_url` on the book's entry in `data/curated.json` (flat front-cover art, not a product photo) |
 | Measured size | `h_cm`, `w_cm`, `t_cm`, `pages`, `binding`, `trim` on the book's entry in `data/curated.json`, or in `data/overrides.json` keyed by id, title slug or ISBN (for Calibre books) |
 | Spine typeface and colours | `data/spine-style.json` (font class, case, fg, bg or colour blocks, title). Review with `python3 tools/spine_sheet.py /tmp/sheet`, which puts every cover next to its spine |
 
 Sizes come from, in order: your own measurements, a spine photo (thickness), an ISBN lookup (Open Library, then Google Books), and last an estimate from the binding, publisher and cover shape. `size.source` in `books.json` says which.
 
-## Why the build output is the same on every machine
+## Why the nightly job does not undo the laptop's work
 
 Everything derived is committed and depends only on committed inputs: `covers/<id>.jpg` is the source of colours and spines, `data/sizes.json` holds the size lookups (a book is never asked about twice), the fonts are in `tools/fonts/`, and `data/manifest.json` records a hash of each spine's inputs. A spine is re-rendered only when that hash changes, so the nightly job draws spines for new books and leaves the rest alone. To redraw every generated spine, bump `GEN_VERSION` in `tools/spinegen.py`.
+
+The spine files themselves are not byte-identical across Pillow versions (text lands a pixel or two differently between the laptop's Pillow 12 and the server's 10.2), so deleting `data/manifest.json` makes whichever machine builds next redraw them all. They look the same; the manifest is what keeps them from churning.
+
+The build also prints what it is unsure of: covers that look like product photos rather than flat cover art, spine photos it cannot use, and the books whose height is still an estimate (measure those and add them to `data/overrides.json`).
 
 Fonts in `tools/fonts/` are under the SIL Open Font License (`tools/fonts/licenses/`).

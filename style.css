@@ -38,26 +38,29 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
 }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button.on { background: var(--ink); color: #f3ecdf; }
-.seg button:hover:not(.on) { color: var(--ink); }
+.seg button:hover:not(.on):not(:disabled) { color: var(--ink); }
+.seg button:disabled { opacity: .38; cursor: default; }
+select.mini { display: none; }
 .seg button:focus-visible, .sort select:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .sort { flex: none; font: 500 .7rem var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-dim); display: inline-flex; align-items: center; gap: .35rem; }
 .sort select { border: 1px solid var(--line); border-radius: 3px; background: rgba(255,255,255,.5); color: var(--ink); }
 
 /* ---- the bookcase ------------------------------------------------------
    Everything inside is sized in real centimetres: 1cm = var(--cm), which CSS
-   derives from the case's own width and --K (centimetres per shelf, set by
-   app.js). A resize therefore rescales the case; nothing can overflow. */
+   derives from the case's own width, --fw (the share of it the frame takes)
+   and --K (centimetres per shelf), both set by app.js. A resize therefore
+   rescales the case; nothing can overflow. */
 .case {
   container-type: inline-size; position: relative;
-  width: 92vw; max-width: 1120px; margin: 0 auto 3.5rem;
+  width: 92vw; max-width: 1500px; margin: 0 auto 3.5rem;
   --side: clamp(10px, 2.2cqw, 26px);
   --wood: #8a5a35 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .35' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .25  0 0 0 0 .13  0 0 0 0 .05  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
 }
 .case.shelfview { filter: drop-shadow(0 30px 40px rgba(40,25,10,.35)); }
-.frame { background: var(--wood); padding: var(--side) var(--side) 0; border-radius: 3px; position: relative; }
+.frame { background: var(--wood); padding: var(--side) var(--side) 0; border-radius: 3px; position: relative; width: calc(var(--fw, 1) * 100cqw); margin: 0 auto; }
 .bay {
   --inpad: clamp(4px, 1cqw, 12px);
-  --cm: calc((100cqw - 2 * var(--side) - 2 * var(--inpad)) / var(--K));
+  --cm: calc((var(--fw, 1) * 100cqw - 2 * var(--side) - 2 * var(--inpad)) / var(--K));
   position: relative; height: calc(var(--bayh) * var(--cm)); padding: 0 var(--inpad);
   display: flex; align-items: flex-end; overflow: clip;
   background:
@@ -71,7 +74,7 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
   filter: drop-shadow(calc(.5 * var(--cm)) calc(-.35 * var(--cm)) calc(.5 * var(--cm)) rgba(30,18,8,.45));
 }
 .plank {
-  --cm: calc((100cqw - 2 * var(--side)) / var(--K));
+  --cm: calc((var(--fw, 1) * 100cqw - 2 * var(--side)) / var(--K));
   height: calc(1.9 * var(--cm)); position: relative;
   /* lit top face, a dark line, then the front edge */
   background: linear-gradient(180deg, #b9895c 0, #a87748 22%, #70431f 23%, #8a5a35 30%, #7a4c29 100%);
@@ -81,7 +84,7 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
   content: ""; position: absolute; left: 0; right: 0; top: 100%; height: calc(2.2 * var(--cm));
   background: linear-gradient(180deg, rgba(15,8,2,.6), rgba(15,8,2,0)); z-index: 3; pointer-events: none;
 }
-.plank:last-child::after { display: none; }
+.plank:nth-last-child(3)::after { display: none; }
 .vig { position: absolute; inset: 0; pointer-events: none; z-index: 5; mix-blend-mode: multiply;
   background: radial-gradient(130% 110% at 30% 20%, rgba(255,240,215,.10) 0, rgba(0,0,0,0) 45%, rgba(10,5,0,.28) 100%); }
 .vig2 { position: absolute; inset: 0; pointer-events: none; z-index: 6;
@@ -149,11 +152,31 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
     linear-gradient(180deg, rgba(255,255,255,.3) 0, rgba(255,255,255,.08) 1.5px, rgba(255,255,255,0) 22%, rgba(0,0,0,0) 70%, rgba(0,0,0,.2) calc(100% - 2px), rgba(0,0,0,.55) 100%);
 }
 
+/* standing face-out at the end of the last shelf: the real cover, at its real size */
+.bk.face { width: calc(var(--h) * var(--ar) * var(--cm)); margin: 0 0 0 calc(1.4 * var(--cm)); transform: none; }
+.bk.face .sp img:not(.fc), .bk:not(.face) .fc { display: none; }
+.bk.face .sp::before { display: none; }
+.bk.face .sp { border-radius: 1px 2px 2px 1px; overflow: hidden; transition: transform .18s; }
+.bk.face .sp::after, .bk.face.hc .sp::after {
+  border-radius: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.3);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.08) 0, rgba(255,255,255,0) 12%, rgba(0,0,0,0) 78%, rgba(0,0,0,.26) 100%),
+    linear-gradient(90deg, rgba(0,0,0,.34) 0, rgba(255,255,255,.16) 2px, rgba(0,0,0,.14) 5px, rgba(255,255,255,.05) 9px, rgba(255,255,255,0) 30%, rgba(0,0,0,0) 80%, rgba(0,0,0,.14) 100%);
+}
+.bk.face:hover .sp, .bk.face:focus-visible .sp { transform: translateY(calc(-.3 * var(--cm))); }
+
+.obj { /* a stoneware vase: the one thing on the shelves that is not a book */
+  flex: none; width: calc(7.6 * var(--cm)); height: calc(12.6 * var(--cm)); margin-left: calc(1.6 * var(--cm));
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 126'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%2356676a'/%3E%3Cstop offset='.26' stop-color='%23b4c4c1'/%3E%3Cstop offset='.48' stop-color='%238a9d9c'/%3E%3Cstop offset='1' stop-color='%2338464a'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%237d6347'/%3E%3Cstop offset='.26' stop-color='%23d6bd97'/%3E%3Cstop offset='.5' stop-color='%23b3976f'/%3E%3Cstop offset='1' stop-color='%235b452e'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='0' x2='0' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff' stop-opacity='.1'/%3E%3Cstop offset='.35' stop-color='%23000' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23000' stop-opacity='.3'/%3E%3C/linearGradient%3E%3CclipPath id='p'%3E%3Cpath d='M28 3h20v15c0 13 24 22 24 58 0 27-10 43-18 48H22C14 119 4 103 4 76 4 40 28 31 28 18z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url%28%23p%29'%3E%3Crect width='76' height='126' fill='url%28%23a%29'/%3E%3Cpath d='M0 84c14 5 24-3 38 1s24 4 38-1v42H0z' fill='url%28%23b%29'/%3E%3Crect width='76' height='126' fill='url%28%23c%29'/%3E%3C/g%3E%3Cellipse cx='38' cy='3.6' rx='10' ry='2.4' fill='%23232b2d'/%3E%3Cpath d='M28 3.6a10 2.4 0 0 1 20 0' fill='none' stroke='%23cfdcd9' stroke-width='.8' opacity='.7'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+}
+.stack { position: relative; }
+.stack .obj { position: absolute; margin: 0; left: calc(var(--ox) * var(--cm)); bottom: calc(var(--oy) * var(--cm)); }
+
 .end { /* metal bookend, flush against the last book */
   flex: none; position: relative; width: calc(1.2 * var(--cm)); height: calc(13 * var(--cm));
   background: linear-gradient(90deg, #3a3a3c, #77777b 40%, #2a2a2c); border-radius: 2px 2px 0 0;
 }
-.end::after { content: ""; position: absolute; bottom: 0; left: 100%; width: calc(7 * var(--cm)); height: calc(.25 * var(--cm)); background: linear-gradient(#55555a, #2a2a2c); }
+.end::after { content: ""; position: absolute; bottom: 0; left: 100%; width: calc(2.2 * var(--cm)); height: calc(.25 * var(--cm)); background: linear-gradient(#55555a, #2a2a2c); }
 
 /* ---- the pull-out: one shared element, 3D only while a book is active ---- */
 #pull { position: fixed; z-index: 30; pointer-events: none; perspective: 900px; opacity: 0; transition: opacity .12s; }
@@ -166,6 +189,12 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
   position: absolute; top: 0; left: 100%; height: 100%; width: var(--cw); backface-visibility: hidden;
   transform-origin: 0 50%; transform: rotateY(90deg); background: var(--bg, #555);
   box-shadow: inset 5px 0 7px -3px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.15), 6px 10px 22px rgba(20,10,0,.4);
+}
+#pull.flip .box { transform-origin: 0 50%; }
+#pull.flip.show .box { transform: translateZ(34px) rotateY(68deg); }
+#pull.flip .f-cover {
+  left: auto; right: 100%; transform-origin: 100% 50%; transform: rotateY(-90deg);
+  box-shadow: inset -5px 0 7px -3px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.15), -6px 10px 22px rgba(20,10,0,.4);
 }
 #pull .f-top, #pull .f-bottom { /* the page block, so the book is not hollow from above or below */
   position: absolute; left: 0; width: 100%; height: var(--cw); transform-origin: 50% 0;
@@ -190,13 +219,14 @@ input[type=search]:focus { border-color: var(--accent); background: #fff; }
 #pull.flat .f-cover { left: 0; transform: none; box-shadow: 0 14px 30px rgba(0,0,0,.5), 0 0 0 1px rgba(0,0,0,.15); }
 
 /* ---- covers view ------------------------------------------------------- */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1.6rem 1.2rem; padding-top: .6rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1.6rem 1.2rem; padding-top: .6rem; align-items: end; max-width: 1120px; margin: 0 auto; }
 .cover-tile { border: 0; padding: 0; background: none; cursor: pointer; text-align: left; color: var(--ink); }
 .cover-tile .img {
   aspect-ratio: 2 / 3; width: 100%; background: var(--c, #3a2e22); border-radius: 2px 4px 4px 2px; overflow: hidden;
   box-shadow: inset 4px 0 6px -2px rgba(0,0,0,.5), 0 10px 18px -8px rgba(40,25,10,.7); transition: transform .18s;
-  display: grid; place-items: center; font-size: .85rem; padding: .5rem; text-align: center;
+  display: grid; place-items: center; font-size: .85rem; text-align: center;
 }
+.cover-tile .img.noimg { padding: .5rem; }
 .cover-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .cover-tile:hover .img, .cover-tile:focus-visible .img { transform: translateY(-6px) rotate(-1deg); }
 .cover-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -237,15 +267,23 @@ dialog::backdrop { background: rgba(30,22,14,.6); backdrop-filter: blur(3px); }
   .grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); }
 }
 @media (max-width: 600px) {
-  /* title and stats on one line, search, then one scrollable row of chips */
+  /* title and stats on one line, search, then two rows of thumb-sized controls, all in view */
   .top { width: 94vw; padding: .8rem 0 .7rem; gap: .5rem; }
   .brand { display: flex; align-items: baseline; gap: .7rem; min-width: 0; width: 100%; }
   h1 { font-size: 2rem; }
   .sub { margin: 0; font-size: .64rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
   .controls { flex-basis: 100%; gap: .45rem; }
-  input[type=search] { padding: .5rem .7rem; }
-  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -3vw; padding: 0 3vw 2px; }
-  .chips::-webkit-scrollbar { display: none; }
+  input[type=search] { padding: .5rem .7rem; height: 40px; }
+  .chips { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; }
+  .seg.wide { display: none; }
+  select.mini, .sort select {
+    display: block; width: 100%; min-width: 0; height: 40px; padding: 0 .6rem; font: 500 .74rem var(--mono); letter-spacing: .04em;
+    text-transform: uppercase; color: var(--ink); background: rgba(255,255,255,.5); border: 1px solid var(--line); border-radius: 3px;
+  }
+  .sort { min-width: 0; }
+  .sort select { flex: 1; }
+  #view { height: 40px; }
+  #view button { flex: 1; font-size: .74rem; }
   .case { width: 94vw; }
 }
 @media (prefers-reduced-motion: reduce) {

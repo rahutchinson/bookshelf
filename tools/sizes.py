@@ -279,10 +279,12 @@ def class_of(h, w, binding):
     return "b" if h < 20.05 else ("trade" if h < 21.8 else "large")
 
 
-def resolve(b, cover_ar, manual, looked, photo_ar=None):
+def resolve(b, cover_ar, manual, looked, photo_ar=None, suspect_cover=False):
     """-> the `size` dict for books.json."""
     manual = manual or {}
     looked = {} if not looked or looked.get("fail") else looked
+    if suspect_cover:
+        cover_ar = 0.66      # not flat cover art: its shape says nothing about the book
     src = {}
 
     def pick(field):
@@ -307,7 +309,9 @@ def resolve(b, cover_ar, manual, looked, photo_ar=None):
         h = TRIM[cls][0] + (h01(b["id"], "jh") - 0.5) * 0.8
     else:
         cls = manual.get("trim") or class_of(h, w or h * cover_ar, binding)
-    if src["w_cm"] != "manual":  # the cover is drawn at its own shape, never stretched
+    if src["w_cm"] == "lookup" and (suspect_cover or abs(w / h - cover_ar) > 0.1 * cover_ar):
+        pass                 # the catalogue's width stands when the cover file is a different shape
+    elif src["w_cm"] != "manual":  # the cover is drawn at its own shape, never stretched
         w = h * cover_ar
     if pages is None:
         pages = round(240 + h01(b["id"], "pg") * 180)

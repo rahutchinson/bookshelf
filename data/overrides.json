@@ -15,7 +15,7 @@
   "trim": "oversize",
   "source": "lookup"
  },
- "designing-data-intensive-applications": {
+ "designing-data-intensive": {
   "pages": 616,
   "binding": "paperback",
   "h_cm": 23.3,
@@ -43,6 +43,10 @@
   "h_cm": 17.5,
   "trim": "mm",
   "pages": 272,
+  "source": "lookup"
+ },
+ "greenlights": {
+  "binding": "hardcover",
   "source": "lookup"
  }
 }

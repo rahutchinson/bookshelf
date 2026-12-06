@@ -62,108 +62,162 @@ function filtered() {
 }
 
 // ---- shelf layout -------------------------------------------------------
-// All sizes are real centimetres. CSS turns cm into pixels from the case
-// width and --K (cm per shelf), so this code only decides which books go on
-// which shelf and how each shelf ends: a lean, a short pile, a bookend.
+// All sizes are real centimetres, drawn at a scale (px per cm) that depends
+// only on the window, so books never change size when a filter is clicked:
+// fewer books make a narrower case or fewer shelves instead. CSS turns cm
+// into pixels from the case width, --fw (how much of it the frame takes) and
+// --K (cm per shelf), so this code only decides which books go on which shelf
+// and how each shelf ends: a lean, a pile, a face-out book, a bookend.
 const GAP = 0.04;        // cm between neighbours
 const MIN_PX = 12.4;     // no spine is drawn thinner than this
-const MAX_SCALE = 18;    // px per cm, however few books there are
-const STACK_N = 3;
+const STACK_N = 3;       // books in a pile
+const TALL = 27;         // cm: taller books lie flat when there is room, so they do not set the shelf height
+const END_W = 3.5;       // bookend: 1.2 cm upright + 2.2 cm foot
+const FACE_GAP = 1.4;
+const OBJ_W = 7.6;       // the vase
+const HEAD = 3.2;        // cm of air above the tallest book
 
-// Split `items` into N contiguous shelves so the fullest one is as short as
-// possible (linear partition). cost(r, i, j) is the length of shelf r holding
-// items i..j-1, including whatever it ends with.
-function partition(n, N, cost) {
-  const f = Array.from({ length: N + 1 }, () => new Float64Array(n + 1).fill(Infinity));
-  const arg = Array.from({ length: N + 1 }, () => new Int32Array(n + 1));
-  f[0][0] = 0;
-  for (let r = 1; r <= N; r++) {
-    for (let j = r; j <= n - (N - r); j++) {
-      for (let i = j - 1; i >= r - 1; i--) {
-        const c = cost(r - 1, i, j);
-        if (c >= f[r][j]) break; // rows only get longer as i moves left
-        const v = Math.max(f[r - 1][i], c);
-        if (v < f[r][j]) { f[r][j] = v; arg[r][j] = i; }
+// Split items into N contiguous shelves. `cost(r, i, j)` is the length of
+// shelf r holding items i..j-1 including whatever it ends with (Infinity if it
+// cannot). First find the smallest possible longest shelf, then, among those
+// layouts, the one whose shelves are most evenly full.
+function partition(n, N, cost, pre, cap) {
+  const run = (limit, score) => {
+    const f = Array.from({ length: N + 1 }, () => new Float64Array(n + 1).fill(Infinity));
+    const arg = Array.from({ length: N + 1 }, () => new Int32Array(n + 1));
+    f[0][0] = 0;
+    for (let r = 1; r <= N; r++) {
+      for (let j = r; j <= n - (N - r); j++) {
+        for (let i = j - 1; i >= r - 1; i--) {
+          if (pre[j] - pre[i] > limit && i < j - 1) break;   // only gets longer as i moves left
+          if (f[r - 1][i] === Infinity) continue;
+          const c = cost(r - 1, i, j);
+          if (c > limit && j - i > 1) continue;
+          const v = score(f[r - 1][i], c);
+          if (v < f[r][j]) { f[r][j] = v; arg[r][j] = i; }
+        }
       }
     }
-  }
+    return { best: f[N][n], arg };
+  };
+  const a = run(cap, (prev, c) => Math.max(prev, c));
+  if (a.best === Infinity) return null;
+  const lim = a.best + 1e-6;
+  const b = run(lim, (prev, c) => prev + (lim - Math.min(c, lim)) ** 2);
+  const arg = b.best === Infinity ? a.arg : b.arg;
   const cuts = [n];
   for (let r = N, j = n; r >= 1; r--) { j = arg[r][j]; cuts.unshift(j); }
-  return cuts;
+  return { cuts, longest: a.best };
 }
 
-function plan(list, W, usable) {
-  const T = clamp(10.5 + W / 250, 12.5, 15); // target px per cm
-  const kMin = usable / MAX_SCALE;
-  let scale = T, out = null;
-  for (let pass = 0; pass < 3; pass++) {     // thin spines widen with the scale, so settle it
-    const minT = MIN_PX / scale;
-    const items = list.map((b) => ({ b, t: Math.max(b._t, minT), h: b._h }));
-    const n = items.length;
-    const pre = [0];
-    for (const it of items) pre.push(pre[pre.length - 1] + it.t + GAP);
-    const total = pre[n];
-    let N = clamp(Math.round(total * T / (usable * 0.9)), 1, n);
-    while (N > 1 && total / N < kMin * 0.93) N--;
-    const k0 = Math.max(total / N, kMin);
+function plan(list, W, usableMax) {
+  const S = clamp(10.5 + W / 250, 12.5, 16.5);   // px per cm
+  const kMax = usableMax / S, minT = MIN_PX / S;
+  const wide = kMax >= 50;                        // room for a pile of lying books
+  const roomy = kMax >= 60;                       // and for one book standing face-out
+  const all = list.map((b) => ({ b, t: Math.max(b._t, minT), h: b._h }));
+  const big = roomy && all.length >= 8 ? all.filter((it) => it.h > TALL).sort((a, b) => b.h - a.h).slice(0, 2) : [];
+  const items = big.length ? all.filter((it) => !big.includes(it)) : all;
+  const n = items.length;
+  const pre = [0];
+  for (const it of items) pre.push(pre[pre.length - 1] + it.t + GAP);
+  const total = pre[n];
+  const bigLen = big.length ? big[0].h : 0;
 
-    // a pile of three lying books ends the 2nd and 4th shelves of a wide case
-    const stackRow = (r) => W >= 700 && N > 1 && (r === 1 || r === 3);
-    const pile = (r, i, j) => {
-      if (!stackRow(r) || j - i < 8 + STACK_N) return null;
-      const hs = items.slice(j - STACK_N, j).map((it) => it.h);
-      const len = Math.max(...hs) + 0.5;
-      if (Math.max(...hs) > 27 || Math.max(...hs) - Math.min(...hs) > 7.5 || len > 0.4 * k0) return null;
-      return len + 0.3;
+  // what shelf r of N ends with, for books i..j-1
+  let N = 1, airy = true;   // airy: leave room for a lean or a bookend where one is wanted
+  const shape = (r, i, j) => {
+    const last = r === N - 1;
+    let end = j, face = -1, pop = 0, pileLen = 0, faceW = 0, spare = 0, lean = null;
+    const similar = (k) => {                      // the k books before `end` are near enough in length to pile up
+      let lo = Infinity, hi = 0;
+      for (let x = end - k; x < end; x++) { lo = Math.min(lo, items[x].h); hi = Math.max(hi, items[x].h); }
+      return hi - lo <= 5 ? hi : 0;
     };
-    const cost = (r, i, j) => {
-      const p = pile(r, i, j);
-      return p === null ? pre[j] - pre[i] : pre[j - STACK_N] - pre[i] + p;
-    };
-    const cuts = partition(n, N, cost);
-    const rows = [];
-    for (let r = 0; r < N; r++) {
-      const i = cuts[r], j = cuts[r + 1];
-      const p = pile(r, i, j);
-      rows.push({
-        up: items.slice(i, p === null ? j : j - STACK_N),
-        stack: p === null ? null : items.slice(j - STACK_N, j).sort((a, b) => b.h - a.h || b.t - a.t),
-        used: cost(r, i, j),
-      });
+    if (last) {
+      if (roomy && j - i >= 12) { face = j - 1; end--; faceW = items[face].h * items[face].b._ar + FACE_GAP; }
+      if (big.length) pop = Math.min(STACK_N - 1, Math.max(0, end - i - 4));
+      else if (wide && end - i >= 8 + STACK_N && similar(STACK_N)) pop = STACK_N;
+      if (pop || big.length) {
+        let hi = bigLen;
+        for (let x = end - pop; x < end; x++) hi = Math.max(hi, items[x].h);
+        pileLen = hi + 0.6; end -= pop;
+      } else if (face < 0) spare = END_W;        // room for a bookend
+    } else if (roomy && N >= 5 && r % 3 === 1 && j - i >= 8 + STACK_N && similar(STACK_N)) {
+      pop = STACK_N; pileLen = similar(STACK_N) + 0.6; end -= pop;
+    } else if (r % 3 === 0 && r <= 6 && j - i > 3) {  // room for the end book to lean on the side wall
+      lean = r % 2 ? "left" : "right";
+      spare = 0.15 * items[lean === "left" ? i : j - 1].h;
     }
-    const K = Math.max(Math.max(...rows.map((r) => r.used)) + 0.25, kMin);
-    out = { K, rows, minT };
-    scale = usable / K;
+    const solid = pre[end] - pre[i] + (pileLen ? pileLen + 0.3 : 0) + faceW;
+    return { end, face, pop, pileLen, lean, solid, used: solid + (airy ? spare : 0) };
+  };
+
+  const nMin = W >= 900 ? Math.min(3, Math.floor(total / 34)) : W >= 600 ? Math.min(2, Math.floor(total / 36)) : 1;
+  let cuts = null, longest = 0;
+  for (N = clamp(Math.max(nMin, Math.ceil(total / kMax)), 1, Math.max(n, 1)); ; N++) {
+    let got = null;
+    for (const a of [true, false]) {   // the spare room is given up before another shelf is added
+      airy = a;
+      got = partition(n, N, (r, i, j) => shape(r, i, j).used, pre, kMax - 0.25);
+      if (got) break;
+    }
+    if (got) { cuts = got.cuts; longest = got.longest; break; }
+    if (N >= n) { cuts = Array.from({ length: n + 1 }, (_, i) => i); longest = kMax - 0.25; N = n; break; }
+  }
+  // a case that is nearly full width is stretched to fill it (books up to 12% larger, 20% on a phone);
+  // otherwise the books keep their size and the case is narrower
+  const K = clamp(longest + 0.25, Math.min(kMax * 0.84, 36), kMax);
+  const grow = kMax / K <= (W < 600 ? 1.2 : 1.12) ? kMax / K : 1;
+
+  const upH = Math.max(0, ...items.filter((it) => it.h <= TALL).map((it) => it.h));
+  const rows = [];
+  for (let r = 0; r < N; r++) {
+    const i = cuts[r], j = cuts[r + 1], sh = shape(r, i, j);
+    const row = { up: items.slice(i, sh.end), stack: null, face: sh.face < 0 ? null : items[sh.face], want: sh.lean, lean: null, end: false };
+    if (sh.pileLen) {
+      row.stack = items.slice(sh.end, sh.end + sh.pop).concat(r === N - 1 ? big : []).sort((a, b) => b.h - a.h || b.t - a.t);
+    }
+    row.left = K - sh.solid;
+    rows.push(row);
   }
 
   // spend each shelf's leftover on purpose
   let leans = 0;
-  out.rows.forEach((row, ri) => {
+  const finish = (row, ri) => {
     const n = row.up.length;
-    let left = out.K - row.used;
-    const extra = Math.min(left / Math.max(n, 1), 0.05); // a hair more air between books
-    row.gap = GAP + extra;
-    left -= extra * n;
-    row.lean = null; row.end = false;
-    if (!row.stack && n) {
-      const last = ri === out.rows.length - 1;
-      if (last && left > 10) row.end = true;                       // bookend, flush against the last book
-      else if (left > 0.5 && n > 3 && leans < 2) {                 // lean the end book on the side wall
-        const side = leans % 2 ? "left" : "right";
-        const it = side === "left" ? row.up[0] : row.up[n - 1];
-        if (left < 0.3 * it.h) {
-          // just short of touching, so rounding never pushes a corner into the wall
-          row.lean = { side, id: it.b.id, deg: Math.asin(left * 0.96 / it.h) * 180 / Math.PI, left };
-          leans++;
-        }
-      }
+    if (row.gap === undefined) {
+      const extra = Math.min(row.left / Math.max(n, 1), 0.06); // a hair more air between books
+      row.gap = GAP + extra;
+      row.left -= extra * n;
     }
+    if (row.stack || row.face || !n || row.lean || row.end) return;
+    const side = row.want || (leans % 2 ? "left" : "right");
+    const it = side === "left" ? row.up[0] : row.up[n - 1];
+    const isLast = ri === rows.length - 1;
+    if (isLast && row.left >= END_W) row.end = true;          // bookend, flush against the last book
+    else if (row.left > 0.5 && row.left < 0.32 * it.h && n > 3 && leans < 3 && it.h <= upH) {
+      // the end book leans on the side wall; just short of touching, so rounding never pushes a corner into it
+      row.lean = { side, id: it.b.id, deg: Math.asin(row.left * 0.96 / it.h) * 180 / Math.PI, left: row.left };
+      leans++;
+    } else if (row.left >= END_W && row.left >= 0.32 * it.h) row.end = true;
+  };
+  rows.forEach((row, ri) => { if (row.want) finish(row, ri); });
+  rows.forEach(finish);
+  // one object: on the free end of an oversize book at the bottom of a pile, or in the space left on the last shelf
+  const lastRow = rows[rows.length - 1];
+  const pileRow = rows.find((row) => row.stack && row.stack.length > 1 && row.stack[0].h - row.stack[1].h >= OBJ_W + 2.4);
+  if (pileRow) pileRow.obj = { x: pileRow.stack[1].h + 0.5 + (pileRow.stack[0].h - pileRow.stack[1].h - OBJ_W) * 0.55, y: pileRow.stack[0].t };
+  else if (wide && rows.length > 1 && lastRow.left - (lastRow.end ? END_W : 0) >= OBJ_W + 2.5) lastRow.obj = { x: 0, y: 0 };
+
+  rows.forEach((row) => {
     const pileH = row.stack ? row.stack.reduce((a, it) => a + it.t, 0) : 0;
-    row.bayh = Math.max(pileH, ...row.up.map((it) => it.h)) + 3.2;
-    row.sig = row.up.map((it) => it.b.id).join(",") + "|" + (row.stack ? row.stack.map((it) => it.b.id).join(",") : "") +
-      "|" + (row.end ? "e" : "");
+    const tallest = Math.max(pileH, row.face ? row.face.h : 0, ...row.up.map((it) => it.h));
+    row.bayh = Math.max(upH + HEAD, tallest + 2);   // every shelf the same height unless a giant has to stand
+    row.sig = [row.up, row.stack || [], row.face ? [row.face] : []].map((l) => l.map((it) => it.b.id).join(",")).join("|") +
+      "|" + (row.end ? "e" : "") + (row.obj ? "o" + row.obj.x.toFixed(1) + "," + row.obj.y.toFixed(1) : "");
   });
-  return out;
+  return { K, S: S * grow, rows, fw: Math.min(1, (K * S * grow + (W - usableMax)) / W) };
 }
 
 const els = new Map(); // book id -> its <button>, reused across layouts so images and focus survive
@@ -178,6 +232,7 @@ function bookEl(b) {
   el.tabIndex = -1;
   el.setAttribute("aria-label", `${b.title} by ${authorStr(b)}`);
   el.style.setProperty("--bg", b._color);
+  el.style.setProperty("--ar", b._ar);
   el.style.setProperty("--shade", (hash(b.id + "shade") * 0.07).toFixed(3));
   const sp = document.createElement("span");
   sp.className = "sp";
@@ -199,25 +254,24 @@ function renderShelves(list) {
   let frame = caseEl.querySelector(".frame");
   if (!frame) {
     frame = document.createElement("div"); frame.className = "frame";
-    const v1 = document.createElement("div"); v1.className = "vig";
-    const v2 = document.createElement("div"); v2.className = "vig2";
-    caseEl.replaceChildren(frame, v1, v2);
+    caseEl.replaceChildren(frame);
     lastSig = "";
   }
   lastList = list;
   if (!list.length) { caseEl.hidden = true; return; }
   caseEl.hidden = false;
 
-  // the bays' real content width: read it from CSS, do not repeat its numbers here
+  // the frame's and bays' padding come from CSS: read them, do not repeat their numbers here
   const W = caseEl.clientWidth;
   const probe = frame.querySelector(".bay") || frame.appendChild(Object.assign(document.createElement("div"), { className: "bay probe" }));
-  const cs = getComputedStyle(probe);
-  const usable = probe.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const chrome = 2 * parseFloat(getComputedStyle(frame).paddingLeft) + 2 * parseFloat(getComputedStyle(probe).paddingLeft);
   if (probe.classList.contains("probe")) probe.remove();
+  const usable = W - chrome;
   if (!(usable > 40)) return;
 
   const p = plan(list, W, usable);
   const sig = p.rows.map((r) => r.sig).join("/");
+  caseEl.style.setProperty("--fw", p.fw.toFixed(5));
   frame.style.setProperty("--K", p.K.toFixed(3));
 
   if (sig !== lastSig) { // books changed shelves: rebuild the bays, moving the existing buttons
@@ -233,11 +287,21 @@ function renderShelves(list) {
         for (const it of row.stack) s.append(bookEl(it.b));
         r.append(s);
       }
+      const vase = () => {
+        const o = Object.assign(document.createElement("div"), { className: "obj" });
+        o.style.setProperty("--ox", row.obj.x.toFixed(2));
+        o.style.setProperty("--oy", row.obj.y.toFixed(2));
+        return o;
+      };
+      if (row.obj && row.obj.y) r.lastChild.append(vase());
+      if (row.face) r.append(bookEl(row.face.b));
       if (row.end) r.append(Object.assign(document.createElement("div"), { className: "end" }));
+      if (row.obj && !row.obj.y) r.append(vase());
       bay.append(r);
       const plank = document.createElement("div"); plank.className = "plank";
       frag.append(bay, plank);
     }
+    frag.append(Object.assign(document.createElement("div"), { className: "vig" }), Object.assign(document.createElement("div"), { className: "vig2" }));
     frame.replaceChildren(frag);
     lastSig = sig;
     if (keep && keep.isConnected) keep.focus({ preventScroll: true });
@@ -250,16 +314,21 @@ function renderShelves(list) {
     const bay = bays[ri];
     bay.style.setProperty("--bayh", row.bayh.toFixed(2));
     bay.firstChild.style.setProperty("--gap", row.gap.toFixed(3));
-    const set = (it, lying, i) => {
-      const b = it.b, el = els.get(b.id);
-      let cls = "bk" + (b._hard ? " hc" : "") + (b.spine_src === "photo" ? " photo" : "") + (lying ? " lying" : "");
+    const set = (it, kind, i) => {
+      const b = it.b, el = els.get(b.id), lying = kind === "lying";
+      let cls = "bk" + (b._hard ? " hc" : "") + (b.spine_src === "photo" ? " photo" : "") + (kind ? " " + kind : "");
       let rot = "0deg", ml = "0";
-      if (!lying && row.lean && row.lean.id === b.id) {
+      if (!kind && row.lean && row.lean.id === b.id) {
         cls += " lean" + (row.lean.side === "left" ? " left" : "");
         rot = (row.lean.side === "left" ? -row.lean.deg : row.lean.deg).toFixed(2) + "deg";
         if (row.lean.side === "left") ml = row.lean.left.toFixed(2);
-      } else if (!lying && i > 0 && i < row.up.length - 1 && hash(b.id + "wob") < 0.1) {
+      } else if (!kind && i > 0 && i < row.up.length - 1 && hash(b.id + "wob") < 0.1) {
         rot = (hash(b.id + "rot") * 0.8 - 0.4).toFixed(2) + "deg"; // a few books never stand quite straight
+      }
+      if (kind === "face" && b.cover && !el.querySelector(".fc")) { // the one book shown cover-out
+        const img = Object.assign(document.createElement("img"), { className: "fc", alt: "", loading: "lazy", decoding: "async" });
+        img.src = b.cover;
+        el.firstChild.append(img);
       }
       if (el.classList.contains("on")) cls += " on" + (el.classList.contains("flat") ? " flat" : "");
       el.className = cls;
@@ -267,12 +336,13 @@ function renderShelves(list) {
       el.style.setProperty("--h", it.h);
       el.style.setProperty("--rot", rot);
       el.style.setProperty("--ml", ml);
-      // books in a pile sit a little off-square, but never past the end of the one at the bottom
-      el.style.setProperty("--off", lying && i ? (hash(b.id + "off") * Math.min(1.2, row.stack[0].h - it.h)).toFixed(2) : "0");
+      // books in a pile are squared up at the spine end, give or take a few millimetres
+      el.style.setProperty("--off", lying && i ? (hash(b.id + "off") * Math.min(0.5, row.stack[0].h - it.h)).toFixed(2) : "0");
       if (el.tabIndex === 0) tabbable = el;
     };
-    row.up.forEach((it, i) => set(it, false, i));
-    if (row.stack) row.stack.forEach((it, i) => set(it, true, i));
+    row.up.forEach((it, i) => set(it, "", i));
+    if (row.stack) row.stack.forEach((it, i) => set(it, "lying", i));
+    if (row.face) set(row.face, "face", 0);
   });
   if (!tabbable) { // one tab stop for the whole case
     const first = frame.querySelector(".bk");
@@ -295,6 +365,7 @@ function renderCovers(list) {
     const box = document.createElement("div");
     box.className = "img";
     box.style.setProperty("--c", b._color);
+    box.style.aspectRatio = b.cover ? String(b._ar) : "";
     if (b.cover) {
       const img = document.createElement("img");
       img.loading = "lazy";
@@ -303,6 +374,7 @@ function renderCovers(list) {
       box.append(img);
     } else {
       box.textContent = b.title;
+      box.classList.add("noimg");
       box.style.color = textOn(b._color);
     }
     const cap = document.createElement("div");
@@ -326,7 +398,7 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
 function showPull(el) {
   const b = state.byId.get(el.dataset.id);
-  if (!b || state.view !== "shelf") return;
+  if (!b || state.view !== "shelf" || el.classList.contains("face")) return; // a face-out book already shows its cover
   if (pull.id === b.id && pull.el.classList.contains("show")) return;
   hidePull();
   const P = pull.el, lying = el.classList.contains("lying"), flat = lying || reduced.matches;
@@ -343,9 +415,11 @@ function showPull(el) {
     if (flat) { x = r.right + 6; w = cw; }
   }
   const reach = flat ? cw : sw + cw * 0.98;                // how far right the cover gets
-  x = Math.max(8 - (flat ? 0 : sw), Math.min(x, innerWidth - 8 - reach));
+  // near the right edge the cover opens to the left instead, so the book stays in its own slot
+  const flip = !flat && x + reach > innerWidth - 8 && x - cw * 0.98 >= 8;
+  if (!flip) x = Math.max(8 - (flat ? 0 : sw), Math.min(x, innerWidth - 8 - reach));
   P.hidden = false;
-  P.className = (flat ? "flat " : "") + (pull.pointer === "mouse" ? "" : "touch");
+  P.className = (flat ? "flat " : "") + (flip ? "flip " : "") + (pull.pointer === "mouse" ? "" : "touch");
   P.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px;--cw:${cw}px;--bg:${b._color}`;
   P.querySelector(".f-spine").src = flat ? "" : (b.spine || "");
   const cover = P.querySelector(".f-cover");
@@ -357,7 +431,7 @@ function showPull(el) {
     document.createTextNode(authorStr(b)));
   if (pull.pointer !== "mouse") cap.append(Object.assign(document.createElement("i"), { textContent: "tap again for details" }));
   const capW = Math.min(300, innerWidth * 0.86);
-  cap.style.setProperty("--capx", Math.min(0, innerWidth - 8 - capW - x) + "px");
+  cap.style.setProperty("--capx", (clamp(flip ? x + sw - capW : x, 8, Math.max(8, innerWidth - 8 - capW)) - x) + "px");
   if (lying || (y + h + 70 > innerHeight && y > 80)) P.classList.add("capup");
   void P.offsetWidth;                                      // start the swing from the closed position
   P.classList.add("show");
@@ -424,7 +498,7 @@ function wireShelf() {
     const b = state.byId.get(el.dataset.id);
     if (!b) return;
     const touch = e.detail !== 0 && pull.pointer !== "mouse";
-    if (touch && el.classList.contains("bk") && pull.id !== b.id) { showPull(el); return; }
+    if (touch && el.matches(".bk:not(.face)") && pull.id !== b.id) { showPull(el); return; }
     hidePull();
     openCard(b);
   });
@@ -432,7 +506,20 @@ function wireShelf() {
     const b = state.byId.get(pull.id);
     if (b) { hidePull(); openCard(b); }
   });
-  addEventListener("scroll", () => { if (pull.id !== null && pull.pointer !== "mouse") hidePull(); }, { passive: true });
+  // the pull-out is fixed to the window: when the page moves under it, put it away, and bring it
+  // back for the book under the mouse or the keyboard focus once the scrolling stops
+  let scrollT = 0;
+  addEventListener("scroll", () => {
+    clearTimeout(scrollT);
+    if (pull.id === null) return;
+    const touch = pull.pointer !== "mouse";
+    hidePull();
+    if (touch) return;
+    scrollT = setTimeout(() => {
+      const el = caseEl.querySelector(".bk:hover") || caseEl.querySelector(".bk:focus-visible");
+      if (el && !$("#card").open) showPull(el);
+    }, 140);
+  }, { passive: true });
 
   // arrow keys: along a shelf, between shelves, Home / End
   caseEl.addEventListener("keydown", (e) => {
@@ -508,14 +595,22 @@ function syncCard() { // the address decides: #id shows that book's card, anythi
   else if (card.open) card.close();
 }
 
-function seg(id, key) {
-  $(id).addEventListener("click", (e) => {
-    const btn = e.target.closest("button");
-    if (!btn) return;
-    $(id).querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === btn));
-    state[key] = btn.dataset.v;
+// A filter is a row of buttons on wide screens and a <select> on phones; both drive state[key].
+function seg(id, key, count) {
+  const box = $(id), sel = $(id + "-s");
+  const pick = (v) => {
+    state[key] = v;
+    box.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x.dataset.v === v));
+    if (sel) sel.value = v;
     render();
-  });
+  };
+  box.addEventListener("click", (e) => { const btn = e.target.closest("button"); if (btn && !btn.disabled) pick(btn.dataset.v); });
+  if (sel) sel.addEventListener("change", () => pick(sel.value));
+  if (count) { // a choice that matches no book at all is greyed out
+    const off = (v) => v !== "" && !count(v);
+    box.querySelectorAll("button").forEach((x) => { x.disabled = off(x.dataset.v); if (x.disabled) x.title = "No books"; });
+    if (sel) [...sel.options].forEach((o) => { o.disabled = off(o.value); });
+  }
 }
 
 async function main() {
@@ -536,7 +631,9 @@ async function main() {
     `${n((b) => b.formats.includes("physical"))} on paper · ${n((b) => b.status === "completed")} read`;
   $("#built").textContent = `updated ${data.built}`;
 
-  seg("#fmt", "fmt"); seg("#status", "status"); seg("#view", "view");
+  seg("#fmt", "fmt", (v) => n((b) => b.formats.includes(v)));
+  seg("#status", "status", (v) => n((b) => b.status === v));
+  seg("#view", "view");
   $("#sort").onchange = (e) => { state.sort = e.target.value; render(); };
   let t;
   $("#q").oninput = (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); };
