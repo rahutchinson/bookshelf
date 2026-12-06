@@ -1221,6 +1221,23 @@
    "isbn": "9781681062099",
    "link": "https://openlibrary.org/isbn/9781681062099",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1681062097.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "I Am Soldier of Fortune",
+   "authors": [
+    "Robert K. Brown",
+    "Vann Spencer"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781612001937",
+   "link": "https://openlibrary.org/isbn/9781612001937",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1612001939.01.LZZZZZZZ.jpg"
   }
  ]
 }
