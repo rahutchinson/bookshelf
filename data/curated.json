@@ -837,6 +837,22 @@
    "isbn": "9780756421069",
    "link": "",
    "cover_url": ""
+  },
+  {
+   "title": "Masters of Doom",
+   "authors": [
+    "David Kushner"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780812972153",
+   "link": "https://openlibrary.org/isbn/9780812972153",
+   "cover_url": "https://covers.openlibrary.org/b/id/606299-L.jpg"
   }
  ]
 }
