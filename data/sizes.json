@@ -365,6 +365,13 @@
   "publisher": "Dover Publications",
   "src": "openlibrary"
  },
+ "isbn:9780525537113": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 354,
+  "publisher": "Riverhead Books",
+  "src": "openlibrary"
+ },
  "isbn:9780593133347": {
   "fetched": "2026-12-06",
   "pages": 256,
