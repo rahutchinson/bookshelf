@@ -1060,6 +1060,22 @@
    "isbn": "9781782116820",
    "link": "https://openlibrary.org/isbn/9781782116820",
    "cover_url": "https://covers.openlibrary.org/b/id/12784013-L.jpg"
+  },
+  {
+   "title": "Notes on a Nervous Planet",
+   "authors": [
+    "Matt Haig"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781786892690",
+   "link": "https://openlibrary.org/isbn/9781786892690",
+   "cover_url": "https://covers.openlibrary.org/b/id/8797940-L.jpg"
   }
  ]
 }
