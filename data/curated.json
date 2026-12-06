@@ -1125,6 +1125,22 @@
    "isbn": "9780385721707",
    "link": "https://openlibrary.org/isbn/9780385721707",
    "cover_url": "https://covers.openlibrary.org/b/id/243882-L.jpg"
+  },
+  {
+   "title": "The Psychology of Money",
+   "authors": [
+    "Morgan Housel"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780857197689",
+   "link": "https://openlibrary.org/isbn/9780857197689",
+   "cover_url": "https://covers.openlibrary.org/b/id/15256769-L.jpg"
   }
  ]
 }
