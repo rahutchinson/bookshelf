@@ -1254,6 +1254,22 @@
    "isbn": "9780997316001",
    "link": "https://openlibrary.org/isbn/9780997316001",
    "cover_url": "https://covers.openlibrary.org/b/id/10194609-L.jpg"
+  },
+  {
+   "title": "The Economics of Belonging",
+   "authors": [
+    "Martin Sandbu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780691204529",
+   "link": "https://openlibrary.org/isbn/9780691204529",
+   "cover_url": "https://covers.openlibrary.org/b/id/10304662-L.jpg"
   }
  ]
 }
