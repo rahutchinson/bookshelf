@@ -430,6 +430,13 @@
   "t_cm": 3.05,
   "w_cm": 16.3
  },
+ "isbn:9781416954743": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 256,
+  "publisher": "Simon Spotlight Entertainment",
+  "src": "openlibrary"
+ },
  "isbn:9781451666175": {
   "binding": "paperback",
   "fetched": "2026-12-06",
