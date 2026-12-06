@@ -413,6 +413,12 @@
   "publisher": "Head of Zeus",
   "src": "openlibrary"
  },
+ "isbn:9781786892690": {
+  "fetched": "2026-12-06",
+  "pages": 320,
+  "publisher": "Canongate Books",
+  "src": "openlibrary"
+ },
  "isbn:9798825379012": {
   "fail": true,
   "retry_after": "2027-01-05"
