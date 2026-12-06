@@ -306,6 +306,12 @@
   "publisher": "Vintage Books",
   "src": "openlibrary"
  },
+ "isbn:9780486298238": {
+  "fetched": "2026-12-06",
+  "pages": 99,
+  "publisher": "Dover Publications",
+  "src": "openlibrary"
+ },
  "isbn:9780593418116": {
   "fail": true,
   "retry_after": "2027-01-05"
