@@ -1318,6 +1318,22 @@
    "isbn": "9780425193372",
    "link": "https://openlibrary.org/isbn/9780425193372",
    "cover_url": "https://covers.openlibrary.org/b/id/272648-L.jpg"
+  },
+  {
+   "title": "Blackcollar: The Judas Solution",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781416520658",
+   "link": "https://openlibrary.org/isbn/9781416520658",
+   "cover_url": "https://covers.openlibrary.org/b/id/759848-L.jpg"
   }
  ]
 }
