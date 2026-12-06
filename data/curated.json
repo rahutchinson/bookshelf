@@ -1430,6 +1430,23 @@
    "isbn": "9780060894085",
    "link": "https://openlibrary.org/isbn/9780060894085",
    "cover_url": "https://covers.openlibrary.org/b/id/7430040-L.jpg"
+  },
+  {
+   "title": "Total Competition",
+   "authors": [
+    "Ross Brawn",
+    "Adam Parr"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781471162381",
+   "link": "https://openlibrary.org/isbn/9781471162381",
+   "cover_url": "https://covers.openlibrary.org/b/id/10441440-L.jpg"
   }
  ]
 }
