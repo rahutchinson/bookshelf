@@ -901,6 +901,23 @@
    "isbn": "9780735214507",
    "link": "https://openlibrary.org/isbn/9780735214507",
    "cover_url": "https://covers.openlibrary.org/b/id/10665174-L.jpg"
+  },
+  {
+   "title": "Just Visiting This Planet, Revised and Updated for the Twenty-First Century",
+   "authors": [
+    "Neil deGrasse Tyson",
+    "Stephen J. Tyson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781665019811",
+   "link": "https://openlibrary.org/isbn/9781665019811",
+   "cover_url": ""
   }
  ]
 }
