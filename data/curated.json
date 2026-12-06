@@ -982,6 +982,22 @@
    "isbn": "9781250386335",
    "link": "https://openlibrary.org/isbn/9781250386335",
    "cover_url": "https://covers.openlibrary.org/b/id/15033460-L.jpg"
+  },
+  {
+   "title": "Ode to the half-broken",
+   "authors": [
+    "Suzanne Palmer"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780756419585",
+   "link": "",
+   "cover_url": ""
   }
  ]
 }
