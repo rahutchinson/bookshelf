@@ -337,6 +337,12 @@
   "t_cm": 3.05,
   "w_cm": 16.3
  },
+ "isbn:9781665019811": {
+  "fetched": "2026-12-06",
+  "pages": 344,
+  "publisher": "Blackstone Audio, Incorporated",
+  "src": "openlibrary"
+ },
  "isbn:9781786694676": {
   "fetched": "2026-12-06",
   "pages": 496,
