@@ -316,6 +316,13 @@
   "publisher": "Tor",
   "src": "openlibrary"
  },
+ "isbn:9780804172721": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "pages": 464,
+  "publisher": "Anchor Books",
+  "src": "openlibrary"
+ },
  "isbn:9780812972153": {
   "binding": "paperback",
   "fetched": "2026-12-06",
