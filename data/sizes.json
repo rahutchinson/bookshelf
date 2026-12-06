@@ -300,6 +300,12 @@
   "t_cm": 1.0,
   "w_cm": 11.0
  },
+ "isbn:9780300209570": {
+  "fetched": "2026-12-06",
+  "pages": 288,
+  "publisher": "Yale University Press",
+  "src": "openlibrary"
+ },
  "isbn:9780307739452": {
   "fetched": "2026-12-06",
   "pages": 256,
