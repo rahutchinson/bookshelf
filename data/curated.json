@@ -1157,6 +1157,22 @@
    "isbn": "9781451666175",
    "link": "https://openlibrary.org/isbn/9781451666175",
    "cover_url": "https://covers.openlibrary.org/b/id/7265412-L.jpg"
+  },
+  {
+   "title": "Atlas of AI",
+   "authors": [
+    "Kate Crawford"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780300209570",
+   "link": "https://openlibrary.org/isbn/9780300209570",
+   "cover_url": "https://covers.openlibrary.org/b/id/14420722-L.jpg"
   }
  ]
 }
