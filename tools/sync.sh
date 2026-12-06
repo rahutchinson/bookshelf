@@ -13,6 +13,10 @@ if [[ ! -f "$ENV" ]]; then
   exit 1
 fi
 source "$ENV"
+# one git writer at a time: tools/curate.py (the shelf-scan app) takes the same lock
+mkdir -p "${HOME}/.cache/bookshelf"
+exec 9>"${HOME}/.cache/bookshelf/git.lock"
+flock 9
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 MIRROR="${HOME}/.cache/bookshelf/lib"
 mkdir -p "$MIRROR"
