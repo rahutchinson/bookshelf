@@ -1012,6 +1012,22 @@
    "isbn": "9781645060895",
    "link": "https://openlibrary.org/isbn/9781645060895",
    "cover_url": "https://covers.openlibrary.org/b/id/14860191-L.jpg"
+  },
+  {
+   "title": "A Brief History of Time",
+   "authors": [
+    "Stephen Hawking"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780857501004",
+   "link": "https://openlibrary.org/isbn/9780857501004",
+   "cover_url": "https://covers.openlibrary.org/b/id/8666906-L.jpg"
   }
  ]
 }
