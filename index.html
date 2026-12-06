@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelf · hutchcloud</title>
+<meta name="description" content="Ryan's bookshelf: ebooks, paper, Kindle and Audible in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='6' width='6' height='22' fill='%23b5452f'/><rect x='12' y='3' width='5' height='25' fill='%23e3b04b'/><rect x='18' y='8' width='7' height='20' fill='%23365a6b'/></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Shelf</h1>
+    <p class="sub" id="stats">loading…</p>
+  </div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search title, author, series, tag" autocomplete="off">
+    <div class="row">
+      <div class="seg" id="fmt" role="group" aria-label="Format">
+        <button data-v="" class="on">All</button>
+        <button data-v="ebook">Ebook</button>
+        <button data-v="physical">Paper</button>
+        <button data-v="kindle">Kindle</button>
+        <button data-v="audible">Audible</button>
+      </div>
+      <div class="seg" id="status" role="group" aria-label="Status">
+        <button data-v="" class="on">Any</button>
+        <button data-v="completed">Read</button>
+        <button data-v="reading">Reading</button>
+        <button data-v="unread">Unread</button>
+      </div>
+    </div>
+    <div class="row">
+      <label class="sort">Sort
+        <select id="sort">
+          <option value="author">Author</option>
+          <option value="title">Title</option>
+          <option value="added">Recently added</option>
+          <option value="color">Color</option>
+        </select>
+      </label>
+      <div class="seg" id="view" role="group" aria-label="View">
+        <button data-v="shelf" class="on">Spines</button>
+        <button data-v="covers">Covers</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="case" class="case"></main>
+<p class="empty" id="empty" hidden>No books match that.</p>
+
+<dialog id="card">
+  <button class="close" aria-label="Close" data-close>×</button>
+  <div class="card-body">
+    <div class="card-cover"><img id="c-img" alt=""></div>
+    <div class="card-text">
+      <p class="c-series" id="c-series"></p>
+      <h2 id="c-title"></h2>
+      <p class="c-author" id="c-author"></p>
+      <p class="c-badges" id="c-badges"></p>
+      <p class="c-note" id="c-note"></p>
+      <p class="c-desc" id="c-desc"></p>
+      <p class="c-meta" id="c-meta"></p>
+      <a class="c-link" id="c-link" target="_blank" rel="noopener">Find it →</a>
+    </div>
+  </div>
+</dialog>
+
+<footer class="foot"><span id="built"></span> · <a href="https://hutchcloud.com">hutchcloud.com</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

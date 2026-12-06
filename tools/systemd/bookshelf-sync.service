@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync Calibre library to the bookshelf site
+
+[Service]
+Type=oneshot
+ExecStart=%h/code/bookshelf/tools/sync.sh

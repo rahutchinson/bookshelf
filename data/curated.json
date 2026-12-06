@@ -1,0 +1,789 @@
+{
+ "books": [
+  {
+   "title": "Lamb: The Gospel According to Biff, Christ's Childhood Pal",
+   "authors": [
+    "Christopher Moore"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "completed",
+   "rating": 4,
+   "note": "Fills all the gaps in Catholicism. Hilariously.",
+   "genre": "",
+   "isbn": "",
+   "link": "https://amzn.to/3uQd7YZ",
+   "cover_url": "https://m.media-amazon.com/images/I/61cgzGbiT2L.jpg"
+  },
+  {
+   "title": "Seveneves",
+   "authors": [
+    "Neal Stephenson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "completed",
+   "rating": 5,
+   "note": "Fantastic.",
+   "genre": "Sci-Fi",
+   "isbn": "",
+   "link": "https://amzn.to/3K1PAL7",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41fpZd9nBFL.jpg"
+  },
+  {
+   "title": "Moonwalking with Einstein",
+   "authors": [
+    "Joshua Foer"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Some amazing stories around the techniques of remembering.",
+   "genre": "bio",
+   "isbn": "0143120530",
+   "link": "https://amzn.to/3NMtLkR",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41LTPLNF5tL.jpg"
+  },
+  {
+   "title": "Humankind: A Hopeful History",
+   "authors": [
+    "Rutger Bregman"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "completed",
+   "rating": 0,
+   "note": "",
+   "genre": "self help",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41AufDjJYNL.jpg"
+  },
+  {
+   "title": "Children of Time",
+   "authors": [
+    "Adrian Tchaikovsky"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Lots of characters over lots of time. And spiders.",
+   "genre": "Sci-Fi",
+   "isbn": "0316452505",
+   "link": "https://amzn.to/3CvHyaf",
+   "cover_url": "https://m.media-amazon.com/images/P/1447273303.01.jpg"
+  },
+  {
+   "title": "Deep Work",
+   "authors": [
+    "Cal Newport"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Always turn to this when I struggle getting projects complete.",
+   "genre": "Self-help",
+   "isbn": "0349411905",
+   "link": "https://amzn.to/3LDQaiG",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41innd7H0aL.jpg"
+  },
+  {
+   "title": "The Ride of a Lifetime",
+   "authors": [
+    "Robert Iger"
+   ],
+   "formats": [
+    "physical",
+    "audible"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great stories from the leader of Disney.",
+   "genre": "bio",
+   "isbn": "",
+   "link": "https://amzn.to/37gC1Jm",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/417Y7P8kW0L.jpg"
+  },
+  {
+   "title": "Dune",
+   "authors": [
+    "Frank Herbert"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Sweet Sweet Spice",
+   "genre": "Sci-Fi",
+   "isbn": "0441172717",
+   "link": "https://amzn.to/3HWCBbJ",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41+L9Q+rCLL.jpg"
+  },
+  {
+   "title": "How To: Absurd Scientific Advice for Common Real-World Problems",
+   "authors": [
+    "Randall Munroe"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Xckd author expands to a book and it is everything you could hope.",
+   "genre": "coffee-table",
+   "isbn": "0525537090",
+   "link": "https://amzn.to/3x2koHX",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41r+aEX8ifL.jpg"
+  },
+  {
+   "title": "The Midnight Library: A Novel",
+   "authors": [
+    "Matt Haig"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "completed",
+   "rating": 5,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://books.google.com/books/publisher/content?id=ho-rEAAAQBAJ&pg=PP1&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U1WbzKvpGMvYD4ZbMltrIZSN0eyVg&w=1280"
+  },
+  {
+   "title": "Thing Explainer: Complicated Stuff in Simple Words",
+   "authors": [
+    "Randall Munroe"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Xckd author picks a set number of words and explains everything.",
+   "genre": "coffee-table",
+   "isbn": "0544668251",
+   "link": "https://amzn.to/36LZzpH",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51z6Kmz9LwL.jpg"
+  },
+  {
+   "title": "The Martian",
+   "authors": [
+    "Andy Weir"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The book is better than the movie.",
+   "genre": "Sci-Fi",
+   "isbn": "0553418025",
+   "link": "https://amzn.to/3sXJwxd",
+   "cover_url": "https://m.media-amazon.com/images/I/4164GkhDBXL.jpg"
+  },
+  {
+   "title": "Artemis",
+   "authors": [
+    "Andy Weir"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Moon gangs",
+   "genre": "Sci-Fi",
+   "isbn": "0553448145",
+   "link": "https://amzn.to/3KuyPbg",
+   "cover_url": "https://m.media-amazon.com/images/I/41VSLogTOvL.jpg"
+  },
+  {
+   "title": "The Icarus Hunt",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Zahn at his best. Great outsmarting hero story.",
+   "genre": "Sci-Fi",
+   "isbn": "0553573918",
+   "link": "https://amzn.to/3r0vauw",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51msm-pvCEL.jpg"
+  },
+  {
+   "title": "Project Hail Mary",
+   "authors": [
+    "Andy Weir"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The Martian but on purpose - and in a space ship - and with a friend.",
+   "genre": "Sci-Fi",
+   "isbn": "0593135202",
+   "link": "https://amzn.to/3pUviLo",
+   "cover_url": "https://m.media-amazon.com/images/I/51T7PRuzilL.jpg"
+  },
+  {
+   "title": "The Comfort Crisis: Embrace Discomfort to Reclaim Your Wild, Happy, Healthy Self",
+   "authors": [
+    "Michael Easter"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "self help",
+   "isbn": "0593138767",
+   "link": "https://amzn.to/3ST8XLe",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/415Af7hKffL.jpg"
+  },
+  {
+   "title": "Greenlights",
+   "authors": [
+    "Matthew McConaughey"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Pretty solid reason for writing things down every day.",
+   "genre": "bio",
+   "isbn": "0593139135",
+   "link": "https://amzn.to/3LKDqXD",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41xNw77nsCL.jpg"
+  },
+  {
+   "title": "Immune: A Journey into the Mysterious System That Keeps You Alive",
+   "authors": [
+    "Philipp Dettmer"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Beautiful cover and better content inside.",
+   "genre": "Education",
+   "isbn": "0593241312",
+   "link": "https://amzn.to/3AQmyeY",
+   "cover_url": "https://m.media-amazon.com/images/I/51N1kXp7tPL.jpg"
+  },
+  {
+   "title": "The Three-Body Problem",
+   "authors": [
+    "Cixin Liu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The start to a great series.",
+   "genre": "Sci-Fi",
+   "isbn": "0765377063",
+   "link": "https://amzn.to/3tMQTXg",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51c6PKzjPLL.jpg"
+  },
+  {
+   "title": "The Dark Forest",
+   "authors": [
+    "Cixin Liu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The best book of the series.",
+   "genre": "Sci-Fi",
+   "isbn": "076537708X",
+   "link": "https://amzn.to/3hOL71Q",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51IUteV-e7L.jpg"
+  },
+  {
+   "title": "Infomocracy",
+   "authors": [
+    "Malka Older"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "Sci-Fi",
+   "isbn": "0765392364",
+   "link": "https://amzn.to/3wlaHUB",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51NfmrVNKdL.jpg"
+  },
+  {
+   "title": "Ball Lightning",
+   "authors": [
+    "Cixin Liu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Another amazing book from Cixin Liu",
+   "genre": "Sci-Fi",
+   "isbn": "076539409X",
+   "link": "https://amzn.to/36KLM2F",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51b8AObCL1L.jpg"
+  },
+  {
+   "title": "Undying",
+   "authors": [
+    "Anne Boyer"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Insightful and heartbreaking read.",
+   "genre": "bio",
+   "isbn": "1250757983",
+   "link": "https://amzn.to/3j1Seob",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41Y44gyo4ZL._SX331_BO1,204,203,200_.jpg"
+  },
+  {
+   "title": "Elder Race",
+   "authors": [
+    "Adrian Tchaikovsky"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "Sci-Fi",
+   "isbn": "1250768721",
+   "link": "https://amzn.to/3iktE52",
+   "cover_url": "https://m.media-amazon.com/images/I/41uyZGQGNIS._SY346_.jpg"
+  },
+  {
+   "title": "Remote Control",
+   "authors": [
+    "Nnedi Okorafor"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "Sci-Fi",
+   "isbn": "125077280X",
+   "link": "https://amzn.to/36uTJZ4",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/416UD4D+vyL.jpg"
+  },
+  {
+   "title": "Uncomfortable Conversations with a Black Man",
+   "authors": [
+    "Emmanuel Acho"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The next step from the youtube videos.",
+   "genre": "Self-Help",
+   "isbn": "1250800463",
+   "link": "https://amzn.to/3xaiMMa",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/31SRa7feOPL.jpg"
+  },
+  {
+   "title": "Blackcollar: The Judas Solution",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great Series. Super soldiers.",
+   "genre": "Sci-Fi",
+   "isbn": "1416555439",
+   "link": "https://amzn.to/3J5Id3V",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51aBK9h0l5L.jpg"
+  },
+  {
+   "title": "Designing Data-Intensive Applications",
+   "authors": [
+    "Martin Kleppmann"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Much better than online tutorials",
+   "genre": "reference",
+   "isbn": "1449373321",
+   "link": "https://amzn.to/3LIorxo",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51ZSpMl1-LL.jpg"
+  },
+  {
+   "title": "Blackcollar",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great series. Super soldiers.",
+   "genre": "Sci-Fi",
+   "isbn": "1453297871",
+   "link": "https://amzn.to/3qZcRpk",
+   "cover_url": "https://m.media-amazon.com/images/I/51NMJVb6ToL.jpg"
+  },
+  {
+   "title": "The Backlash Mission",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great series. Super soldiers.",
+   "genre": "Sci-Fi",
+   "isbn": "145329788X",
+   "link": "https://amzn.to/3DzUyw6",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51pFxsfQ79L.jpg"
+  },
+  {
+   "title": "The Rosie Project",
+   "authors": [
+    "Graeme Simsion"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "completed",
+   "rating": 0,
+   "note": "Really fun read you can't put down.",
+   "genre": "romance",
+   "isbn": "",
+   "link": "https://amzn.to/3DEYj3r",
+   "cover_url": "https://m.media-amazon.com/images/I/41rah36BkWL.jpg"
+  },
+  {
+   "title": "GRIT",
+   "authors": [
+    "Angela Duckworth"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Some really great realizations on everything that goes into making you who you are.",
+   "genre": "Self-help",
+   "isbn": "1501111116",
+   "link": "https://amzn.to/3K9kykA",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41u6Gt5MRsL.jpg"
+  },
+  {
+   "title": "An Absolutely Remarkable Thing: A Novel (The Carls)",
+   "authors": [
+    "Hank Green"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Fun read!",
+   "genre": "Sci-Fi",
+   "isbn": "1524743461",
+   "link": "https://amzn.to/3F87jAm",
+   "cover_url": "https://m.media-amazon.com/images/I/51ggntbLNkL.jpg"
+  },
+  {
+   "title": "Recursion",
+   "authors": [
+    "Blake Crouch"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Mind bender and a quick read.",
+   "genre": "SciFi",
+   "isbn": "1524759791",
+   "link": "https://amzn.to/3u8tYay",
+   "cover_url": "https://m.media-amazon.com/images/I/51HsFY3rRBL.jpg"
+  },
+  {
+   "title": "Can't Hurt Me: Master Your Mind and Defy the Odds",
+   "authors": [
+    "David Goggins"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "self help",
+   "isbn": "1544512287",
+   "link": "https://amzn.to/3SqC2xa",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41HXEG13EKL.jpg"
+  },
+  {
+   "title": "We Are Bob",
+   "authors": [
+    "Dennis E. Taylor"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "A fantastic von Neumann probe idea taken out over a series",
+   "genre": "Sci-Fi",
+   "isbn": "1680680587",
+   "link": "https://amzn.to/3vSzDCC",
+   "cover_url": "https://m.media-amazon.com/images/I/513erhF-l2L.jpg"
+  },
+  {
+   "title": "For We Are Many (Bobs)",
+   "authors": [
+    "Dennis E. Taylor"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "The probes are replicating - lots O Bob's",
+   "genre": "Sci-Fi",
+   "isbn": "1680680595",
+   "link": "https://amzn.to/3HUVtI5",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/51Ifk9JlH-L.jpg"
+  },
+  {
+   "title": "Singularity Trap",
+   "authors": [
+    "Dennis E. Taylor"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Fun Book. More game theory in space.",
+   "genre": "Sci-Fi",
+   "isbn": "1680680889",
+   "link": "https://amzn.to/3F6ZyuJ",
+   "cover_url": "https://m.media-amazon.com/images/I/41B551UQg0L.jpg"
+  },
+  {
+   "title": "Heaven's River",
+   "authors": [
+    "Cal Newport"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Fantastic and exciting wrap up with the Bob's.",
+   "genre": "Sci-Fi",
+   "isbn": "1680682261",
+   "link": "https://amzn.to/3j4pYl2",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg"
+  },
+  {
+   "title": "How To Make The Best Coffee At Home",
+   "authors": [
+    "James Hoffman"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Best coffee table book.",
+   "genre": "Sci-Fi",
+   "isbn": "1784727245",
+   "link": "https://amzn.to/3Vgie0w",
+   "cover_url": "https://m.media-amazon.com/images/I/41oEMTAZS8L.jpg"
+  },
+  {
+   "title": "Death's End",
+   "authors": [
+    "Cixin Liu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great twists and technology in this 3rd book",
+   "genre": "Sci-Fi",
+   "isbn": "1800246706",
+   "link": "https://amzn.to/3hQoAl9",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/5113dpyAPxL.jpg"
+  },
+  {
+   "title": "The End of Everything: (Astrophysically Speaking)",
+   "authors": [
+    "Katie Mack"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "completed",
+   "rating": 0,
+   "note": "Really fun walk through -- then end.",
+   "genre": "Non-Fiction",
+   "isbn": "",
+   "link": "https://amzn.to/3EN3qiY",
+   "cover_url": "https://m.media-amazon.com/images/I/61WlAjE4VeL.jpg"
+  },
+  {
+   "title": "Me and Sister Bobbie",
+   "authors": [
+    "Willie Nelson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "What a life him and his sister had.",
+   "genre": "bio",
+   "isbn": "1984854135",
+   "link": "https://amzn.to/3J7smlp",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41YLxEU6vuL.jpg"
+  },
+  {
+   "title": "The Hundred-Page Machine Learning Book",
+   "authors": [
+    "Andriy Burkov"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Great reference book.",
+   "genre": "reference",
+   "isbn": "199957950X",
+   "link": "https://amzn.to/3rnFqNN",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/412FWZS6qyL.jpg"
+  },
+  {
+   "title": "White Noise",
+   "authors": [
+    "Don DeLillo"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "Sci-Fi",
+   "isbn": "9729982570",
+   "link": "https://amzn.to/3yLNL23",
+   "cover_url": "https://m.media-amazon.com/images/I/51+2IJjTVdL.jpg"
+  },
+  {
+   "title": "Murderbot Diaries Series",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "Fun series of books about the murderbot!",
+   "genre": "Series Best",
+   "isbn": "9780765397539",
+   "link": "https://amzn.to/3EJJNbB",
+   "cover_url": "https://m.media-amazon.com/images/I/41dlXkDZjXL.jpg"
+  },
+  {
+   "title": "With Grimm Resolve: A Military Sci-Fi Series",
+   "authors": [
+    "Jeffery H. Haskell"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "sci-fi",
+   "isbn": "979-8825379012",
+   "link": "https://amzn.to/3QRP19T",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/415UN1BCWkL.jpg"
+  },
+  {
+   "title": "Against All Odds: A Military Sci-Fi Series",
+   "authors": [
+    "Jeffery H. Haskell"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "sci-fi",
+   "isbn": "979-8834830399",
+   "link": "https://amzn.to/3d6vu6E",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41TgmVhsSrL.jpg"
+  },
+  {
+   "title": "The Dispossessed",
+   "authors": [
+    "Ursala K Le Guin"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "completed",
+   "rating": 4,
+   "note": "",
+   "genre": "Sci-Fi",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://m.media-amazon.com/images/I/91v+uOTqnzL._SY466_.jpg"
+  }
+ ]
+}
