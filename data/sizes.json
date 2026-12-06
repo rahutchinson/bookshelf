@@ -536,6 +536,13 @@
   "publisher": "Canongate Books",
   "src": "openlibrary"
  },
+ "isbn:9781982103545": {
+  "binding": "hardcover",
+  "fetched": "2026-12-06",
+  "pages": 240,
+  "publisher": "Scribner",
+  "src": "openlibrary"
+ },
  "isbn:9798825379012": {
   "fail": true,
   "retry_after": "2027-01-05"

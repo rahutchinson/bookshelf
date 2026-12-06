@@ -318,15 +318,15 @@
  },
  "k1d64bbf1aa": {
   "added": "",
-  "color": "#1b2941",
-  "cover_ar": 0.6481,
-  "cover_sha1": "831d77d07acd240146248622a371e45ec646addd",
-  "cover_src": "url:https://m.media-amazon.com/images/I/61WlAjE4VeL.jpg",
+  "color": "#1e2940",
+  "cover_ar": 0.652,
+  "cover_sha1": "7abe0e2a3d8980fddfaa4384a85310722d5c3416",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10394292-L.jpg",
   "spine_bg": "#0e1b3d",
   "spine_fg": "#f1e7d0",
-  "spine_hash": "e970d3fb8b6b0d3f2f28ae8d128997765e7ac065",
+  "spine_hash": "c91e68507470edc40f9585c4c7a243fee9d0defd",
   "spine_src": "gen",
-  "spine_w": 68
+  "spine_w": 75
  },
  "k1e173f5296": {
   "added": "",
