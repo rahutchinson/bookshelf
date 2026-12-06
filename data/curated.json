@@ -805,6 +805,22 @@
    "isbn": "9780241756409",
    "link": "https://openlibrary.org/isbn/9780241756409",
    "cover_url": "https://covers.openlibrary.org/b/id/15110658-L.jpg"
+  },
+  {
+   "title": "How To Live Safely In A Science Fictional Universe A Novel",
+   "authors": [
+    "Charles Yu"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780307739452",
+   "link": "https://openlibrary.org/isbn/9780307739452",
+   "cover_url": "https://covers.openlibrary.org/b/id/7792089-L.jpg"
   }
  ]
 }
