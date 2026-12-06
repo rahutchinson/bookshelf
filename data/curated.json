@@ -1141,6 +1141,22 @@
    "isbn": "9780857197689",
    "link": "https://openlibrary.org/isbn/9780857197689",
    "cover_url": "https://covers.openlibrary.org/b/id/15256769-L.jpg"
+  },
+  {
+   "title": "Hyperbole and a Half",
+   "authors": [
+    "Allie Brosh"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781451666175",
+   "link": "https://openlibrary.org/isbn/9781451666175",
+   "cover_url": "https://covers.openlibrary.org/b/id/7265412-L.jpg"
   }
  ]
 }
