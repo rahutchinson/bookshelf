@@ -334,6 +334,16 @@
   "publisher": "Berkley Books",
   "src": "openlibrary"
  },
+ "isbn:9780465023943": {
+  "binding": "paperback",
+  "fetched": "2026-12-06",
+  "h_cm": 21.1,
+  "pages": 133,
+  "publisher": "Basic Books",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 1.02,
+  "w_cm": 13.0
+ },
  "isbn:9780486298238": {
   "fetched": "2026-12-06",
   "pages": 99,
