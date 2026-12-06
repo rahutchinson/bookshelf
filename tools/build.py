@@ -38,6 +38,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import bookmatch  # noqa: E402
 import sizes  # noqa: E402
 import spinegen  # noqa: E402
 
@@ -547,6 +548,9 @@ def main():
                 b.pop(k, None)
     cur = curated_books(data / "curated.json")
     books, matched = merge(cal, cur)
+    for x, y in bookmatch.duplicates(books):    # the merge missed these: say so, loudly
+        print(f"DUPLICATE on the shelf: {x['title']!r} ({x['id']}) and {y['title']!r} ({y['id']}) look like the same book; "
+              "fix the title/author/ISBN in data/curated.json so they merge", file=sys.stderr)
     for b in books:
         b.pop("_taken", None)
         if not b.get("aliases"):
