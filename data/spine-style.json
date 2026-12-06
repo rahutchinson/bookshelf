@@ -77,7 +77,8 @@
   "#": "Recursion",
   "font": "bebas",
   "fg": "#f1e42a",
-  "bg": "#2a2a2b"
+  "bg": "#7b7b80",
+  "accent": "#1a1a1c"
  },
  "k110efc4bf7": {
   "#": "White Noise",
@@ -478,13 +479,12 @@
   "accent": "#e3bd45",
   "track": 0.16
  },
- "k59af30a368": {
-  "#": "Murderbot Diaries",
+ "k3a02b8e738": {
+  "#": "All Systems Red",
   "font": "square",
   "fg": "#ffffff",
   "bg": "#56645c",
   "accent": "#f0a59a",
-  "title": "The Murderbot Diaries",
   "track": 0.16
  },
  "k14d3733885": {
@@ -512,8 +512,8 @@
  "kb9672de4ca": {
   "#": "Icarus Hunt",
   "font": "oswald",
-  "fg": "#7a4a14",
-  "bg": "#f1ece2",
-  "accent": "#141414"
+  "fg": "#c9a45a",
+  "bg": "#0d0d11",
+  "accent": "#f2f2f2"
  }
 }

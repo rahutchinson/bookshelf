@@ -14,12 +14,13 @@ data/spine-style.json; anything not set there is worked out from the cover.
     from_photo(path) -> PIL.Image
 """
 import colorsys
+import math
 import re
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 from sizes import h01, spine_title
 
@@ -402,23 +403,62 @@ def _background(a):
     return (res > tol).reshape(hh, ww), (res > 2 * tol).reshape(hh, ww)
 
 
+def _despeckle(fg):
+    """Drop specks of one or two pixels (sensor noise, dust on the table)."""
+    im = Image.fromarray(fg.astype(np.uint8) * 255).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(3))
+    return np.asarray(im) > 0
+
+
+def _span_fill(m, axis):
+    """Fill each line of a mask between its first and last True along `axis`."""
+    fwd = np.maximum.accumulate(m, axis=axis)
+    back = np.flip(np.maximum.accumulate(np.flip(m, axis=axis), axis=axis), axis=axis)
+    return fwd & back
+
+
 def _box(fg):
+    """The spine as one solid upright block of "not background", or None.
+
+    Lettering or bands on the spine that happen to match the table are holes in
+    the block, not the end of it: the block is filled between its outer edges
+    before it is judged. -> (x0, y0, x1, y1, filled); `filled` says holes had to
+    be filled, which the title on a photo already cropped to the spine can also
+    look like, so the caller decides which it is."""
     hh, ww = fg.shape
+    fg = _despeckle(fg)
     cols = _longest_run(fg.mean(axis=0) > 0.3, bridge=ww // 100)
     if not cols:
         return None
-    rows = _longest_run(fg[:, cols[0]:cols[1]].mean(axis=1) > 0.5, bridge=hh // 100)
+    c0, c1 = cols
+    solid = np.zeros_like(fg)
+    solid[:, c0:c1] = _span_fill(fg[:, c0:c1], 0)        # bands across the spine
+    rows = _longest_run(solid[:, c0:c1].mean(axis=1) > 0.5, bridge=hh // 100)
     if not rows:
         return None
-    cols = _longest_run(fg[rows[0]:rows[1]].mean(axis=0) > 0.6, bridge=ww // 100)
+    y0, y1 = rows
+    m = max(2, ww // 50)
+    a, b = max(0, c0 - m), min(ww, c1 + m)
+    solid[y0:y1, a:b] |= _span_fill(fg[y0:y1, a:b], 1)   # lettering
+    cols = _longest_run(solid[y0:y1].mean(axis=0) > 0.6, bridge=ww // 100)
     if not cols:
         return None
-    x0, x1, y0, y1 = cols[0], cols[1], rows[0], rows[1]
+    x0, x1 = cols
     if (y1 - y0) < 0.3 * hh or (x1 - x0) < 4:
         return None
-    if fg[y0:y1, x0:x1].mean() < 0.82:    # lettering or a pattern, not a solid block
+    raw = fg[y0:y1, x0:x1]
+    if raw.mean() >= 0.82:                # a plain solid block
+        return x0, y0, x1, y1, False
+    if solid[y0:y1, x0:x1].mean() < 0.9:
         return None
-    return x0, y0, x1, y1
+    # holes were filled: accept only with two straight long edges
+    tol = max(2, round(0.03 * (x1 - x0)))
+    has = raw.any(axis=1)
+    if has.mean() < 0.6:
+        return None
+    left = raw.argmax(axis=1)
+    right = raw.shape[1] - 1 - raw[:, ::-1].argmax(axis=1)
+    straight = min((has & (left <= tol)).mean(), (has & (right >= raw.shape[1] - 1 - tol)).mean())
+    return (x0, y0, x1, y1, True) if straight >= 0.6 else None
 
 
 def _skew(fg, box):
@@ -439,7 +479,7 @@ def _skew(fg, box):
     return float(np.degrees(np.arctan(-slope)))
 
 
-def find_spine(im):
+def find_spine(im, expect=None):
     """Where the spine is in a photo taken against a plain background.
 
     -> (image, box). `image` is `im`, turned straight if the book was a little
@@ -447,8 +487,10 @@ def find_spine(im):
     plain background around a solid block: the photo is already cropped to the
     spine and is used whole.
 
-    A real spine is a solid rectangle of "not background"; lettering on an
-    already-cropped spine is not, so it is never mistaken for one. Raises
+    A real spine is a solid rectangle of "not background", give or take
+    lettering that matches the table. `expect` is the width / height the spine
+    should have (from the page count), used to tell that from the title of an
+    already-cropped photo. Raises
     PhotoError when a block is found but there is more of the book outside it
     (a white spine with a red band on a white table, say): guessing there
     would give the book the wrong thickness.
@@ -463,6 +505,18 @@ def find_spine(im):
         box = _box(fg)
         if box is None:
             return im, None
+        filled, box = box[4], box[:4]
+        if filled:
+            # a spine whose lettering matches the table, or the lettering of a photo that is
+            # already cropped? The shape the book should have decides; without it, how much
+            # of the photo the block takes.
+            x0, y0, x1, y1 = box
+            hh, ww = fg.shape
+            if expect:
+                if abs(math.log(ww / hh / expect)) <= abs(math.log((x1 - x0) / (y1 - y0) / expect)):
+                    return im, None
+            elif (x1 - x0) >= 0.45 * ww:
+                return im, None
         deg = _skew(fg, box) if attempt == 0 else 0.0
         if 0.25 < abs(deg) < 10:          # straighten and look again
             fill = tuple(int(v) for v in np.median(np.asarray(small)[~fg], axis=0))
@@ -482,7 +536,7 @@ def find_spine(im):
     return im, (int(x0 * k) + k, int(y0 * k) + k, min(im.width, int(x1 * k)) - k, min(im.height, int(y1 * k)) - k)
 
 
-def from_photo(path, trim=True):
+def from_photo(path, trim=True, expect=None):
     """A photo of a real spine -> upright, 1000 px tall RGB image.
 
     With `trim`, a plain background around the spine is cut away (find_spine);
@@ -493,7 +547,7 @@ def from_photo(path, trim=True):
     if im.width > im.height:             # shot lying down, top of the book to the left
         im = im.transpose(Image.Transpose.ROTATE_270)
     if trim:
-        im, box = find_spine(im)
+        im, box = find_spine(im, expect)
         if box:
             im = im.crop(box)
     if im.width >= im.height:

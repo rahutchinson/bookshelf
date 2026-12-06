@@ -2,11 +2,14 @@
 
 Per field, the first source that has a value wins:
   manual    h_cm / w_cm / t_cm / pages / binding / trim in data/curated.json
-            entries or data/overrides.json (keyed by id, slug or ISBN)
+            entries or data/overrides.json (keyed by id, slug or ISBN). An
+            overrides entry may carry "source": "lookup" (a published spec) or
+            "estimate" (the edition's usual trim size, unverified); it is used
+            the same way but reported as what it is.
   photo     thickness from a real spine photo's aspect ratio
   lookup    Open Library / Google Books by ISBN, cached in data/sizes.json
-  estimate  a trim class guessed from binding, publisher, tags and the
-            cover's shape, with a few mm of per-book variation
+  estimate  the usual size of the book's format, from binding, publisher,
+            tags and the cover's shape, give or take 2.5 mm per book
 
 data/sizes.json is tracked in git so every machine uses the same answers. A
 key that has an answer is never queried again; failures are retried after 30
@@ -42,6 +45,7 @@ TECH_TAGS = ("reference", "programming", "computers", "textbook")
 SF_TAGS = ("sci-fi", "scifi", "science fiction", "fantasy")
 SMALL_WORDS = ("a", "an", "the", "of", "with", "and", "to", "in", "for", "on", "at", "by", "from")
 FIELDS = ("h_cm", "w_cm", "t_cm", "pages", "binding")
+T_MIN, T_MAX = 0.4, 7.5   # cm: the thinnest and thickest spine the shelf draws
 
 
 def h01(s, salt=""):
@@ -246,6 +250,11 @@ def lookup_all(books, cache, today=None):
 # ---- resolve ---------------------------------------------------------------
 
 def trim_class(b, binding, cover_ar, publisher):
+    """The format of a book whose height nobody has measured or catalogued.
+
+    Only real signals decide: binding, publisher, genre tags and the cover's
+    shape. With none of them a paperback is a plain trade paperback; nothing
+    here is random."""
     pub = (publisher or b.get("publisher") or "").lower()
     tags = " ".join(b.get("tags") or []).lower()
     if binding == "hardcover":
@@ -254,16 +263,12 @@ def trim_class(b, binding, cover_ar, publisher):
         return "mm"
     if any(p in pub for p in TECH_PUBLISHERS) or (cover_ar > 0.72 and any(t in tags for t in TECH_TAGS)):
         return "tech"
-    if cover_ar < 0.615:
-        return "mm"
-    if cover_ar < 0.635:
-        return "b"
-    if any(p in pub for p in MM_PUBLISHERS) and any(t in tags for t in SF_TAGS) and cover_ar < 0.66:
+    sf, mm_pub = any(t in tags for t in SF_TAGS), any(p in pub for p in MM_PUBLISHERS)
+    if (cover_ar < 0.615 and (sf or mm_pub)) or (cover_ar < 0.66 and sf and mm_pub):
         return "mm"
     if cover_ar > 0.72:
         return "tech"
-    r = h01(b["id"], "cls")
-    return "trade" if r < 0.60 else ("b" if r < 0.85 else "large")
+    return "trade"
 
 
 def class_of(h, w, binding):
@@ -306,7 +311,7 @@ def resolve(b, cover_ar, manual, looked, photo_ar=None, suspect_cover=False):
 
     if h is None:
         cls = manual.get("trim") or trim_class(b, "mass" if mass else binding, cover_ar, looked.get("publisher"))
-        h = TRIM[cls][0] + (h01(b["id"], "jh") - 0.5) * 0.8
+        h = TRIM[cls][0] + (h01(b["id"], "jh") - 0.5) * 0.5   # copies of one format differ by a few mm
     else:
         cls = manual.get("trim") or class_of(h, w or h * cover_ar, binding)
     if src["w_cm"] == "lookup" and (suspect_cover or abs(w / h - cover_ar) > 0.1 * cover_ar):
@@ -323,7 +328,7 @@ def resolve(b, cover_ar, manual, looked, photo_ar=None, suspect_cover=False):
     elif t is None or (src["t_cm"] == "lookup" and src["pages"] == "manual"):
         t = paper
         src["t_cm"] = "estimate" if src["pages"] == "estimate" else src["pages"]
-    t = min(max(t, 0.6), 7.0)
+    t = min(max(t, T_MIN), T_MAX)
 
     source = src["h_cm"]
     if source == "estimate" and src["t_cm"] == "photo":

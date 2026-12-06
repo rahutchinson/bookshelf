@@ -1,12 +1,15 @@
 """Build data/books.json, covers/ and spines/ from a Calibre library + data/curated.json.
 
-usage: python3 tools/build.py [--calibre DIR] [--appdb FILE] [--repo DIR] [--offline]
+usage: python3 tools/build.py [--calibre DIR] [--appdb FILE] [--repo DIR] [--offline] [--nightly]
 
 --calibre   a (partial) copy of the Calibre library: metadata.db plus each
             book's folder with cover.jpg. Omit to keep the Calibre books from
             the last sync (the normal way to run it on the laptop).
 --appdb     Calibre-Web's app.db, for read status (book_read_link).
 --offline   skip cover downloads and size lookups.
+--nightly   for the unattended job: a spine photo that cannot be used is
+            reported and skipped (the generated spine stays) instead of
+            stopping the build, and photo originals are never rewritten.
 
 Everything derived is committed and depends only on committed inputs, so the
 laptop and the nightly server produce the same files:
@@ -39,7 +42,7 @@ import sizes  # noqa: E402
 import spinegen  # noqa: E402
 
 COVER_MAX = (360, 540)
-PHOTO_VERSION = "2"    # bump to re-process every spine photo
+PHOTO_VERSION = "3"    # bump to re-process every spine photo
 PHOTO_KEEP = 2000      # px on the long side kept of an original in photo-spines/
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
 MANUAL_KEYS = ("h_cm", "w_cm", "t_cm", "pages", "binding", "trim")
@@ -178,8 +181,8 @@ def curated_books(path):
             "id": "k" + hashlib.sha1(key.encode()).hexdigest()[:10],
             "title": b["title"],
             "authors": b["authors"],
-            "series": "",
-            "series_index": None,
+            "series": b.get("series", ""),
+            "series_index": b.get("series_index"),
             "formats": b.get("formats") or ["physical"],
             "status": b.get("status", "unread"),
             "rating": b.get("rating", 0),
@@ -237,6 +240,7 @@ def merge(cal, cur):
             merged.append(c)
             continue
         matched += 1
+        b["series"] = b["series"] or c["series"]
         b["formats"] = sorted(set(b["formats"]) | set(c["formats"]))
         for f in ("note", "link", "isbn"):
             b[f] = b[f] or c[f]
@@ -275,16 +279,19 @@ def keyed(table, b):
     return {}
 
 
-def attach_covers(books, covers_dir, manifest, offline):
+def attach_covers(books, covers_dir, manifest, offline, overrides):
     """Write covers/<id>.jpg when its source is new; colour and shape always come
-    from the committed file, so every machine agrees."""
+    from the committed file, so every machine agrees. `"cover": "keep"` in
+    data/overrides.json pins the committed file: nothing replaces it."""
     covers_dir.mkdir(exist_ok=True)
     for b in books:
         src, url = b.pop("_cover_src", None), b.pop("_cover_url", None)
         dest = covers_dir / f"{b['id']}.jpg"
         m = manifest.setdefault(b["id"], {})
         try:
-            if src and src.exists():
+            if dest.exists() and keyed(overrides, b).get("cover") == "keep":
+                pass
+            elif src and src.exists():
                 stamp = "file:" + sha1_file(src)
                 # a cover already here with no recorded Calibre source is adopted as it is
                 known = m.get("cover_src", "")
@@ -327,6 +334,24 @@ def attach_covers(books, covers_dir, manifest, offline):
         else:
             for k in ("cover_sha1", "color", "cover_ar", "cover_suspect"):
                 m.pop(k, None)
+
+
+def photo_fits(b, base, photo_ar, name):
+    """Raise PhotoError when the thickness a spine photo implies cannot be this
+    book: the usual cause is a photo that still shows the table."""
+    t = base["h_cm"] * photo_ar
+    if base["t_source"] == "manual":
+        if abs(t / base["t_cm"] - 1) > 0.1:
+            print(f"photo-spines/{name}: the photo's shape makes {b['title']!r} {t:.1f} cm thick but t_cm says "
+                  f"{base['t_cm']} cm; the photo is cropped at the sides to fit. Check both.", file=sys.stderr)
+        return
+    lo, hi = (0.5, 2.0) if base["t_source"] != "estimate" else (0.33, 3.0)   # unknown page count: looser
+    if not (lo <= t / base["t_cm"] <= hi and sizes.T_MIN <= t <= sizes.T_MAX):
+        raise spinegen.PhotoError(
+            f"would make {b['title']!r} {t:.1f} cm thick, but {base['pages']} pages are about {base['t_cm']:.1f} cm "
+            f"(the book is {base['h_cm']} cm tall). The photo probably still shows the table or a neighbouring book: "
+            "crop it to the spine, or shoot it on a mid-tone surface such as wood. If the photo is right, set "
+            "pages or t_cm for the book in data/overrides.json.")
 
 
 def shrink_photo(path):
@@ -375,7 +400,7 @@ def find_photos(books, photo_dir):
     return out
 
 
-def attach_sizes(books, repo, manifest, photos, overrides, offline):
+def attach_sizes(books, repo, manifest, photos, overrides, offline, nightly=False):
     cache_path = repo / "data" / "sizes.json"
     cache = read_json(cache_path, {})
     before = json.dumps(cache, sort_keys=True)
@@ -389,30 +414,33 @@ def attach_sizes(books, repo, manifest, photos, overrides, offline):
         own = b.pop("_manual", {})
         if own:  # fields in curated.json are Ryan's own measurements
             manual = {**manual, **own, "source": "manual"}
+        args = (b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)))
+        suspect = bool(m.get("cover_suspect"))
+        base = sizes.resolve(*args, suspect_cover=suspect)      # the size without any photo
         photo_ar = None
         if b["id"] in photos:
-            path, trim = photos[b["id"]]
-            shrink_photo(path)
-            stamp = f"{PHOTO_VERSION}:{int(trim)}:{sha1_file(path)}"
-            if m.get("photo_sha1") != stamp or not m.get("photo_w"):
-                try:
-                    m["photo_w"] = spinegen.from_photo(path, trim).width
-                except spinegen.PhotoError as e:
+            path, trim = photos[b["id"]][:2]
+            expect = round(base["t_cm"] / base["h_cm"], 3)
+            try:
+                if not nightly:
+                    shrink_photo(path)
+                stamp = f"{PHOTO_VERSION}:{int(trim)}:{expect}:{sha1_file(path)}"
+                if m.get("photo_sha1") != stamp or not m.get("photo_w"):
+                    m["photo_w"] = spinegen.from_photo(path, trim, expect).width
+                    m["photo_sha1"] = stamp
+                photo_ar = m["photo_w"] / spinegen.H
+                photo_fits(b, base, photo_ar, path.name)
+                photos[b["id"]] = (path, trim, expect)
+            except spinegen.PhotoError as e:
+                if not nightly:
                     sys.exit(f"photo-spines/{path.name}: {e}")
-                m["photo_sha1"] = stamp
-            photo_ar = m["photo_w"] / spinegen.H
-        else:
+                print(f"photo-spines/{path.name} skipped, the drawn spine is kept: {e}", file=sys.stderr)
+                del photos[b["id"]]
+                photo_ar = None
+        if photo_ar is None:
             m.pop("photo_sha1", None)
             m.pop("photo_w", None)
-        b["size"] = sizes.resolve(b, b["cover_ar"], manual, cache.get(sizes.lookup_key(b)), photo_ar,
-                                  suspect_cover=bool(m.get("cover_suspect")))
-        if photo_ar and b["size"]["t_source"] == "photo":
-            # the photo decides the thickness, so a photo that still shows the table must not pass
-            t = b["size"]["h_cm"] * photo_ar
-            if not 0.4 <= t <= 7.5:
-                sys.exit(f"photo-spines/{photos[b['id']][0].name}: would make {b['title']!r} {t:.1f} cm thick "
-                         f"({b['size']['h_cm']} cm tall). Crop the photo to the spine, shoot it on a background "
-                         "that contrasts with it, or set t_cm in data/overrides.json.")
+        b["size"] = sizes.resolve(*args, photo_ar, suspect_cover=suspect) if photo_ar else base
 
 
 def attach_spines(books, repo, manifest, photos, overrides, styles):
@@ -428,7 +456,7 @@ def attach_spines(books, repo, manifest, photos, overrides, styles):
         style = {k: v for k, v in keyed(styles, b).items() if not k.startswith("#")}
         style.update(keyed(overrides, b).get("spine") or {})
         style.update(b.pop("_spine", None) or {})
-        photo, trim = photos.get(b["id"], (None, True))
+        photo, trim, expect = photos.get(b["id"], (None, True, None))
         if photo:
             parts = ["photo", m["photo_sha1"]]
         else:
@@ -439,7 +467,7 @@ def attach_spines(books, repo, manifest, photos, overrides, styles):
         digest = hashlib.sha1("|".join(parts).encode()).hexdigest()
         if m.get("spine_hash") != digest or not dest.exists() or not m.get("spine_w"):
             if photo:
-                img = spinegen.from_photo(photo, trim)
+                img = spinegen.from_photo(photo, trim, expect)
                 info = {"bg": b["color"] or "#555555", "fg": "#ffffff"}
                 quality = 86
             else:
@@ -464,6 +492,7 @@ def main():
     ap.add_argument("--appdb", type=Path)
     ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parent.parent)
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--nightly", action="store_true")
     a = ap.parse_args()
     repo, data = a.repo, a.repo / "data"
 
@@ -490,9 +519,9 @@ def main():
     styles = read_json(data / "spine-style.json", {})
     today = date.today().isoformat()
 
-    attach_covers(books, repo / "covers", manifest, a.offline)
+    attach_covers(books, repo / "covers", manifest, a.offline, overrides)
     photos = find_photos(books, repo / "photo-spines")
-    attach_sizes(books, repo, manifest, photos, overrides, a.offline)
+    attach_sizes(books, repo, manifest, photos, overrides, a.offline, a.nightly)
     rendered = attach_spines(books, repo, manifest, photos, overrides, styles)  # raises on any failure
 
     for b in books:
@@ -519,8 +548,8 @@ def main():
     print(json.dumps({**meta, "spines_rendered": rendered}))
     guess = sorted(sizes.spine_title(b["title"]) for b in books if b["size"]["source"] == "estimate")
     if guess:
-        print(f"{len(guess)} of {len(books)} heights are estimates (measure and add h_cm / t_cm to "
-              "data/overrides.json): " + "; ".join(guess))
+        print(f"{len(guess)} of {len(books)} heights are not measured or looked up: the usual size of that edition "
+              "or of its format (measure and add h_cm / t_cm to data/overrides.json): " + "; ".join(guess))
 
 
 if __name__ == "__main__":

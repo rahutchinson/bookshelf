@@ -1,5 +1,5 @@
 {
- "_readme": "Sizes and spine tweaks that beat every lookup. Key: book id, title slug (lower-case, hyphens) or ISBN. Fields: h_cm, w_cm, t_cm, pages, binding (paperback|hardcover), trim (mm|b|trade|large|hc|tech|oversize), spine {font, case, fg, bg, zones, accent, title, author, track, size, mark}. Values you measured yourself need no 'source'; the seeds below are published edition specs, marked source=lookup.",
+ "_readme": "Sizes, spine tweaks and cover pins that beat every lookup. Key: book id, title slug (lower-case, hyphens) or ISBN; one entry per book (the id wins, then the slug, then the ISBN). Fields: h_cm, w_cm, t_cm, pages, binding (paperback|hardcover), trim (mm|b|trade|large|hc|tech|oversize), spine {font, case, fg, bg, zones, accent, title, author, track, size, mark}, cover: \"keep\" (the committed covers/<id>.jpg is never replaced by Calibre's). Values you measured yourself need no 'source'. source=lookup marks a published edition spec. source=estimate marks the usual trim size of that ISBN's edition as best known, NOT verified against the book: it replaces the generic format guess, the build still lists the book as unmeasured, and your own measurement should overwrite it.",
  "humankind": {
   "pages": 480,
   "binding": "hardcover",
@@ -48,5 +48,145 @@
  "greenlights": {
   "binding": "hardcover",
   "source": "lookup"
+ },
+ "1250800463": {
+  "binding": "hardcover",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "1250757983": {
+  "binding": "paperback",
+  "h_cm": 21.0,
+  "source": "estimate"
+ },
+ "199957950X": {
+  "binding": "paperback",
+  "h_cm": 23.5,
+  "trim": "tech",
+  "source": "estimate"
+ },
+ "1524759791": {
+  "binding": "paperback",
+  "h_cm": 20.3,
+  "source": "estimate"
+ },
+ "1501111116": {
+  "binding": "paperback",
+  "h_cm": 21.3,
+  "source": "estimate"
+ },
+ "0593138767": {
+  "binding": "hardcover",
+  "h_cm": 24.1,
+  "source": "estimate"
+ },
+ "0143120530": {
+  "binding": "paperback",
+  "h_cm": 21.3,
+  "source": "estimate"
+ },
+ "1544512287": {
+  "binding": "paperback",
+  "h_cm": 22.9,
+  "pages": 364,
+  "source": "estimate"
+ },
+ "1524743461": {
+  "binding": "paperback",
+  "h_cm": 20.8,
+  "source": "estimate"
+ },
+ "1784727245": {
+  "binding": "hardcover",
+  "h_cm": 22.6,
+  "source": "estimate"
+ },
+ "0525537090": {
+  "binding": "hardcover",
+  "h_cm": 23.4,
+  "source": "estimate"
+ },
+ "1984854135": {
+  "binding": "hardcover",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "0349411905": {
+  "binding": "paperback",
+  "h_cm": 19.8,
+  "trim": "b",
+  "pages": 304,
+  "source": "estimate"
+ },
+ "1680682261": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "pages": 632,
+  "source": "estimate"
+ },
+ "1680680587": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "1680680595": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "1680680889": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "125077280X": {
+  "binding": "hardcover",
+  "h_cm": 21.0,
+  "source": "estimate"
+ },
+ "0765392364": {
+  "binding": "paperback",
+  "h_cm": 21.0,
+  "source": "estimate"
+ },
+ "0316452505": {
+  "binding": "paperback",
+  "h_cm": 21.0,
+  "source": "estimate"
+ },
+ "1250768721": {
+  "binding": "paperback",
+  "h_cm": 20.3,
+  "source": "estimate"
+ },
+ "9780765397539": {
+  "binding": "paperback",
+  "h_cm": 20.3,
+  "source": "estimate"
+ },
+ "1800246706": {
+  "binding": "paperback",
+  "h_cm": 19.8,
+  "trim": "b",
+  "pages": 724,
+  "source": "estimate"
+ },
+ "1453297871": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "145329788X": {
+  "binding": "paperback",
+  "h_cm": 21.6,
+  "source": "estimate"
+ },
+ "076537708X": {
+  "binding": "hardcover",
+  "h_cm": 24.1,
+  "source": "estimate"
+ },
+ "c2": {
+  "cover": "keep"
  }
 }

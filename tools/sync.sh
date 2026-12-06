@@ -6,16 +6,26 @@
 #   CALIBRE_LIB=/path/to/Calibre Library      (holds metadata.db)
 #   CALIBRE_APPDB=/path/to/calibre-web/app.db  (optional, read status)
 set -euo pipefail
-source "${HOME}/.config/bookshelf.env"
+ENV="${HOME}/.config/bookshelf.env"
+if [[ ! -f "$ENV" ]]; then
+  # this script throws away local changes: it must only ever run on the sync machine
+  echo "no $ENV here: this is not the sync machine, nothing done" >&2
+  exit 1
+fi
+source "$ENV"
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 MIRROR="${HOME}/.cache/bookshelf/lib"
 mkdir -p "$MIRROR"
 
 cd "$REPO"
-# start clean: a build that died halfway must not block tonight's pull
-git reset -q --hard
+# Start from exactly what is published. This checkout has nothing of its own
+# worth keeping, so a build that died halfway, a push that failed or a rebase
+# left stuck by an earlier night must not block tonight's run.
+git rebase --abort 2>/dev/null || true
+git merge --abort 2>/dev/null || true
+git fetch -q origin
+git reset -q --hard "origin/$(git rev-parse --abbrev-ref HEAD)"
 git clean -fdq data covers spines
-git pull -q --rebase
 
 # metadata.db + every cover.jpg, nothing else (no book files leave rypy)
 rsync -a --delete --prune-empty-dirs \
@@ -28,7 +38,8 @@ if [[ -n "${CALIBRE_APPDB:-}" ]]; then
   args+=(--appdb "${HOME}/.cache/bookshelf/app.db")
 fi
 
-if ! python3 tools/build.py "${args[@]}"; then
+# --nightly: a spine photo the build cannot use is reported and skipped, not fatal
+if ! python3 tools/build.py --nightly "${args[@]}"; then
   echo "build failed; nothing committed" >&2
   git reset -q --hard
   git clean -fdq data covers spines
