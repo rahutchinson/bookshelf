@@ -516,6 +516,14 @@
   "spine_src": "gen",
   "spine_w": 88
  },
+ "k7230e005e1": {
+  "added": "2026-12-06",
+  "spine_bg": "#3a3c46",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "78480589a87f947d8170586b14dd135b1e856deb",
+  "spine_src": "gen",
+  "spine_w": 77
+ },
  "k7bcb5234d9": {
   "added": "2026-12-06",
   "color": "#c4ca9d",
