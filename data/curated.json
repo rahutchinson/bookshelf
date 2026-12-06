@@ -853,6 +853,22 @@
    "isbn": "9780812972153",
    "link": "https://openlibrary.org/isbn/9780812972153",
    "cover_url": "https://covers.openlibrary.org/b/id/606299-L.jpg"
+  },
+  {
+   "title": "Automatic Noodle",
+   "authors": [
+    "Annalee Newitz"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781250357465",
+   "link": "https://openlibrary.org/isbn/9781250357465",
+   "cover_url": "https://covers.openlibrary.org/b/id/14855941-L.jpg"
   }
  ]
 }
