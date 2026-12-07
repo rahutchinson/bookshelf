@@ -1480,6 +1480,22 @@
    "isbn": "9780451498861",
    "link": "https://openlibrary.org/isbn/9780451498861",
    "cover_url": "https://covers.openlibrary.org/b/id/10327969-L.jpg"
+  },
+  {
+   "title": "The Almanack of Naval Ravikant",
+   "authors": [
+    "Eric Jorgenson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781544514215",
+   "link": "https://openlibrary.org/isbn/9781544514215",
+   "cover_url": "https://covers.openlibrary.org/b/id/10483235-L.jpg"
   }
  ]
 }
