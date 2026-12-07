@@ -353,6 +353,13 @@
   "publisher": "Berkley Books",
   "src": "openlibrary"
  },
+ "isbn:9780451498861": {
+  "binding": "paperback",
+  "fetched": "2026-12-07",
+  "pages": 304,
+  "publisher": "Harmony",
+  "src": "openlibrary"
+ },
  "isbn:9780465023943": {
   "binding": "paperback",
   "fetched": "2026-12-06",
