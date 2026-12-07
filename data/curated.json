@@ -1463,6 +1463,23 @@
    "isbn": "9780062936066",
    "link": "https://openlibrary.org/isbn/9780062936066",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0062936069.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "Resilient",
+   "authors": [
+    "Rick Hanson",
+    "Forrest Hanson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780451498861",
+   "link": "https://openlibrary.org/isbn/9780451498861",
+   "cover_url": "https://covers.openlibrary.org/b/id/10327969-L.jpg"
   }
  ]
 }
