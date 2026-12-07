@@ -543,6 +543,13 @@
   "publisher": "Simon & Schuster",
   "src": "openlibrary"
  },
+ "isbn:9781544514215": {
+  "binding": "paperback",
+  "fetched": "2026-12-07",
+  "pages": 242,
+  "publisher": "Magrathea Publishing",
+  "src": "openlibrary"
+ },
  "isbn:9781612001937": {
   "fetched": "2026-12-06",
   "pages": 440,
