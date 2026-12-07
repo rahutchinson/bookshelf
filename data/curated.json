@@ -1496,6 +1496,22 @@
    "isbn": "9781544514215",
    "link": "https://openlibrary.org/isbn/9781544514215",
    "cover_url": "https://covers.openlibrary.org/b/id/10483235-L.jpg"
+  },
+  {
+   "title": "Electronics All-In-One Desk Reference For Dummies",
+   "authors": [
+    "Doug Lowe"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780470147047",
+   "link": "https://openlibrary.org/isbn/9780470147047",
+   "cover_url": "https://covers.openlibrary.org/b/id/1239969-L.jpg"
   }
  ]
 }
