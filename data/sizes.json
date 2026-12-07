@@ -370,6 +370,12 @@
   "t_cm": 1.02,
   "w_cm": 13.0
  },
+ "isbn:9780470147047": {
+  "fetched": "2026-12-07",
+  "pages": 864,
+  "publisher": "For Dummies",
+  "src": "openlibrary"
+ },
  "isbn:9780486298238": {
   "fetched": "2026-12-06",
   "pages": 99,
