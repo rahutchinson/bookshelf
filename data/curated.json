@@ -1561,6 +1561,22 @@
    "isbn": "9781999449001",
    "link": "https://openlibrary.org/isbn/9781999449001",
    "cover_url": "https://covers.openlibrary.org/b/id/9778922-L.jpg"
+  },
+  {
+   "title": "AS1",
+   "authors": [
+    "Trevor Lewis"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9798892830997",
+   "link": "https://openlibrary.org/isbn/9798892830997",
+   "cover_url": ""
   }
  ]
 }
