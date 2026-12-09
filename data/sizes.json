@@ -444,6 +444,12 @@
   "publisher": "Dover Publications",
   "src": "openlibrary"
  },
+ "isbn:9780520049291": {
+  "fetched": "2026-12-08",
+  "pages": 348,
+  "publisher": "University of California Press",
+  "src": "openlibrary"
+ },
  "isbn:9780525537113": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
