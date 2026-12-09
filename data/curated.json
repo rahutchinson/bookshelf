@@ -1836,6 +1836,22 @@
    "isbn": "9780593719916",
    "link": "https://openlibrary.org/isbn/9780593719916",
    "cover_url": "https://covers.openlibrary.org/b/id/14428233-L.jpg"
+  },
+  {
+   "title": "Stillness Is the Key",
+   "authors": [
+    "Ryan Holiday"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780525538585",
+   "link": "https://openlibrary.org/isbn/9780525538585",
+   "cover_url": "https://covers.openlibrary.org/b/id/14563176-L.jpg"
   }
  ]
 }
