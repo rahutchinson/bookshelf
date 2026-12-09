@@ -1948,6 +1948,23 @@
    "isbn": "9780520049291",
    "link": "https://openlibrary.org/isbn/9780520049291",
    "cover_url": "https://covers.openlibrary.org/b/id/9513131-L.jpg"
+  },
+  {
+   "title": "This Is How You Lose the Time War",
+   "authors": [
+    "Amal El-Mohtar",
+    "Max Gladstone"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781668204160",
+   "link": "https://openlibrary.org/isbn/9781668204160",
+   "cover_url": "https://covers.openlibrary.org/b/id/8665647-L.jpg"
   }
  ]
 }
