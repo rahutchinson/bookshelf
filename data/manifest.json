@@ -1182,13 +1182,13 @@
  },
  "ke755c669d8": {
   "added": "",
-  "color": "#e05c2e",
-  "cover_ar": 0.558,
-  "cover_sha1": "35f1f0f4a2cda5ee43ff950e2f4192d650520724",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41+L9Q+rCLL.jpg",
+  "color": "#de5b2e",
+  "cover_ar": 0.5579,
+  "cover_sha1": "5ac457d142ed2a71af7c2e40a1418713825011b1",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15166231-L.jpg",
   "spine_bg": "#e9562a",
   "spine_fg": "#c5edf5",
-  "spine_hash": "20c540e63c05a0fc2fe1d58213c44717a7dee3bc",
+  "spine_hash": "09eee19f627b7c177c33e478ad2f974820c831da",
   "spine_src": "gen",
   "spine_w": 171
  },
