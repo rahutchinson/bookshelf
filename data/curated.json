@@ -1884,6 +1884,22 @@
    "isbn": "9780708880647",
    "link": "https://openlibrary.org/isbn/9780708880647",
    "cover_url": "https://covers.openlibrary.org/b/id/12733478-L.jpg"
+  },
+  {
+   "title": "Of Mice and Men",
+   "authors": [
+    "John Steinbeck"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780140177398",
+   "link": "https://openlibrary.org/isbn/9780140177398",
+   "cover_url": "https://covers.openlibrary.org/b/id/15153601-L.jpg"
   }
  ]
 }
