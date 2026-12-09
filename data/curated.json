@@ -1868,6 +1868,22 @@
    "isbn": "9781591847816",
    "link": "https://openlibrary.org/isbn/9781591847816",
    "cover_url": "https://covers.openlibrary.org/b/id/14860492-L.jpg"
+  },
+  {
+   "title": "Capitol",
+   "authors": [
+    "Orson Scott Card"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780708880647",
+   "link": "https://openlibrary.org/isbn/9780708880647",
+   "cover_url": "https://covers.openlibrary.org/b/id/12733478-L.jpg"
   }
  ]
 }
