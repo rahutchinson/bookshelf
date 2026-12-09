@@ -364,6 +364,13 @@
   "publisher": "W. W. Norton & Company",
   "src": "openlibrary"
  },
+ "isbn:9780393356687": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "pages": 512,
+  "publisher": "W. W. Norton & Company",
+  "src": "openlibrary"
+ },
  "isbn:9780399592096": {
   "fetched": "2026-12-06",
   "pages": 246,
