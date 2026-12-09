@@ -582,6 +582,13 @@
   "publisher": "Doherty Associates, LLC, Tom",
   "src": "openlibrary"
  },
+ "isbn:9781250414144": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "pages": 368,
+  "publisher": "Bramble",
+  "src": "openlibrary"
+ },
  "isbn:9781416520658": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
