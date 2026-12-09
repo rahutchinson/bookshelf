@@ -1900,6 +1900,22 @@
    "isbn": "9780140177398",
    "link": "https://openlibrary.org/isbn/9780140177398",
    "cover_url": "https://covers.openlibrary.org/b/id/15153601-L.jpg"
+  },
+  {
+   "title": "Inaugural Addresses of the Presidents of the United States From W.H. Taft to G.W. Bush",
+   "authors": [
+    "Henry F. Graff"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15369322-L.jpg"
   }
  ]
 }
