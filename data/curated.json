@@ -1755,6 +1755,23 @@
    "isbn": "9780393356687",
    "link": "https://openlibrary.org/isbn/9780393356687",
    "cover_url": "https://covers.openlibrary.org/b/id/8809047-L.jpg"
+  },
+  {
+   "title": "East of Eden",
+   "authors": [
+    "John Steinbeck"
+   ],
+   "formats": [
+    "physical",
+    "kindle"
+   ],
+   "status": "completed",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780140186390",
+   "link": "https://openlibrary.org/isbn/9780140186390",
+   "cover_url": "https://covers.openlibrary.org/b/id/12449298-L.jpg"
   }
  ]
 }
