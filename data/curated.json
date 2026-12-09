@@ -1691,6 +1691,22 @@
    "isbn": "9780306832642",
    "link": "https://openlibrary.org/isbn/9780306832642",
    "cover_url": "https://covers.openlibrary.org/b/id/14575868-L.jpg"
+  },
+  {
+   "title": "Upgrade",
+   "authors": [
+    "Blake Crouch"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780593157527",
+   "link": "https://openlibrary.org/isbn/9780593157527",
+   "cover_url": "https://covers.openlibrary.org/b/id/13236900-L.jpg"
   }
  ]
 }
