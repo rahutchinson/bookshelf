@@ -1772,6 +1772,22 @@
    "isbn": "9780140186390",
    "link": "https://openlibrary.org/isbn/9780140186390",
    "cover_url": "https://covers.openlibrary.org/b/id/12449298-L.jpg"
+  },
+  {
+   "title": "Moss'd in Space",
+   "authors": [
+    "Rebecca Thorne"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781250414144",
+   "link": "https://openlibrary.org/isbn/9781250414144",
+   "cover_url": "https://covers.openlibrary.org/b/id/15174137-L.jpg"
   }
  ]
 }
