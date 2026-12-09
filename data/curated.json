@@ -1997,6 +1997,22 @@
    "isbn": "9780593719367",
    "link": "https://openlibrary.org/isbn/9780593719367",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0593719360.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "Universal Basic Income",
+   "authors": [
+    "Karl Widerquist"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780262546898",
+   "link": "https://openlibrary.org/isbn/9780262546898",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0262546892.01.LZZZZZZZ.jpg"
   }
  ]
 }
