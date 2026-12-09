@@ -1593,6 +1593,22 @@
    "isbn": "9798990917002",
    "link": "https://openlibrary.org/isbn/9798990917002",
    "cover_url": ""
+  },
+  {
+   "title": "Engines of Logic",
+   "authors": [
+    "Martin Davis"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780393322293",
+   "link": "https://openlibrary.org/isbn/9780393322293",
+   "cover_url": "https://covers.openlibrary.org/b/id/250209-L.jpg"
   }
  ]
 }
