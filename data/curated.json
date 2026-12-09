@@ -1544,6 +1544,23 @@
    "isbn": "9780618879649",
    "link": "https://openlibrary.org/isbn/9780618879649",
    "cover_url": "https://covers.openlibrary.org/b/id/2542527-L.jpg"
+  },
+  {
+   "title": "The Great Mental Models",
+   "authors": [
+    "Shane Parrish",
+    "Rhiannon Beaubien"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781999449001",
+   "link": "https://openlibrary.org/isbn/9781999449001",
+   "cover_url": "https://covers.openlibrary.org/b/id/9778922-L.jpg"
   }
  ]
 }
