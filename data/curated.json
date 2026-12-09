@@ -1852,6 +1852,22 @@
    "isbn": "9780525538585",
    "link": "https://openlibrary.org/isbn/9780525538585",
    "cover_url": "https://covers.openlibrary.org/b/id/14563176-L.jpg"
+  },
+  {
+   "title": "Ego Is the Enemy",
+   "authors": [
+    "Ryan Holiday"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781591847816",
+   "link": "https://openlibrary.org/isbn/9781591847816",
+   "cover_url": "https://covers.openlibrary.org/b/id/14860492-L.jpg"
   }
  ]
 }
