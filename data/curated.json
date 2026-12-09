@@ -1804,6 +1804,22 @@
    "isbn": "9780486217093",
    "link": "https://openlibrary.org/isbn/9780486217093",
    "cover_url": "https://covers.openlibrary.org/b/id/308767-L.jpg"
+  },
+  {
+   "title": "507 Mechanical Movements",
+   "authors": [
+    "Henry T. Brown"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781614275183",
+   "link": "https://openlibrary.org/isbn/9781614275183",
+   "cover_url": "https://covers.openlibrary.org/b/id/12568057-L.jpg"
   }
  ]
 }
