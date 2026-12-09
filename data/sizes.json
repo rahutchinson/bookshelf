@@ -642,6 +642,11 @@
   "publisher": "Books to Hook Publishing, LLC.",
   "src": "openlibrary"
  },
+ "isbn:9798990917002": {
+  "fetched": "2026-12-08",
+  "publisher": "Patterson, Ian",
+  "src": "openlibrary"
+ },
  "title:artificial-condition|wells": {
   "fetched": "2026-12-06",
   "pages": 163,
