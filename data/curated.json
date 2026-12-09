@@ -1707,6 +1707,22 @@
    "isbn": "9780593157527",
    "link": "https://openlibrary.org/isbn/9780593157527",
    "cover_url": "https://covers.openlibrary.org/b/id/13236900-L.jpg"
+  },
+  {
+   "title": "When I Was Your Age",
+   "authors": [
+    "Kenan Thompson"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780063348066",
+   "link": "https://openlibrary.org/isbn/9780063348066",
+   "cover_url": "https://covers.openlibrary.org/b/id/14596270-L.jpg"
   }
  ]
 }
