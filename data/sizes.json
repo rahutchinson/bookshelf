@@ -311,6 +311,16 @@
   "t_cm": 2.03,
   "w_cm": 13.0
  },
+ "isbn:9780140186390": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "h_cm": 21.8,
+  "pages": 602,
+  "publisher": "Penguin Books",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 4.57,
+  "w_cm": 14.0
+ },
  "isbn:9780140255263": {
   "fetched": "2026-12-06",
   "pages": 240,
