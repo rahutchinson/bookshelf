@@ -749,6 +749,11 @@
   "publisher": "Canongate Books",
   "src": "openlibrary"
  },
+ "isbn:9781911355618": {
+  "fetched": "2026-12-08",
+  "publisher": "DYM Worldwide Publishers",
+  "src": "openlibrary"
+ },
  "isbn:9781982103545": {
   "binding": "hardcover",
   "fetched": "2026-12-06",

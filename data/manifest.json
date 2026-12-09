@@ -1508,6 +1508,18 @@
   "spine_src": "gen",
   "spine_w": 104
  },
+ "kf885bb5f89": {
+  "added": "2026-12-08",
+  "color": "#3d8243",
+  "cover_ar": 0.666,
+  "cover_sha1": "d451d5d677c6e9c85df02c8e90d8c46ba03a6c82",
+  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/P/1911355619.01.LZZZZZZZ.jpg",
+  "spine_bg": "#2c7e3b",
+  "spine_fg": "#281209",
+  "spine_hash": "510c9ab5c9cf6fe81d21b4779ee90593c1924ea1",
+  "spine_src": "gen",
+  "spine_w": 72
+ },
  "kfafcb23d6a": {
   "added": "2026-12-06",
   "color": "#eae7e0",
