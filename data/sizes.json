@@ -733,6 +733,15 @@
   "publisher": "Simon & Schuster",
   "src": "openlibrary"
  },
+ "isbn:9781668204160": {
+  "fetched": "2026-12-08",
+  "h_cm": 20.7,
+  "pages": 224,
+  "publisher": "Simon & Schuster Books For Young Readers",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 2.6,
+  "w_cm": 12.7
+ },
  "isbn:9781681062099": {
   "fail": true,
   "retry_after": "2027-01-05"
