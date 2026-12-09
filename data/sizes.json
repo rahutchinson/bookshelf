@@ -411,6 +411,13 @@
   "publisher": "Penguin Press",
   "src": "openlibrary"
  },
+ "isbn:9780618879649": {
+  "binding": "hardcover",
+  "fetched": "2026-12-08",
+  "pages": 192,
+  "publisher": "Houghton Mifflin",
+  "src": "openlibrary"
+ },
  "isbn:9780691204529": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
