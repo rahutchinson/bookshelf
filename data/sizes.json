@@ -622,6 +622,13 @@
   "publisher": "Scribner",
   "src": "openlibrary"
  },
+ "isbn:9781999449001": {
+  "binding": "hardcover",
+  "fetched": "2026-12-08",
+  "pages": 190,
+  "publisher": "Latticework Publishing Inc.",
+  "src": "openlibrary"
+ },
  "isbn:9798825379012": {
   "fail": true,
   "retry_after": "2027-01-05"
