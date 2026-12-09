@@ -366,6 +366,12 @@
   "publisher": "Berkley Books",
   "src": "openlibrary"
  },
+ "isbn:9780451467096": {
+  "fetched": "2026-12-08",
+  "pages": 352,
+  "publisher": "Penguin Publishing Group",
+  "src": "openlibrary"
+ },
  "isbn:9780451498861": {
   "binding": "paperback",
   "fetched": "2026-12-07",
