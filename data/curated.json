@@ -1965,6 +1965,22 @@
    "isbn": "9781668204160",
    "link": "https://openlibrary.org/isbn/9781668204160",
    "cover_url": "https://covers.openlibrary.org/b/id/8665647-L.jpg"
+  },
+  {
+   "title": "The Conscious Parent",
+   "authors": [
+    "Shefali Tsabary"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781897238455",
+   "link": "https://openlibrary.org/isbn/9781897238455",
+   "cover_url": "https://covers.openlibrary.org/b/id/12673045-L.jpg"
   }
  ]
 }
