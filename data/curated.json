@@ -1820,6 +1820,22 @@
    "isbn": "9781614275183",
    "link": "https://openlibrary.org/isbn/9781614275183",
    "cover_url": "https://covers.openlibrary.org/b/id/12568057-L.jpg"
+  },
+  {
+   "title": "The Obstacle Is the Way",
+   "authors": [
+    "Ryan Holiday"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780593719916",
+   "link": "https://openlibrary.org/isbn/9780593719916",
+   "cover_url": "https://covers.openlibrary.org/b/id/14428233-L.jpg"
   }
  ]
 }
