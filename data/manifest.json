@@ -304,6 +304,18 @@
   "spine_src": "gen",
   "spine_w": 114
  },
+ "k18b4b05686": {
+  "added": "2026-12-08",
+  "color": "#000000",
+  "cover_ar": 0.714,
+  "cover_sha1": "153af82f0a7d39a4a26df4e69a5c189c0d743ca5",
+  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/P/0262546892.01.LZZZZZZZ.jpg",
+  "spine_bg": "#000000",
+  "spine_fg": "#ee3d2f",
+  "spine_hash": "0daa7129cb191b27658772bcdbc48200711ac2c3",
+  "spine_src": "gen",
+  "spine_w": 64
+ },
  "k18b635eac0": {
   "added": "2026-12-06",
   "color": "#dc4f54",
