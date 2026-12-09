@@ -656,6 +656,16 @@
   "publisher": "Casemate Publishers & Book Distributors, LLC",
   "src": "openlibrary"
  },
+ "isbn:9781614275183": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "h_cm": 22.4,
+  "pages": 126,
+  "publisher": "Martino Fine Books",
+  "src": "openlibrary+openlibrary-editions",
+  "t_cm": 1.27,
+  "w_cm": 15.0
+ },
  "isbn:9781631498770": {
   "binding": "hardcover",
   "fetched": "2026-12-06",
