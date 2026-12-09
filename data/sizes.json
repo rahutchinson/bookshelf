@@ -445,6 +445,16 @@
   "publisher": "Riverhead Books",
   "src": "openlibrary"
  },
+ "isbn:9780743270755": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "h_cm": 23.4,
+  "pages": 916,
+  "publisher": "Simon & Schuster Paperbacks",
+  "src": "openlibrary",
+  "t_cm": 4.57,
+  "w_cm": 15.5
+ },
  "isbn:9780756419585": {
   "fail": true,
   "retry_after": "2027-01-05"
