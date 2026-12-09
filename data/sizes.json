@@ -637,6 +637,11 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "isbn:9798892830997": {
+  "fetched": "2026-12-08",
+  "publisher": "Books to Hook Publishing, LLC.",
+  "src": "openlibrary"
+ },
  "title:artificial-condition|wells": {
   "fetched": "2026-12-06",
   "pages": 163,

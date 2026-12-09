@@ -1192,6 +1192,14 @@
   "spine_src": "gen",
   "spine_w": 171
  },
+ "kea698e9473": {
+  "added": "2026-12-08",
+  "spine_bg": "#3a3c46",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "451341d3aa9a14e2831ad5ddc37022eadf004069",
+  "spine_src": "gen",
+  "spine_w": 75
+ },
  "kf3887c8f28": {
   "added": "2026-12-08",
   "color": "#ece8e1",
