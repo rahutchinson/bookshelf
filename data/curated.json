@@ -1659,6 +1659,22 @@
    "isbn": "9780743270755",
    "link": "https://openlibrary.org/isbn/9780743270755",
    "cover_url": "https://covers.openlibrary.org/b/id/12002235-L.jpg"
+  },
+  {
+   "title": "Paddle Your Own Canoe",
+   "authors": [
+    "Nick Offerman"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780451467096",
+   "link": "https://openlibrary.org/isbn/9780451467096",
+   "cover_url": "https://covers.openlibrary.org/b/id/10620952-L.jpg"
   }
  ]
 }
