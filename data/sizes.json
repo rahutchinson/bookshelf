@@ -419,6 +419,13 @@
   "publisher": "Random House Publishing Group",
   "src": "openlibrary"
  },
+ "isbn:9780593157527": {
+  "binding": "paperback",
+  "fetched": "2026-12-08",
+  "pages": 368,
+  "publisher": "Ballantine Books",
+  "src": "openlibrary"
+ },
  "isbn:9780593418116": {
   "fail": true,
   "retry_after": "2027-01-05"
