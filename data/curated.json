@@ -1723,6 +1723,22 @@
    "isbn": "9780063348066",
    "link": "https://openlibrary.org/isbn/9780063348066",
    "cover_url": "https://covers.openlibrary.org/b/id/14596270-L.jpg"
+  },
+  {
+   "title": "Liberation Day",
+   "authors": [
+    "George Saunders"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781526624963",
+   "link": "https://openlibrary.org/isbn/9781526624963",
+   "cover_url": "https://covers.openlibrary.org/b/id/12975481-L.jpg"
   }
  ]
 }
