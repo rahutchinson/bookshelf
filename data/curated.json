@@ -1932,6 +1932,22 @@
    "isbn": "9781911355618",
    "link": "https://openlibrary.org/isbn/9781911355618",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1911355619.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "Radiant Science, Dark Politics: A Memoir of the Nuclear Age",
+   "authors": [
+    "Martin D. Kamen"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780520049291",
+   "link": "https://openlibrary.org/isbn/9780520049291",
+   "cover_url": "https://covers.openlibrary.org/b/id/9513131-L.jpg"
   }
  ]
 }
