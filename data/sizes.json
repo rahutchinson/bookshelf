@@ -470,6 +470,11 @@
   "publisher": "Penguin Press",
   "src": "openlibrary"
  },
+ "isbn:9780593719916": {
+  "fetched": "2026-12-08",
+  "publisher": "Penguin Publishing Group",
+  "src": "openlibrary"
+ },
  "isbn:9780618879649": {
   "binding": "hardcover",
   "fetched": "2026-12-08",
