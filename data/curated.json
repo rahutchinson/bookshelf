@@ -1916,6 +1916,22 @@
    "isbn": "",
    "link": "",
    "cover_url": "https://covers.openlibrary.org/b/id/15369322-L.jpg"
+  },
+  {
+   "title": "Vizsla Bible and the Vizsla",
+   "authors": [
+    "Mark Manfield"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9781911355618",
+   "link": "https://openlibrary.org/isbn/9781911355618",
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/P/1911355619.01.LZZZZZZZ.jpg"
   }
  ]
 }
