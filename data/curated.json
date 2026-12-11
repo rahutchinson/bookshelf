@@ -2013,6 +2013,22 @@
    "isbn": "9780262546898",
    "link": "https://openlibrary.org/isbn/9780262546898",
    "cover_url": "https://images-na.ssl-images-amazon.com/images/P/0262546892.01.LZZZZZZZ.jpg"
+  },
+  {
+   "title": "To Be Taught, If Fortunate",
+   "authors": [
+    "Becky Chambers"
+   ],
+   "formats": [
+    "physical"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "9780062936011",
+   "link": "https://openlibrary.org/isbn/9780062936011",
+   "cover_url": "https://covers.openlibrary.org/b/id/9319277-L.jpg"
   }
  ]
 }
