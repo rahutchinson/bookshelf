@@ -834,14 +834,44 @@
   "publisher": "Patterson, Ian",
   "src": "openlibrary"
  },
+ "title:a-bridge-of-years|wilson": {
+  "fetched": "2026-12-23",
+  "pages": 333,
+  "src": "openlibrary-search"
+ },
+ "title:after-the-flood|montag": {
+  "fetched": "2026-12-23",
+  "pages": 409,
+  "src": "openlibrary-search"
+ },
+ "title:architects-of-memory|osborne": {
+  "fetched": "2026-12-23",
+  "pages": 169,
+  "src": "openlibrary-search"
+ },
  "title:artificial-condition|wells": {
   "fetched": "2026-12-06",
   "pages": 163,
   "src": "openlibrary-search"
  },
+ "title:burning-paradise|wilson": {
+  "fetched": "2026-12-23",
+  "pages": 375,
+  "src": "openlibrary-search"
+ },
+ "title:computing|ceruzzi": {
+  "fetched": "2026-12-23",
+  "pages": 216,
+  "src": "openlibrary-search"
+ },
  "title:daemon|suarez": {
   "fetched": "2026-12-06",
   "pages": 540,
+  "src": "openlibrary-search"
+ },
+ "title:dawn|butler": {
+  "fetched": "2026-12-23",
+  "pages": 256,
   "src": "openlibrary-search"
  },
  "title:day-zero|cargill": {
@@ -859,9 +889,38 @@
   "pages": 880,
   "src": "openlibrary-search"
  },
+ "title:exiles|coile": {
+  "fetched": "2026-12-23",
+  "pages": 272,
+  "src": "openlibrary-search"
+ },
+ "title:fearless|stroud": {
+  "fetched": "2026-12-23",
+  "pages": 256,
+  "src": "openlibrary-search"
+ },
+ "title:gravity-s-angels|swanwick": {
+  "fetched": "2026-12-23",
+  "pages": 326,
+  "src": "openlibrary-search"
+ },
+ "title:how-to-stop-time|haig": {
+  "fetched": "2026-12-23",
+  "pages": 336,
+  "src": "openlibrary-search"
+ },
  "title:humankind|bregman": {
   "fetched": "2026-12-06",
   "pages": 480,
+  "src": "openlibrary-search"
+ },
+ "title:i-heard-there-was-a-secret-chord|levitin": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:icehenge|robinson": {
+  "fetched": "2026-12-23",
+  "pages": 272,
   "src": "openlibrary-search"
  },
  "title:inaugural-addresses|graff": {
@@ -874,9 +933,38 @@
   "pages": 424,
   "src": "openlibrary-search"
  },
+ "title:john-paul|leslie": {
+  "fetched": "2026-12-23",
+  "pages": 448,
+  "src": "openlibrary-search"
+ },
  "title:lamb|moore": {
   "fetched": "2026-12-06",
   "pages": 440,
+  "src": "openlibrary-search"
+ },
+ "title:light-chaser|hamilton": {
+  "fetched": "2026-12-23",
+  "pages": 144,
+  "src": "openlibrary-search"
+ },
+ "title:many-worlds-in-one|vilenkin": {
+  "fetched": "2026-12-23",
+  "pages": 248,
+  "src": "openlibrary-search"
+ },
+ "title:new-frontiers|bova": {
+  "fetched": "2026-12-23",
+  "pages": 334,
+  "src": "openlibrary-search"
+ },
+ "title:of-friction|lee": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:one-way|morden": {
+  "fetched": "2026-12-23",
+  "pages": 358,
   "src": "openlibrary-search"
  },
  "title:seveneves|stephenson": {
@@ -884,9 +972,19 @@
   "pages": 861,
   "src": "openlibrary-search"
  },
+ "title:the-ark|tomlinson": {
+  "fetched": "2026-12-23",
+  "pages": 352,
+  "src": "openlibrary-search"
+ },
  "title:the-cybernetic-tea-shop|katz": {
   "fetched": "2026-12-06",
   "pages": 116,
+  "src": "openlibrary-search"
+ },
+ "title:the-deluge|markley": {
+  "fetched": "2026-12-23",
+  "pages": 449,
   "src": "openlibrary-search"
  },
  "title:the-dispossessed|guin": {
@@ -898,9 +996,19 @@
   "pages": 240,
   "src": "openlibrary-search"
  },
+ "title:the-hilarious-world-of-depression|moe": {
+  "fetched": "2026-12-23",
+  "pages": 296,
+  "src": "openlibrary-search"
+ },
  "title:the-midnight-library|haig": {
   "fetched": "2026-12-06",
   "pages": 304,
+  "src": "openlibrary-search"
+ },
+ "title:the-nickel-boys|whitehead": {
+  "fetched": "2026-12-23",
+  "pages": 224,
   "src": "openlibrary-search"
  },
  "title:the-ride-of-a-lifetime|iger": {
@@ -917,9 +1025,49 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "title:the-yiddish-policemen-s-union|chabon": {
+  "fetched": "2026-12-23",
+  "pages": 428,
+  "src": "openlibrary-search"
+ },
+ "title:there-is-no-antimemetics-division|qntm": {
+  "fetched": "2026-12-23",
+  "pages": 272,
+  "src": "openlibrary-search"
+ },
+ "title:this-cursed-beautiful-land|gershkovich": {
+  "fetched": "2026-12-23",
+  "pages": 320,
+  "src": "openlibrary-search"
+ },
+ "title:time-enough-for-love|heinlein": {
+  "fetched": "2026-12-23",
+  "pages": 589,
+  "src": "openlibrary-search"
+ },
+ "title:truly|richie": {
+  "fetched": "2026-12-23",
+  "pages": 496,
+  "src": "openlibrary-search"
+ },
  "title:wakers|card": {
   "fetched": "2026-12-06",
   "pages": 400,
+  "src": "openlibrary-search"
+ },
+ "title:warhorse|zahn": {
+  "fetched": "2026-12-23",
+  "pages": 347,
+  "src": "openlibrary-search"
+ },
+ "title:what-i-talk-about-when-i-talk|murakami": {
+  "fetched": "2026-12-23",
+  "pages": 193,
+  "src": "openlibrary-search"
+ },
+ "title:what-matters-most|button": {
+  "fetched": "2026-12-23",
+  "pages": 224,
   "src": "openlibrary-search"
  }
 }

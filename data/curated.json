@@ -2045,6 +2045,495 @@
    "isbn": "9781491973899",
    "link": "https://openlibrary.org/isbn/9781491973899",
    "cover_url": "https://covers.openlibrary.org/b/id/8667305-L.jpg"
+  },
+  {
+   "title": "John & Paul",
+   "authors": [
+    "Ian Leslie"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/4619b623-154a-42a3-b7c5-ba270106ae3a/1200/1200/False/john-paul.jpg"
+  },
+  {
+   "title": "Of Friction",
+   "authors": [
+    "S.J. Lee"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/2e364f0d-83e3-458a-be9d-13423b4a7aee/1200/1200/False/of-friction.jpg",
+   "series": "Altered Earth",
+   "series_index": 1
+  },
+  {
+   "title": "This Cursed Beautiful Land",
+   "authors": [
+    "Evan Gershkovich"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/afc035e0-997d-4106-977e-b4ec2d6e9620/1200/1200/False/this-cursed-beautiful-land.jpg"
+  },
+  {
+   "title": "Architects of Memory",
+   "authors": [
+    "Karen Osborne"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/d06daecc-3ab7-4298-aeea-5f46bd425a9f/1200/1200/False/architects-of-memory.jpg",
+   "series": "The Memory War",
+   "series_index": 1
+  },
+  {
+   "title": "Burning Paradise",
+   "authors": [
+    "Robert Charles Wilson"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/af949805-194e-49f6-ad1c-812b9df5b867/1200/1200/False/burning-paradise.jpg"
+  },
+  {
+   "title": "The Yiddish Policemen's Union",
+   "authors": [
+    "Michael Chabon"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/fb2fbf01-b32e-4336-94f3-8110a1730856/1200/1200/False/the-yiddish-policemens-union.jpg"
+  },
+  {
+   "title": "Warhorse",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/c3bfbf9f-9138-4e45-a20f-a5c135fb291e/1200/1200/False/warhorse.jpg"
+  },
+  {
+   "title": "The Nickel Boys",
+   "authors": [
+    "Colson Whitehead"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/5cd04cc2-d2dc-420c-b360-ba2cfd9a8942/1200/1200/False/the-nickel-boys.jpg"
+  },
+  {
+   "title": "What I Talk About When I Talk About Running",
+   "authors": [
+    "Haruki Murakami"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/c14d2cb5-ff95-42aa-92b4-5d5cf45a1ffd/1200/1200/False/what-i-talk-about-when-i-talk-about-running.jpg"
+  },
+  {
+   "title": "Computing",
+   "authors": [
+    "Paul E. Ceruzzi"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/cd45d1d9-0c45-42f5-b2fa-ad2fdad5ed04/1200/1200/False/computing.jpg"
+  },
+  {
+   "title": "Icehenge",
+   "authors": [
+    "Kim Stanley Robinson"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/85f6f72d-2a6b-4196-bba4-4d7380062c4a/1200/1200/False/icehenge.jpg"
+  },
+  {
+   "title": "I Heard There Was a Secret Chord",
+   "authors": [
+    "Daniel J. Levitin"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/f2fa261e-9287-43b9-bb55-fbb181146a78/1200/1200/False/i-heard-there-was-a-secret-chord.jpg"
+  },
+  {
+   "title": "After the Flood",
+   "authors": [
+    "Kassandra Montag"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/3334360e-4316-43e2-9527-9a0f131c3d55/1200/1200/False/after-the-flood.jpg"
+  },
+  {
+   "title": "Dawn",
+   "authors": [
+    "Octavia E. Butler"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/76f98f98-97d6-45c8-b23a-19923df7e402/1200/1200/False/dawn.jpg"
+  },
+  {
+   "title": "New Frontiers",
+   "authors": [
+    "Ben Bova"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/74cf76e3-f713-4b5c-b742-aa36edbfd31b/1200/1200/False/new-frontiers.jpg"
+  },
+  {
+   "title": "The Ark",
+   "authors": [
+    "Patrick S. Tomlinson"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/5de147f8-1627-45cc-ba1d-4ded7d98e5cf/1200/1200/False/the-ark.jpg",
+   "series": "Children of a Dead Earth",
+   "series_index": 1
+  },
+  {
+   "title": "Many Worlds in One",
+   "authors": [
+    "Alex Vilenkin"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/db136e87-2ade-4ec6-9a03-6ae9293a185a/1200/1200/False/many-worlds-in-one.jpg"
+  },
+  {
+   "title": "How to Stop Time",
+   "authors": [
+    "Matt Haig"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/12cc9a87-52e2-4ce4-b111-a7e64a5081cc/1200/1200/False/how-to-stop-time.jpg"
+  },
+  {
+   "title": "What Matters Most",
+   "authors": [
+    "Diane Button"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/82b9f903-6322-41e5-ae66-837b5e577015/1200/1200/False/what-matters-most.jpg"
+  },
+  {
+   "title": "One Way",
+   "authors": [
+    "S. J. Morden"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "completed",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/24ffbd38-64be-40e4-a589-589963026ad5/1200/1200/False/one-way.jpg",
+   "series": "Frank Kittridge"
+  },
+  {
+   "title": "Exiles",
+   "authors": [
+    "Mason Coile"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/5f27336c-631b-4eae-98f0-41a487d1243c/1200/1200/False/exiles.jpg"
+  },
+  {
+   "title": "Gravity's Angels",
+   "authors": [
+    "Michael Swanwick"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/d6100f58-8d4f-4c6c-b174-4315168d2550/1200/1200/False/gravitys-angels.jpg"
+  },
+  {
+   "title": "Fearless",
+   "authors": [
+    "Allen Stroud"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/34437ffb-15b2-40b9-8918-515bf5770302/1200/1200/False/fearless.jpg",
+   "series": "The Fractal Series"
+  },
+  {
+   "title": "There Is No Antimemetics Division",
+   "authors": [
+    "qntm"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/3794b1a4-b9aa-4022-9a0f-0162b1d58fae/1200/1200/False/there-is-no-antimemetics-division.jpg"
+  },
+  {
+   "title": "A Bridge of Years",
+   "authors": [
+    "Robert Charles Wilson"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/696dd5b1-2e41-49df-a33b-386273614b05/1200/1200/False/a-bridge-of-years.jpg"
+  },
+  {
+   "title": "Time Enough for Love",
+   "authors": [
+    "Robert A. Heinlein"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/f69ddf8f-1161-4863-8c52-36bf860569b7/1200/1200/False/time-enough-for-love.jpg"
+  },
+  {
+   "title": "Light Chaser",
+   "authors": [
+    "Peter F. Hamilton",
+    "Gareth L. Powell"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/f05b07cc-85f4-4e6f-93e0-85136a6b1449/1200/1200/False/light-chaser.jpg"
+  },
+  {
+   "title": "Truly",
+   "authors": [
+    "Lionel Richie"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/2ca47fb4-11e7-4d42-bcfc-95972f556540/1200/1200/False/truly.jpg"
+  },
+  {
+   "title": "The Hilarious World of Depression",
+   "authors": [
+    "John Moe"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/cdb07e31-377c-4c36-8409-f3f29c96b952/1200/1200/False/the-hilarious-world-of-depression.jpg"
+  },
+  {
+   "title": "The Deluge",
+   "authors": [
+    "Stephen Markley"
+   ],
+   "formats": [
+    "ebook"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://cdn.kobo.com/book-images/8078058e-69e2-45de-a889-8cb084f41754/1200/1200/False/the-deluge.jpg"
   }
  ]
 }

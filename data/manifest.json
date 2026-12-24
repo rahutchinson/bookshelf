@@ -208,6 +208,30 @@
   "spine_src": "gen",
   "spine_w": 164
  },
+ "k0486d8ece5": {
+  "added": "2026-12-23",
+  "color": "#10060f",
+  "cover_ar": 0.6259,
+  "cover_sha1": "6ae3afd9b1c72be185e568cda084229a78196706",
+  "cover_src": "url:https://cdn.kobo.com/book-images/f05b07cc-85f4-4e6f-93e0-85136a6b1449/1200/1200/False/light-chaser.jpg",
+  "spine_bg": "#1c1119",
+  "spine_fg": "#c4a75e",
+  "spine_hash": "6e8f70ee3ed4f34a8315997ea38d7846aa1b1b4b",
+  "spine_src": "gen",
+  "spine_w": 43
+ },
+ "k0513eec518": {
+  "added": "2026-12-23",
+  "color": "#0d5d6f",
+  "cover_ar": 0.6519,
+  "cover_sha1": "f458ce06be17cc4f442e40bb01cd92bd98bdc701",
+  "cover_src": "url:https://cdn.kobo.com/book-images/d06daecc-3ab7-4298-aeea-5f46bd425a9f/1200/1200/False/architects-of-memory.jpg",
+  "spine_bg": "#103f60",
+  "spine_fg": "#d7ebf4",
+  "spine_hash": "046a2d75bd30fe544722c2219e5ed858811daf44",
+  "spine_src": "gen",
+  "spine_w": 49
+ },
  "k05f6f28dd1": {
   "added": "",
   "color": "#0605b5",
@@ -243,6 +267,30 @@
   "spine_hash": "4f093af3ebacc682535a802e454c8b17361767d2",
   "spine_src": "gen",
   "spine_w": 69
+ },
+ "k0a6325a271": {
+  "added": "2026-12-23",
+  "color": "#e4d4bf",
+  "cover_ar": 0.6574,
+  "cover_sha1": "79a2a9aec94fefbe91f50b54e23be7928a27c786",
+  "cover_src": "url:https://cdn.kobo.com/book-images/afc035e0-997d-4106-977e-b4ec2d6e9620/1200/1200/False/this-cursed-beautiful-land.jpg",
+  "spine_bg": "#fef7e4",
+  "spine_fg": "#181614",
+  "spine_hash": "d46756034558c5a5061eeb9dd7e4ff4f3c8f5748",
+  "spine_src": "gen",
+  "spine_w": 87
+ },
+ "k0c74f190da": {
+  "added": "2026-12-23",
+  "color": "#1c0f0e",
+  "cover_ar": 0.6556,
+  "cover_sha1": "19cf466ea6e7ca56ce468116db4adb2ade6c8694",
+  "cover_src": "url:https://cdn.kobo.com/book-images/d6100f58-8d4f-4c6c-b174-4315168d2550/1200/1200/False/gravitys-angels.jpg",
+  "spine_bg": "#f0d4aa",
+  "spine_fg": "#131415",
+  "spine_hash": "ecd9afd7850335669ce10f4627109fb32b572523",
+  "spine_src": "gen",
+  "spine_w": 89
  },
  "k0d87a21214": {
   "added": "2026-12-06",
@@ -340,6 +388,18 @@
   "spine_src": "gen",
   "spine_w": 80
  },
+ "k1a0db1ab8d": {
+  "added": "2026-12-23",
+  "color": "#8d410a",
+  "cover_ar": 0.6742,
+  "cover_sha1": "4a5f7d20a0e705a25bd368ec7b48f09be5eb7594",
+  "cover_src": "url:https://cdn.kobo.com/book-images/5f27336c-631b-4eae-98f0-41a487d1243c/1200/1200/False/exiles.jpg",
+  "spine_bg": "#77350e",
+  "spine_fg": "#da7003",
+  "spine_hash": "e681e4f3cdfe399a1b893e3ade16fea91dd2c7a8",
+  "spine_src": "gen",
+  "spine_w": 75
+ },
  "k1d64bbf1aa": {
   "added": "",
   "color": "#1e2940",
@@ -399,6 +459,18 @@
   "spine_hash": "fbacb767e3aa3fbaac3bce353ffb17832b91fadd",
   "spine_src": "gen",
   "spine_w": 60
+ },
+ "k23fb4ed53b": {
+  "added": "2026-12-23",
+  "color": "#08202c",
+  "cover_ar": 0.6648,
+  "cover_sha1": "d00e45afc472401a7acd20f795e388a5fb84c31f",
+  "cover_src": "url:https://cdn.kobo.com/book-images/3334360e-4316-43e2-9527-9a0f131c3d55/1200/1200/False/after-the-flood.jpg",
+  "spine_bg": "#08202c",
+  "spine_fg": "#789aa1",
+  "spine_hash": "9a72777ea62f25f61cdde60a53217e12b5555890",
+  "spine_src": "gen",
+  "spine_w": 111
  },
  "k25fca471d4": {
   "added": "2026-12-08",
@@ -652,6 +724,30 @@
   "spine_src": "gen",
   "spine_w": 80
  },
+ "k47248780ad": {
+  "added": "2026-12-23",
+  "color": "#fcb010",
+  "cover_ar": 0.6519,
+  "cover_sha1": "dca043f8d8683a47e01d11a6e5481df93f1fe766",
+  "cover_src": "url:https://cdn.kobo.com/book-images/4619b623-154a-42a3-b7c5-ba270106ae3a/1200/1200/False/john-paul.jpg",
+  "spine_bg": "#e6dac7",
+  "spine_fg": "#1a1919",
+  "spine_hash": "3657d51b484b5a01b2765cd0b5be1d7be7e99ce0",
+  "spine_src": "gen",
+  "spine_w": 121
+ },
+ "k486042aaec": {
+  "added": "2026-12-23",
+  "color": "#070a0f",
+  "cover_ar": 0.6593,
+  "cover_sha1": "f477f13238bb306ed78e670bf36e963ed9466c73",
+  "cover_src": "url:https://cdn.kobo.com/book-images/5de147f8-1627-45cc-ba1d-4ded7d98e5cf/1200/1200/False/the-ark.jpg",
+  "spine_bg": "#1f1422",
+  "spine_fg": "#b5a39c",
+  "spine_hash": "a9016660b85482b216158a2d5ee0c440702a71e1",
+  "spine_src": "gen",
+  "spine_w": 96
+ },
  "k48c811c740": {
   "added": "",
   "color": "#59432c",
@@ -675,6 +771,18 @@
   "spine_hash": "bf9e4558bee95dec1dde5104fa27027afe7d436e",
   "spine_src": "gen",
   "spine_w": 62
+ },
+ "k4b1cc0e880": {
+  "added": "2026-12-23",
+  "color": "#ff4538",
+  "cover_ar": 0.6519,
+  "cover_sha1": "b5f50f7ccd9cff9b44d57ade53f04954d83f220c",
+  "cover_src": "url:https://cdn.kobo.com/book-images/cdb07e31-377c-4c36-8409-f3f29c96b952/1200/1200/False/the-hilarious-world-of-depression.jpg",
+  "spine_bg": "#1d1c1a",
+  "spine_fg": "#debbb7",
+  "spine_hash": "518bfca56cd68cf1f1ce54b70b6eef4aafdff86c",
+  "spine_src": "gen",
+  "spine_w": 81
  },
  "k4b8b55ef66": {
   "added": "",
@@ -772,6 +880,30 @@
   "spine_src": "gen",
   "spine_w": 67
  },
+ "k597d11b34c": {
+  "added": "2026-12-23",
+  "color": "#16100e",
+  "cover_ar": 0.6593,
+  "cover_sha1": "9f23c5e37995452e5cffaeebc75d237288c8557a",
+  "cover_src": "url:https://cdn.kobo.com/book-images/2ca47fb4-11e7-4d42-bcfc-95972f556540/1200/1200/False/truly.jpg",
+  "spine_bg": "#366061",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "eb0e96e5042afe47414e0a8cfb72c610f0eae026",
+  "spine_src": "gen",
+  "spine_w": 133
+ },
+ "k59e050948e": {
+  "added": "2026-12-23",
+  "color": "#06080e",
+  "cover_ar": 0.613,
+  "cover_sha1": "beb44641bd08c1a236f863e3bd5f3fc8e6b68292",
+  "cover_src": "url:https://cdn.kobo.com/book-images/af949805-194e-49f6-ad1c-812b9df5b867/1200/1200/False/burning-paradise.jpg",
+  "spine_bg": "#111d2c",
+  "spine_fg": "#d1d3c0",
+  "spine_hash": "7faaf574e265142c733e31de17e2a6b279a25562",
+  "spine_src": "gen",
+  "spine_w": 102
+ },
  "k5cded0159e": {
   "added": "2026-12-08",
   "color": "#533b27",
@@ -783,6 +915,30 @@
   "spine_hash": "e9ddc9d00538f306e2fbd85e2889284ff4bbfca8",
   "spine_src": "gen",
   "spine_w": 48
+ },
+ "k5e444245aa": {
+  "added": "2026-12-23",
+  "color": "#c6553e",
+  "cover_ar": 0.6556,
+  "cover_sha1": "ae34f31857416ed6b470ad60eccb8e0acb099afb",
+  "cover_src": "url:https://cdn.kobo.com/book-images/76f98f98-97d6-45c8-b23a-19923df7e402/1200/1200/False/dawn.jpg",
+  "spine_bg": "#e5a12b",
+  "spine_fg": "#110808",
+  "spine_hash": "2e6180cce992b20fe69d73d77cff711dd4caf531",
+  "spine_src": "gen",
+  "spine_w": 72
+ },
+ "k5fa0ff0770": {
+  "added": "2026-12-23",
+  "color": "#abc93b",
+  "cover_ar": 0.6519,
+  "cover_sha1": "cf15aac3359e46ad5c52e1de8579b27b809be3a7",
+  "cover_src": "url:https://cdn.kobo.com/book-images/85f6f72d-2a6b-4196-bba4-4d7380062c4a/1200/1200/False/icehenge.jpg",
+  "spine_bg": "#161a19",
+  "spine_fg": "#abc924",
+  "spine_hash": "f8e9a8f76330781cb93bdab6e892e516da370dc1",
+  "spine_src": "gen",
+  "spine_w": 75
  },
  "k6097f897bd": {
   "added": "2026-12-08",
@@ -880,6 +1036,18 @@
   "spine_src": "gen",
   "spine_w": 67
  },
+ "k6d18cf9663": {
+  "added": "2026-12-23",
+  "color": "#166cbf",
+  "cover_ar": 0.6611,
+  "cover_sha1": "a50bf9e36890d233f4c4ea52788e085b16aed73e",
+  "cover_src": "url:https://cdn.kobo.com/book-images/82b9f903-6322-41e5-ae66-837b5e577015/1200/1200/False/what-matters-most.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#0848a1",
+  "spine_hash": "39fca6a61804c39e504df98b627f70dc74f279a4",
+  "spine_src": "gen",
+  "spine_w": 64
+ },
  "k7230e005e1": {
   "added": "2026-12-06",
   "color": "#26294c",
@@ -892,6 +1060,18 @@
   "spine_src": "gen",
   "spine_w": 77
  },
+ "k746b04333b": {
+  "added": "2026-12-23",
+  "color": "#866540",
+  "cover_ar": 0.6667,
+  "cover_sha1": "feedc0b003813babc0774fc492dc71594e865df7",
+  "cover_src": "url:https://cdn.kobo.com/book-images/3794b1a4-b9aa-4022-9a0f-0162b1d58fae/1200/1200/False/there-is-no-antimemetics-division.jpg",
+  "spine_bg": "#8d5f42",
+  "spine_fg": "#110c09",
+  "spine_hash": "d1521cf71a92a4e9ee2ef36aec4828ebb2228913",
+  "spine_src": "gen",
+  "spine_w": 75
+ },
  "k759a2c9095": {
   "added": "2026-12-06",
   "color": "#a7a8ac",
@@ -903,6 +1083,18 @@
   "spine_hash": "14a1553629228fcbdd2726167911e38ebe68e4f7",
   "spine_src": "gen",
   "spine_w": 87
+ },
+ "k7cbf264483": {
+  "added": "2026-12-23",
+  "color": "#000000",
+  "cover_ar": 0.6667,
+  "cover_sha1": "a27bfde3d39e9ffaec6f9cf024b0973876ebcffb",
+  "cover_src": "url:https://cdn.kobo.com/book-images/f69ddf8f-1161-4863-8c52-36bf860569b7/1200/1200/False/time-enough-for-love.jpg",
+  "spine_bg": "#000000",
+  "spine_fg": "#98acd7",
+  "spine_hash": "9ba17777cf5e64629231330e8559abe4fdaca28b",
+  "spine_src": "gen",
+  "spine_w": 156
  },
  "k7dc94c9a5d": {
   "added": "2026-12-06",
@@ -1168,6 +1360,42 @@
   "spine_src": "gen",
   "spine_w": 63
  },
+ "ka3cc82cc31": {
+  "added": "2026-12-23",
+  "color": "#8d717a",
+  "cover_ar": 0.6792,
+  "cover_sha1": "0d4094614c32c4555d0e9441ab0551d7a7cacef3",
+  "cover_src": "url:https://cdn.kobo.com/book-images/74cf76e3-f713-4b5c-b742-aa36edbfd31b/1200/1200/False/new-frontiers.jpg",
+  "spine_bg": "#836671",
+  "spine_fg": "#292936",
+  "spine_hash": "938486e980bc16d348bc3859d1225854eee95fb4",
+  "spine_src": "gen",
+  "spine_w": 93
+ },
+ "ka52bde3fc8": {
+  "added": "2026-12-23",
+  "color": "#0c0e11",
+  "cover_ar": 0.6648,
+  "cover_sha1": "c0ce681c2174b6d0bb711e138955a780930e3bdc",
+  "cover_src": "url:https://cdn.kobo.com/book-images/696dd5b1-2e41-49df-a33b-386273614b05/1200/1200/False/a-bridge-of-years.jpg",
+  "spine_bg": "#497187",
+  "spine_fg": "#020204",
+  "spine_hash": "262e33b4828c8f8309744ce2fe167cd4b32daf6e",
+  "spine_src": "gen",
+  "spine_w": 92
+ },
+ "ka5987abcd9": {
+  "added": "2026-12-23",
+  "color": "#08a1af",
+  "cover_ar": 0.6611,
+  "cover_sha1": "f28bab079364f4904dceec10a23f0fac74b487ff",
+  "cover_src": "url:https://cdn.kobo.com/book-images/fb2fbf01-b32e-4336-94f3-8110a1730856/1200/1200/False/the-yiddish-policemens-union.jpg",
+  "spine_bg": "#0e9daa",
+  "spine_fg": "#000000",
+  "spine_hash": "aae362661fa86694503ff6420f897e96ec5f743d",
+  "spine_src": "gen",
+  "spine_w": 115
+ },
  "ka6e802ebfa": {
   "added": "2026-12-06",
   "color": "#cf302d",
@@ -1179,6 +1407,18 @@
   "spine_hash": "e6bdb4db000b73e2540bb624c82ca5e48add3483",
   "spine_src": "gen",
   "spine_w": 92
+ },
+ "ka871582f9f": {
+  "added": "2026-12-23",
+  "color": "#f28533",
+  "cover_ar": 0.6537,
+  "cover_sha1": "8f5bb5f5d5927ce339af660db470605c6338f86b",
+  "cover_src": "url:https://cdn.kobo.com/book-images/12cc9a87-52e2-4ce4-b111-a7e64a5081cc/1200/1200/False/how-to-stop-time.jpg",
+  "spine_bg": "#f28533",
+  "spine_fg": "#181614",
+  "spine_hash": "f6fda1e66a5d0b0ece7e04664883742c5b6d9bfa",
+  "spine_src": "gen",
+  "spine_w": 93
  },
  "ka8cac2c65b": {
   "added": "2026-12-06",
@@ -1228,6 +1468,18 @@
   "spine_src": "gen",
   "spine_w": 97
  },
+ "kb5ff404041": {
+  "added": "2026-12-23",
+  "color": "#000009",
+  "cover_ar": 0.6679,
+  "cover_sha1": "5f491e48a4f386777b417847fa934b64c82fb25a",
+  "cover_src": "url:https://cdn.kobo.com/book-images/24ffbd38-64be-40e4-a589-589963026ad5/1200/1200/False/one-way.jpg",
+  "spine_bg": "#9a110b",
+  "spine_fg": "#dba374",
+  "spine_hash": "deef2065162f3098049ef7f13ab671f159e51bef",
+  "spine_src": "gen",
+  "spine_w": 98
+ },
  "kb77abe316b": {
   "added": "",
   "color": "#e8eaeb",
@@ -1275,6 +1527,18 @@
   "spine_hash": "8497d774921039f56f3218f4b92bfa828568901b",
   "spine_src": "gen",
   "spine_w": 88
+ },
+ "kbfd2e65463": {
+  "added": "2026-12-23",
+  "color": "#1f7fb7",
+  "cover_ar": 0.6481,
+  "cover_sha1": "91d1a14bba142a9dd2fb104611d87616989d21b0",
+  "cover_src": "url:https://cdn.kobo.com/book-images/34437ffb-15b2-40b9-8918-515bf5770302/1200/1200/False/fearless.jpg",
+  "spine_bg": "#87bed9",
+  "spine_fg": "#0c406b",
+  "spine_hash": "78c0f32d205cfa9ae0d84e3a45dd31af60ea2f2a",
+  "spine_src": "gen",
+  "spine_w": 71
  },
  "kc3c48987b7": {
   "added": "2026-12-08",
@@ -1348,6 +1612,18 @@
   "spine_src": "gen",
   "spine_w": 100
  },
+ "kd0deb77fc2": {
+  "added": "2026-12-23",
+  "color": "#39aadf",
+  "cover_ar": 0.6667,
+  "cover_sha1": "67673a62ed6338459c89fdc832f008dc1cdce907",
+  "cover_src": "url:https://cdn.kobo.com/book-images/8078058e-69e2-45de-a889-8cb084f41754/1200/1200/False/the-deluge.jpg",
+  "spine_bg": "#1ca2d7",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "c6149098135def2a35a877adfbb30f904c873c10",
+  "spine_src": "gen",
+  "spine_w": 121
+ },
  "kd184f06a04": {
   "added": "",
   "color": "#2c271b",
@@ -1420,6 +1696,18 @@
   "spine_src": "gen",
   "spine_w": 45
  },
+ "kd7c2377e0a": {
+  "added": "2026-12-23",
+  "color": "#1d232b",
+  "cover_ar": 0.6556,
+  "cover_sha1": "48609bba4cc539b87689591ea34f6c95c373c624",
+  "cover_src": "url:https://cdn.kobo.com/book-images/c3bfbf9f-9138-4e45-a20f-a5c135fb291e/1200/1200/False/warhorse.jpg",
+  "spine_bg": "#4e5255",
+  "spine_fg": "#d1d1d1",
+  "spine_hash": "290c39c8b3ca9a4379a0bda953783cb288077d22",
+  "spine_src": "gen",
+  "spine_w": 94
+ },
  "kd9b65e8e44": {
   "added": "2026-12-06",
   "color": "#ebe4da",
@@ -1476,6 +1764,30 @@
   "spine_src": "gen",
   "spine_w": 99
  },
+ "ke3498ae8ad": {
+  "added": "2026-12-23",
+  "color": "#dd291e",
+  "cover_ar": 0.6481,
+  "cover_sha1": "7873bcdd91e81f9662c53505f59ce87aea877371",
+  "cover_src": "url:https://cdn.kobo.com/book-images/5cd04cc2-d2dc-420c-b360-ba2cfd9a8942/1200/1200/False/the-nickel-boys.jpg",
+  "spine_bg": "#f9f2e8",
+  "spine_fg": "#62110e",
+  "spine_hash": "8265427ac102e4f78729254e1791090b7a3103e8",
+  "spine_src": "gen",
+  "spine_w": 62
+ },
+ "ke3f7807181": {
+  "added": "2026-12-23",
+  "color": "#000000",
+  "cover_ar": 0.6679,
+  "cover_sha1": "ece2a6e4df47039fbf916bcc345fe893989ada28",
+  "cover_src": "url:https://cdn.kobo.com/book-images/db136e87-2ade-4ec6-9a03-6ae9293a185a/1200/1200/False/many-worlds-in-one.jpg",
+  "spine_bg": "#000000",
+  "spine_fg": "#8d5c5c",
+  "spine_hash": "eed4f913a85ed8e28548cd3e867bfab2f85bba28",
+  "spine_src": "gen",
+  "spine_w": 69
+ },
  "ke453995f95": {
   "added": "2026-12-08",
   "color": "#084362",
@@ -1519,6 +1831,30 @@
   "spine_hash": "451341d3aa9a14e2831ad5ddc37022eadf004069",
   "spine_src": "gen",
   "spine_w": 75
+ },
+ "kece4510f5d": {
+  "added": "2026-12-23",
+  "color": "#0a0715",
+  "cover_ar": 0.6481,
+  "cover_sha1": "3e2e723eb51914021be8f41b533a2c873f3e7ce2",
+  "cover_src": "url:https://cdn.kobo.com/book-images/c14d2cb5-ff95-42aa-92b4-5d5cf45a1ffd/1200/1200/False/what-i-talk-about-when-i-talk-about-running.jpg",
+  "spine_bg": "#232b4d",
+  "spine_fg": "#e8e1d5",
+  "spine_hash": "03cad41d625c9253e537e31662852c48dde62f32",
+  "spine_src": "gen",
+  "spine_w": 55
+ },
+ "kefe856413f": {
+  "added": "2026-12-23",
+  "color": "#010101",
+  "cover_ar": 0.7229,
+  "cover_sha1": "8d088d414da8e6b6327ecfb517ed360c2c860803",
+  "cover_src": "url:https://cdn.kobo.com/book-images/cd45d1d9-0c45-42f5-b2fa-ad2fdad5ed04/1200/1200/False/computing.jpg",
+  "spine_bg": "#010101",
+  "spine_fg": "#a9adb0",
+  "spine_hash": "e85b7ce21e8df302d260b4937349d1d2984fee98",
+  "spine_src": "gen",
+  "spine_w": 53
  },
  "kf22eba28d5": {
   "added": "2026-12-08",
@@ -1615,5 +1951,29 @@
   "spine_hash": "283e09a7bc308be1b7b76cd9f229a23b287f3eb4",
   "spine_src": "gen",
   "spine_w": 71
+ },
+ "kfc21d68b4e": {
+  "added": "2026-12-23",
+  "color": "#020101",
+  "cover_ar": 0.6556,
+  "cover_sha1": "499fa70166ecc52dad0484d6dc231746b75451e6",
+  "cover_src": "url:https://cdn.kobo.com/book-images/2e364f0d-83e3-458a-be9d-13423b4a7aee/1200/1200/False/of-friction.jpg",
+  "spine_bg": "#070605",
+  "spine_fg": "#7c786e",
+  "spine_hash": "c341679dacddc01fe33d44ceef60aa269a717bbf",
+  "spine_src": "gen",
+  "spine_w": 76
+ },
+ "kff260f7372": {
+  "added": "2026-12-23",
+  "color": "#19140f",
+  "cover_ar": 0.6667,
+  "cover_sha1": "a487204cb0ed6464a92ea959ac4e7a27d6b07a1e",
+  "cover_src": "url:https://cdn.kobo.com/book-images/f2fa261e-9287-43b9-bb55-fbb181146a78/1200/1200/False/i-heard-there-was-a-secret-chord.jpg",
+  "spine_bg": "#0c0503",
+  "spine_fg": "#c88740",
+  "spine_hash": "652354b63cfa01adf32c049bbdae45e02de6aa80",
+  "spine_src": "gen",
+  "spine_w": 68
  }
 }
