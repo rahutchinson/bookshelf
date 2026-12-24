@@ -295,6 +295,7 @@
     "Cixin Liu"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -311,6 +312,7 @@
     "Cixin Liu"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -343,6 +345,7 @@
     "Cixin Liu"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -359,6 +362,7 @@
     "Anne Boyer"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -407,6 +411,7 @@
     "Emmanuel Acho"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -423,6 +428,7 @@
     "Timothy Zahn"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -535,6 +541,7 @@
     "Blake Crouch"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -583,6 +590,7 @@
     "Dennis E. Taylor"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -599,6 +607,7 @@
     "Dennis E. Taylor"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -612,9 +621,10 @@
   {
    "title": "Heaven's River",
    "authors": [
-    "Cal Newport"
+    "Dennis E. Taylor"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -623,7 +633,10 @@
    "genre": "Sci-Fi",
    "isbn": "1680682261",
    "link": "https://amzn.to/3j4pYl2",
-   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg"
+   "cover_url": "https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg",
+   "old_ids": [
+    "k84bd40c24c"
+   ]
   },
   {
    "title": "How To Make The Best Coffee At Home",
@@ -647,6 +660,7 @@
     "Cixin Liu"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -711,6 +725,7 @@
     "Don DeLillo"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -731,6 +746,7 @@
     "Martha Wells"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -747,6 +763,7 @@
     "Jeffery H. Haskell"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -763,6 +780,7 @@
     "Jeffery H. Haskell"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -1100,6 +1118,7 @@
     "Marcus Aurelius"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -1552,6 +1571,7 @@
     "Rhiannon Beaubien"
    ],
    "formats": [
+    "kindle",
     "physical"
    ],
    "status": "unread",
@@ -2330,7 +2350,8 @@
     "Matt Haig"
    ],
    "formats": [
-    "ebook"
+    "ebook",
+    "kindle"
    ],
    "status": "unread",
    "rating": 0,
@@ -2534,6 +2555,1574 @@
    "isbn": "",
    "link": "",
    "cover_url": "https://cdn.kobo.com/book-images/8078058e-69e2-45de-a889-8cb084f41754/1200/1200/False/the-deluge.jpg"
+  },
+  {
+   "title": "Summers at the Saint",
+   "authors": [
+    "Mary Kay Andrews"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14591717-L.jpg"
+  },
+  {
+   "title": "The Subtle Art of Folding Space",
+   "authors": [
+    "John Chu"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15233971-L.jpg"
+  },
+  {
+   "title": "Ability Development from Age Zero",
+   "authors": [
+    "Shinichi Suzuki"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/666661-L.jpg"
+  },
+  {
+   "title": "Platform Decay",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15154430-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 8
+  },
+  {
+   "title": "Home: Habitat, Range, Niche, Territory",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10874214-L.jpg",
+   "series": "The Murderbot Diaries"
+  },
+  {
+   "title": "The Daily Dad",
+   "authors": [
+    "Ryan Holiday"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14794940-L.jpg"
+  },
+  {
+   "title": "Rapport: Friendship, Solidarity, Communion, Empathy",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15162531-L.jpg",
+   "series": "The Murderbot Diaries"
+  },
+  {
+   "title": "Autonomous",
+   "authors": [
+    "Annalee Newitz"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8452721-L.jpg"
+  },
+  {
+   "title": "Firefly Lane",
+   "authors": [
+    "Kristin Hannah"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/6298061-L.jpg"
+  },
+  {
+   "title": "Sea of Rust",
+   "authors": [
+    "C. Robert Cargill"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10873906-L.jpg"
+  },
+  {
+   "title": "Colony One Mars",
+   "authors": [
+    "Gerald M. Kilby"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10463004-L.jpg",
+   "series": "Colony Mars",
+   "series_index": 1
+  },
+  {
+   "title": "These Burning Stars",
+   "authors": [
+    "Bethany Jacobs"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14431576-L.jpg",
+   "series": "The Kindom Trilogy",
+   "series_index": 1
+  },
+  {
+   "title": "Slow Productivity",
+   "authors": [
+    "Cal Newport"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14545976-L.jpg"
+  },
+  {
+   "title": "House of Suns",
+   "authors": [
+    "Alastair Reynolds"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/5732007-L.jpg"
+  },
+  {
+   "title": "The Wedding People",
+   "authors": [
+    "Alison Espach"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15127690-L.jpg"
+  },
+  {
+   "title": "How It Unfolds",
+   "authors": [
+    "James S. A. Corey"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15108928-L.jpg",
+   "series": "The Far Reaches"
+  },
+  {
+   "title": "Void",
+   "authors": [
+    "Veronica Roth"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15162502-L.jpg",
+   "series": "The Far Reaches"
+  },
+  {
+   "title": "The Icarus Plot",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/12113148-L.jpg",
+   "series": "The Icarus Series",
+   "series_index": 1
+  },
+  {
+   "title": "The Icarus Twin",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15589187-L.jpg",
+   "series": "The Icarus Series",
+   "series_index": 2
+  },
+  {
+   "title": "Trap Line",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15164026-L.jpg"
+  },
+  {
+   "title": "The Left Hand of Darkness",
+   "authors": [
+    "Ursula K. Le Guin"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10618463-L.jpg"
+  },
+  {
+   "title": "Challenger",
+   "authors": [
+    "Adam Higginbotham"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14834693-L.jpg"
+  },
+  {
+   "title": "A Desolation Called Peace",
+   "authors": [
+    "Arkady Martine"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10718806-L.jpg",
+   "series": "Teixcalaan",
+   "series_index": 2
+  },
+  {
+   "title": "The Last Letter from Your Lover",
+   "authors": [
+    "Jojo Moyes"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/7435134-L.jpg"
+  },
+  {
+   "title": "Verity",
+   "authors": [
+    "Colleen Hoover"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8747160-L.jpg"
+  },
+  {
+   "title": "A Memory Called Empire",
+   "authors": [
+    "Arkady Martine"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8802134-L.jpg",
+   "series": "Teixcalaan",
+   "series_index": 1
+  },
+  {
+   "title": "Silent Sun",
+   "authors": [
+    "Brandon Q. Morris"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10469291-L.jpg",
+   "series": "Solar System Series",
+   "series_index": 2
+  },
+  {
+   "title": "The Hole",
+   "authors": [
+    "Brandon Q. Morris"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/11541266-L.jpg",
+   "series": "Solar System Series",
+   "series_index": 1
+  },
+  {
+   "title": "Hyperion",
+   "authors": [
+    "Dan Simmons"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/380332-L.jpg",
+   "series": "Hyperion Cantos",
+   "series_index": 1
+  },
+  {
+   "title": "People We Meet on Vacation",
+   "authors": [
+    "Emily Henry"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10476782-L.jpg"
+  },
+  {
+   "title": "The Object",
+   "authors": [
+    "Joshua T. Calvert"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15644961-L.jpg"
+  },
+  {
+   "title": "Service Model",
+   "authors": [
+    "Adrian Tchaikovsky"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15098528-L.jpg"
+  },
+  {
+   "title": "Rama II",
+   "authors": [
+    "Arthur C. Clarke",
+    "Gentry Lee"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/4671864-L.jpg"
+  },
+  {
+   "title": "Every Summer After",
+   "authors": [
+    "Carley Fortune"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15105890-L.jpg"
+  },
+  {
+   "title": "Rendezvous with Rama",
+   "authors": [
+    "Arthur C. Clarke"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13472608-L.jpg"
+  },
+  {
+   "title": "The Deep Sky",
+   "authors": [
+    "Yume Kitasei"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13252876-L.jpg"
+  },
+  {
+   "title": "System Collapse",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14324535-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 7
+  },
+  {
+   "title": "Fugitive Telemetry",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10104879-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 6
+  },
+  {
+   "title": "Network Effect",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/9426689-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 5
+  },
+  {
+   "title": "Things We Hide from the Light",
+   "authors": [
+    "Lucy Score"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13195225-L.jpg",
+   "series": "Knockemout",
+   "series_index": 2
+  },
+  {
+   "title": "Observer",
+   "authors": [
+    "Robert Lanza",
+    "Nancy Kress"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13147026-L.jpg"
+  },
+  {
+   "title": "Artificial Condition: The Murderbot Diaries",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": ""
+  },
+  {
+   "title": "Fractal Noise",
+   "authors": [
+    "Christopher Paolini"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13480559-L.jpg",
+   "series": "Fractalverse"
+  },
+  {
+   "title": "Translation State",
+   "authors": [
+    "Ann Leckie"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13240199-L.jpg"
+  },
+  {
+   "title": "Things We Never Got Over",
+   "authors": [
+    "Lucy Score"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15134455-L.jpg",
+   "series": "Knockemout",
+   "series_index": 1
+  },
+  {
+   "title": "Man's Search for Meaning",
+   "authors": [
+    "Viktor E. Frankl"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/11203708-L.jpg"
+  },
+  {
+   "title": "To Sleep in a Sea of Stars",
+   "authors": [
+    "Christopher Paolini"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10419780-L.jpg",
+   "series": "Fractalverse"
+  },
+  {
+   "title": "Maybe Someday",
+   "authors": [
+    "Colleen Hoover"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/9306435-L.jpg"
+  },
+  {
+   "title": "The Remains of the Day",
+   "authors": [
+    "Kazuo Ishiguro"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/95742-L.jpg"
+  },
+  {
+   "title": "Revelation Space",
+   "authors": [
+    "Alastair Reynolds"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15270056-L.jpg",
+   "series": "The Inhibitor Trilogy",
+   "series_index": 1
+  },
+  {
+   "title": "Eversion",
+   "authors": [
+    "Alastair Reynolds"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13008483-L.jpg"
+  },
+  {
+   "title": "Ikigai",
+   "authors": [
+    "Héctor García",
+    "Francesc Miralles"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/11300391-L.jpg"
+  },
+  {
+   "title": "The Humans",
+   "authors": [
+    "Matt Haig"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/7989984-L.jpg"
+  },
+  {
+   "title": "The Last Emperox",
+   "authors": [
+    "John Scalzi"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/9423954-L.jpg",
+   "series": "The Interdependency",
+   "series_index": 3
+  },
+  {
+   "title": "The Consuming Fire",
+   "authors": [
+    "John Scalzi"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8788885-L.jpg",
+   "series": "The Interdependency",
+   "series_index": 2
+  },
+  {
+   "title": "The Collapsing Empire",
+   "authors": [
+    "John Scalzi"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8443364-L.jpg",
+   "series": "The Interdependency",
+   "series_index": 1
+  },
+  {
+   "title": "Slow Time Between the Stars",
+   "authors": [
+    "John Scalzi"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15162483-L.jpg",
+   "series": "The Far Reaches"
+  },
+  {
+   "title": "Lessons in Chemistry",
+   "authors": [
+    "Bonnie Garmus"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/12725772-L.jpg"
+  },
+  {
+   "title": "Shards of Earth",
+   "authors": [
+    "Adrian Tchaikovsky"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/11093784-L.jpg",
+   "series": "The Final Architecture",
+   "series_index": 1
+  },
+  {
+   "title": "A Gentleman in Moscow",
+   "authors": [
+    "Amor Towles"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/11326818-L.jpg"
+  },
+  {
+   "title": "Managing the Unmanageable",
+   "authors": [
+    "Mickey W. Mantle",
+    "Ron Lichty"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13088574-L.jpg"
+  },
+  {
+   "title": "Klara and the Sun",
+   "authors": [
+    "Kazuo Ishiguro"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10648686-L.jpg"
+  },
+  {
+   "title": "The Space Between Worlds",
+   "authors": [
+    "Micaiah Johnson"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10211392-L.jpg"
+  },
+  {
+   "title": "QED: The Strange Theory of Light and Matter",
+   "authors": [
+    "Richard P. Feynman"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/94958-L.jpg"
+  },
+  {
+   "title": "All These Worlds",
+   "authors": [
+    "Dennis E. Taylor"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/12750210-L.jpg",
+   "series": "Bobiverse",
+   "series_index": 3
+  },
+  {
+   "title": "Exit Strategy",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13010167-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 4
+  },
+  {
+   "title": "Growing Object-Oriented Software, Guided by Tests",
+   "authors": [
+    "Steve Freeman",
+    "Nat Pryce"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14949057-L.jpg"
+  },
+  {
+   "title": "The Demon-Haunted World",
+   "authors": [
+    "Carl Sagan"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13129044-L.jpg"
+  },
+  {
+   "title": "Rogue Protocol",
+   "authors": [
+    "Martha Wells"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/12013488-L.jpg",
+   "series": "The Murderbot Diaries",
+   "series_index": 3
+  },
+  {
+   "title": "The Headspace Guide to Meditation and Mindfulness",
+   "authors": [
+    "Andy Puddicombe"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10209073-L.jpg"
+  },
+  {
+   "title": "The Art of War",
+   "authors": [
+    "Sun Tzu"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/4849549-L.jpg"
+  },
+  {
+   "title": "Pines",
+   "authors": [
+    "Blake Crouch"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10114653-L.jpg",
+   "series": "The Wayward Pines Trilogy",
+   "series_index": 1
+  },
+  {
+   "title": "The 4-Hour Body",
+   "authors": [
+    "Timothy Ferriss"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/6673523-L.jpg"
+  },
+  {
+   "title": "How to Win Friends and Influence People",
+   "authors": [
+    "Dale Carnegie"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15262530-L.jpg"
+  },
+  {
+   "title": "Broken Stars",
+   "authors": [
+    "Ken Liu"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8597941-L.jpg"
+  },
+  {
+   "title": "Contact",
+   "authors": [
+    "Carl Sagan"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/4143957-L.jpg"
+  },
+  {
+   "title": "Every Tool's a Hammer",
+   "authors": [
+    "Adam Savage"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10161033-L.jpg"
+  },
+  {
+   "title": "Supernova Era",
+   "authors": [
+    "Liu Cixin"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/14759093-L.jpg"
+  },
+  {
+   "title": "Thoughts of Marcus Aurelius",
+   "authors": [
+    "Marcus Aurelius"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/5671387-L.jpg"
+  },
+  {
+   "title": "Call Sign Chaos",
+   "authors": [
+    "Jim Mattis",
+    "Bing West"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/9242456-L.jpg"
+  },
+  {
+   "title": "Surely You're Joking, Mr. Feynman!",
+   "authors": [
+    "Richard P. Feynman"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8826086-L.jpg"
+  },
+  {
+   "title": "Forecasting: Principles and Practice",
+   "authors": [
+    "Rob Hyndman",
+    "George Athanasopoulos"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13097464-L.jpg"
+  },
+  {
+   "title": "The Making of a Manager",
+   "authors": [
+    "Julie Zhuo"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8805106-L.jpg"
+  },
+  {
+   "title": "Storytelling with Data",
+   "authors": [
+    "Cole Nussbaumer Knaflic"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/7932707-L.jpg"
+  },
+  {
+   "title": "Make Your Own Neural Network",
+   "authors": [
+    "Tariq Rashid"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/13218934-L.jpg"
+  },
+  {
+   "title": "Python for Data Analysis",
+   "authors": [
+    "Wes McKinney"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/7548132-L.jpg"
+  },
+  {
+   "title": "Functional Thinking",
+   "authors": [
+    "Neal Ford"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8513974-L.jpg"
+  },
+  {
+   "title": "American Turnaround",
+   "authors": [
+    "Edward Whitacre"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8249757-L.jpg"
+  },
+  {
+   "title": "Pitch Anything",
+   "authors": [
+    "Oren Klaff"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10021317-L.jpg"
+  },
+  {
+   "title": "Hands-On Machine Learning with Scikit-Learn and TensorFlow",
+   "authors": [
+    "Aurélien Géron"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/8509535-L.jpg"
+  },
+  {
+   "title": "The Hunt for Red October",
+   "authors": [
+    "Tom Clancy"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/15773558-L.jpg",
+   "series": "Jack Ryan",
+   "series_index": 1
+  },
+  {
+   "title": "Instant Pot Cookbook",
+   "authors": [
+    "Monet Chapin"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/10088959-L.jpg"
+  },
+  {
+   "title": "Conquerors' Pride",
+   "authors": [
+    "Timothy Zahn"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/372193-L.jpg"
+  },
+  {
+   "title": "The Holy Bible, English Standard Version",
+   "authors": [
+    "Crossway Bibles"
+   ],
+   "formats": [
+    "kindle"
+   ],
+   "status": "unread",
+   "rating": 0,
+   "note": "",
+   "genre": "",
+   "isbn": "",
+   "link": "",
+   "cover_url": "https://covers.openlibrary.org/b/id/7541463-L.jpg"
   }
  ]
 }

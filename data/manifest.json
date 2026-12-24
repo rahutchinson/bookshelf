@@ -196,6 +196,30 @@
   "spine_src": "gen",
   "spine_w": 131
  },
+ "k00f053a113": {
+  "added": "2026-12-23",
+  "color": "#c4b2b1",
+  "cover_ar": 0.7725,
+  "cover_sha1": "e2969ebd3cccd6addf67743160409525a68bc9cc",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10021317-L.jpg",
+  "spine_bg": "#fafafa",
+  "spine_fg": "#9c7778",
+  "spine_hash": "747771fa93c6b8ce9844b55198fdc77cf454fe76",
+  "spine_src": "gen",
+  "spine_w": 56
+ },
+ "k0296a44787": {
+  "added": "2026-12-23",
+  "color": "#19161f",
+  "cover_ar": 0.602,
+  "cover_sha1": "7a75bb88507484456f0edd7f814e7f30fa874c01",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15589187-L.jpg",
+  "spine_bg": "#3d3732",
+  "spine_fg": "#a89878",
+  "spine_hash": "973cb93bf529e28730522d8bfac56e7953a53396",
+  "spine_src": "gen",
+  "spine_w": 117
+ },
  "k0398b6485d": {
   "added": "",
   "color": "#060604",
@@ -207,6 +231,18 @@
   "spine_hash": "1cc849f647ab435170a535e38cb907281c3b19ca",
   "spine_src": "gen",
   "spine_w": 164
+ },
+ "k0449730399": {
+  "added": "2026-12-23",
+  "color": "#110c0c",
+  "cover_ar": 0.648,
+  "cover_sha1": "8a68950f59b0614061cb6b3683a2f952603e16b3",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10718806-L.jpg",
+  "spine_bg": "#140f0c",
+  "spine_fg": "#e3d4c0",
+  "spine_hash": "b11e68636fb86adb4a092a23ab2df0489de9fc48",
+  "spine_src": "gen",
+  "spine_w": 133
  },
  "k0486d8ece5": {
   "added": "2026-12-23",
@@ -268,6 +304,18 @@
   "spine_src": "gen",
   "spine_w": 69
  },
+ "k09f0ec5014": {
+  "added": "2026-12-23",
+  "color": "#2c2d2d",
+  "cover_ar": 0.6493,
+  "cover_sha1": "d0a4ea37f5a5f292ff2b531cc2342b7525b3d918",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8747160-L.jpg",
+  "spine_bg": "#2e3130",
+  "spine_fg": "#969264",
+  "spine_hash": "9fe43538783331754437d223329f46a05b821a05",
+  "spine_src": "gen",
+  "spine_w": 92
+ },
  "k0a6325a271": {
   "added": "2026-12-23",
   "color": "#e4d4bf",
@@ -279,6 +327,30 @@
   "spine_hash": "d46756034558c5a5061eeb9dd7e4ff4f3c8f5748",
   "spine_src": "gen",
   "spine_w": 87
+ },
+ "k0af5a95f21": {
+  "added": "2026-12-23",
+  "color": "#1f431c",
+  "cover_ar": 0.686,
+  "cover_sha1": "80fd8c47d5b42ef7fbe73789338c1ff3f2651ec8",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13097464-L.jpg",
+  "spine_bg": "#28461c",
+  "spine_fg": "#c2bc62",
+  "spine_hash": "5c652dc558beaa3e44352be0d3ac1895cd9545b9",
+  "spine_src": "gen",
+  "spine_w": 99
+ },
+ "k0b36a5b0cf": {
+  "added": "2026-12-23",
+  "color": "#160202",
+  "cover_ar": 0.658,
+  "cover_sha1": "86ed2141cb61d21ec642b5ae19e4a7d87e76abc1",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13480559-L.jpg",
+  "spine_bg": "#600c02",
+  "spine_fg": "#d39575",
+  "spine_hash": "97bc7ef2248e7ba6a52ab46e6559ce34a519418b",
+  "spine_src": "gen",
+  "spine_w": 92
  },
  "k0c74f190da": {
   "added": "2026-12-23",
@@ -303,6 +375,18 @@
   "spine_hash": "a0c0ce8c3f22114d8a4f05b88d426e626c0c8ad6",
   "spine_src": "gen",
   "spine_w": 71
+ },
+ "k0d91685234": {
+  "added": "2026-12-23",
+  "color": "#1e3130",
+  "cover_ar": 0.6358,
+  "cover_sha1": "60b1a48f93edd7545a01a3f05bd4eb8b6f828dcc",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10618463-L.jpg",
+  "spine_bg": "#6bc4d8",
+  "spine_fg": "#07100e",
+  "spine_hash": "f0537c47499d6528e66c15511ad0ffe5da7046fa",
+  "spine_src": "gen",
+  "spine_w": 84
  },
  "k0ee63ce6d8": {
   "added": "",
@@ -340,6 +424,18 @@
   "spine_src": "gen",
   "spine_w": 73
  },
+ "k11ea0b9b90": {
+  "added": "2026-12-23",
+  "color": "#151d16",
+  "cover_ar": 0.6667,
+  "cover_sha1": "430f1cb3e72fbf7729e43a3166ffe99cb4d670d2",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/4849549-L.jpg",
+  "spine_bg": "#172119",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "37a81303611e581a13ad45aa7ef797c53998f9a5",
+  "spine_src": "gen",
+  "spine_w": 30
+ },
  "k14d3733885": {
   "added": "",
   "color": "#1d6352",
@@ -351,6 +447,30 @@
   "spine_hash": "a670069df02c0c345ce576f7f183f327f14ea85e",
   "spine_src": "gen",
   "spine_w": 77
+ },
+ "k150913e28b": {
+  "added": "2026-12-23",
+  "color": "#211e57",
+  "cover_ar": 0.765,
+  "cover_sha1": "1c42b00ea7e359ce4440ef3a4951dc67a2e5e3d9",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/6673523-L.jpg",
+  "spine_bg": "#211e57",
+  "spine_fg": "#b1836f",
+  "spine_hash": "7c520e69360b1f6839746c06eebcabdd27abf90a",
+  "spine_src": "gen",
+  "spine_w": 137
+ },
+ "k17ea6b67ad": {
+  "added": "2026-12-23",
+  "color": "#f0ece1",
+  "cover_ar": 0.658,
+  "cover_sha1": "650f643c8d5ef92d81b32cee1669957288339b9b",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/9242456-L.jpg",
+  "spine_bg": "#f0ece1",
+  "spine_fg": "#0a0a08",
+  "spine_hash": "2cd2d84f2ee504d5f5e1f9a98591e0f192341cde",
+  "spine_src": "gen",
+  "spine_w": 88
  },
  "k1822ac7a48": {
   "added": "2026-12-06",
@@ -388,6 +508,18 @@
   "spine_src": "gen",
   "spine_w": 80
  },
+ "k190741b0ea": {
+  "added": "2026-12-23",
+  "color": "#dabea8",
+  "cover_ar": 0.652,
+  "cover_sha1": "b208872686fe81a07dc9c17e0c1a9b1cd38ad37a",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10209073-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#181614",
+  "spine_hash": "7020d5a731838a30069c8c441844fba8486968d5",
+  "spine_src": "gen",
+  "spine_w": 63
+ },
  "k1a0db1ab8d": {
   "added": "2026-12-23",
   "color": "#8d410a",
@@ -399,6 +531,42 @@
   "spine_hash": "e681e4f3cdfe399a1b893e3ade16fea91dd2c7a8",
   "spine_src": "gen",
   "spine_w": 75
+ },
+ "k1b38b5d1a0": {
+  "added": "2026-12-23",
+  "color": "#cecbc0",
+  "cover_ar": 0.692,
+  "cover_sha1": "4a5454e30399dd49866a256b3ca7098b906475de",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13129044-L.jpg",
+  "spine_bg": "#050404",
+  "spine_fg": "#ccc8bd",
+  "spine_hash": "db7ced5189966d1ea5b011ec2d3a657df32da031",
+  "spine_src": "gen",
+  "spine_w": 126
+ },
+ "k1bd921c0fc": {
+  "added": "2026-12-23",
+  "color": "#0caddd",
+  "cover_ar": 0.646,
+  "cover_sha1": "5551b09b871c2920c3074b0c5e323de6fd48d035",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15233971-L.jpg",
+  "spine_bg": "#29a5d8",
+  "spine_fg": "#3d3150",
+  "spine_hash": "0123e05ec533c06bc34972537cb51eed75fdea32",
+  "spine_src": "gen",
+  "spine_w": 112
+ },
+ "k1cf677d6ab": {
+  "added": "2026-12-23",
+  "color": "#040708",
+  "cover_ar": 0.65,
+  "cover_sha1": "1cfefe4ffea879ca29d980eaf1f84b45181c37f7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/11093784-L.jpg",
+  "spine_bg": "#0b1414",
+  "spine_fg": "#adc1b8",
+  "spine_hash": "de4387a7758dabe54c78a91dafd276af1fc051ff",
+  "spine_src": "gen",
+  "spine_w": 148
  },
  "k1d64bbf1aa": {
   "added": "",
@@ -424,6 +592,42 @@
   "spine_src": "gen",
   "spine_w": 89
  },
+ "k1e70878461": {
+  "added": "2026-12-23",
+  "color": "#4a6457",
+  "cover_ar": 0.6611,
+  "cover_sha1": "d1c0fc474bbeb965896410798f0648734e1d505c",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7435134-L.jpg",
+  "spine_bg": "#6b887c",
+  "spine_fg": "#141209",
+  "spine_hash": "a6ecec3ab1c00abd5df118c672586c869ead574a",
+  "spine_src": "gen",
+  "spine_w": 137
+ },
+ "k1f1c616196": {
+  "added": "2026-12-23",
+  "color": "#4d5048",
+  "cover_ar": 0.626,
+  "cover_sha1": "79620978539054577855744756c661f1a4401e1b",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10104879-L.jpg",
+  "spine_bg": "#7a7967",
+  "spine_fg": "#0e0f0e",
+  "spine_hash": "6bd6f7447dcbf4e1c2291329a6a83e349315a03e",
+  "spine_src": "gen",
+  "spine_w": 52
+ },
+ "k1f83fa2299": {
+  "added": "2026-12-23",
+  "color": "#0e0e0e",
+  "cover_ar": 0.664,
+  "cover_sha1": "1ec0fcfc41a54da20f3a81e9921e17d38df01b32",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8826086-L.jpg",
+  "spine_bg": "#505050",
+  "spine_fg": "#f1f1eb",
+  "spine_hash": "7595e3722f3a8b96ef2d7aab6c3381c78e049f42",
+  "spine_src": "gen",
+  "spine_w": 95
+ },
  "k1fbaa44cb0": {
   "added": "2026-12-08",
   "color": "#103031",
@@ -435,6 +639,30 @@
   "spine_hash": "d85e74f459f1a602e266a3bec85f63f563418258",
   "spine_src": "gen",
   "spine_w": 118
+ },
+ "k22b1020f07": {
+  "added": "2026-12-23",
+  "color": "#24415c",
+  "cover_ar": 0.64,
+  "cover_sha1": "e5a550e6270698976f396892d3aa02de150d5aef",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14759093-L.jpg",
+  "spine_bg": "#26425f",
+  "spine_fg": "#f0e6ca",
+  "spine_hash": "28754ef30077711932de826ef8ba7fb641a672de",
+  "spine_src": "gen",
+  "spine_w": 113
+ },
+ "k22bae8e468": {
+  "added": "2026-12-23",
+  "color": "#166b6d",
+  "cover_ar": 0.648,
+  "cover_sha1": "49131c2f31748f52ed34fb890e62f4646019f230",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8597941-L.jpg",
+  "spine_bg": "#6c6343",
+  "spine_fg": "#cac598",
+  "spine_hash": "030481bb8f35e7ffafc459d40467904b6126cc15",
+  "spine_src": "gen",
+  "spine_w": 130
  },
  "k233e9b4ff8": {
   "added": "2026-12-06",
@@ -472,6 +700,18 @@
   "spine_src": "gen",
   "spine_w": 111
  },
+ "k25f0081f8b": {
+  "added": "2026-12-23",
+  "color": "#7ab8cc",
+  "cover_ar": 0.666,
+  "cover_sha1": "900867e5d8823bce6bbed1d9dd7e2ee8bcb6e2f7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15105890-L.jpg",
+  "spine_bg": "#dcedee",
+  "spine_fg": "#62412c",
+  "spine_hash": "e8147fd99443e184fddfee7a53f318967e9c2bfb",
+  "spine_src": "gen",
+  "spine_w": 90
+ },
  "k25fca471d4": {
   "added": "2026-12-08",
   "color": "#ffe380",
@@ -508,6 +748,30 @@
   "spine_src": "gen",
   "spine_w": 97
  },
+ "k26ce5d8f1f": {
+  "added": "2026-12-23",
+  "color": "#b8906c",
+  "cover_ar": 0.704,
+  "cover_sha1": "e3ff4f0f80e1bded2bd6a4d5933a3c1122f136c2",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/9306435-L.jpg",
+  "spine_bg": "#d8e2e5",
+  "spine_fg": "#945e3f",
+  "spine_hash": "823ba63d69c92d688a0a618f73884fa47c1cb30a",
+  "spine_src": "gen",
+  "spine_w": 149
+ },
+ "k28615cd963": {
+  "added": "2026-12-23",
+  "color": "#223740",
+  "cover_ar": 0.55,
+  "cover_sha1": "0f28772f933ed3cf5f8876297826a7748d7cb956",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8788885-L.jpg",
+  "spine_bg": "#987c62",
+  "spine_fg": "#2b201f",
+  "spine_hash": "5578413e8ef91e62fe992e8217dfd8943aea63d7",
+  "spine_src": "gen",
+  "spine_w": 92
+ },
  "k287c68e8e8": {
   "added": "",
   "color": "#64714d",
@@ -517,6 +781,42 @@
   "spine_bg": "#10150f",
   "spine_fg": "#45b8ee",
   "spine_hash": "d8ccdb97f06f45c4e68ae7c1d58b8000b527502b",
+  "spine_src": "gen",
+  "spine_w": 81
+ },
+ "k28a9c40623": {
+  "added": "2026-12-23",
+  "color": "#5f4746",
+  "cover_ar": 0.658,
+  "cover_sha1": "da060e2d550af29dc50304cb6721c2014624ce8c",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10211392-L.jpg",
+  "spine_bg": "#602d25",
+  "spine_fg": "#f0e5d8",
+  "spine_hash": "55adb87c9fc5ecfa22907f7bfb5e1f2bb862563e",
+  "spine_src": "gen",
+  "spine_w": 93
+ },
+ "k28b9287d85": {
+  "added": "2026-12-23",
+  "color": "#605e42",
+  "cover_ar": 0.624,
+  "cover_sha1": "cc208cb7608643ac9c79fc2879d09e6c606c0263",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15162531-L.jpg",
+  "spine_bg": "#525331",
+  "spine_fg": "#b4b289",
+  "spine_hash": "3d91f801377c5344ad93afbae5b3670aefe69c2e",
+  "spine_src": "gen",
+  "spine_w": 81
+ },
+ "k2ab03b924b": {
+  "added": "2026-12-23",
+  "color": "#080707",
+  "cover_ar": 0.6358,
+  "cover_sha1": "ff7653dcd09396287d869a85c233af9073130102",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10874214-L.jpg",
+  "spine_bg": "#181614",
+  "spine_fg": "#9d9557",
+  "spine_hash": "66ac52ea91efa6b1cd3e90a931d022165e52abed",
   "spine_src": "gen",
   "spine_w": 81
  },
@@ -556,6 +856,18 @@
   "spine_src": "gen",
   "spine_w": 92
  },
+ "k2e5dfecd9c": {
+  "added": "2026-12-23",
+  "color": "#c03131",
+  "cover_ar": 0.648,
+  "cover_sha1": "c4fe036626857a2acdb476f92e99306240eca2c4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14431576-L.jpg",
+  "spine_bg": "#5a2f2a",
+  "spine_fg": "#e2c0af",
+  "spine_hash": "0d7cbb7605a91f05b8ce597abf7041ac828ec276",
+  "spine_src": "gen",
+  "spine_w": 97
+ },
  "k318d9053cd": {
   "added": "2026-12-08",
   "color": "#fa9626",
@@ -567,6 +879,18 @@
   "spine_hash": "f8ad8a392776585a4e54f2d53c1c927001e48f5b",
   "spine_src": "gen",
   "spine_w": 84
+ },
+ "k31dd5c6663": {
+  "added": "2026-12-23",
+  "color": "#cec6a0",
+  "cover_ar": 0.622,
+  "cover_sha1": "b543a1b448e0b59f35ca93f44166f05794a641d9",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/5671387-L.jpg",
+  "spine_bg": "#ccc19a",
+  "spine_fg": "#181614",
+  "spine_hash": "51b2e471decc8e55d74dea46259f47b3aab2cb40",
+  "spine_src": "gen",
+  "spine_w": 88
  },
  "k34421dd5c6": {
   "added": "2026-12-08",
@@ -604,6 +928,18 @@
   "spine_src": "gen",
   "spine_w": 93
  },
+ "k3731ec9247": {
+  "added": "2026-12-23",
+  "color": "#fecc05",
+  "cover_ar": 0.654,
+  "cover_sha1": "055e95e894322c892604ab27aba9d6c15a2c56e9",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15270056-L.jpg",
+  "spine_bg": "#fccc05",
+  "spine_fg": "#45352d",
+  "spine_hash": "a9c647735c0d5295d2f4cab40c8124a49f85dac9",
+  "spine_src": "gen",
+  "spine_w": 69
+ },
  "k3871a256bf": {
   "added": "2026-12-06",
   "color": "#654b3d",
@@ -627,6 +963,18 @@
   "spine_hash": "787295316df61f4a8c4ebfdf30071fec995b5187",
   "spine_src": "gen",
   "spine_w": 89
+ },
+ "k39481d3444": {
+  "added": "2026-12-23",
+  "color": "#bae7e7",
+  "cover_ar": 0.658,
+  "cover_sha1": "e8e84603cda8b445c96762a78907e3b8a6edd0c4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14591717-L.jpg",
+  "spine_bg": "#afe4e3",
+  "spine_fg": "#6f7294",
+  "spine_hash": "42875181c8d1a647c80a00bcef9678be492196ae",
+  "spine_src": "gen",
+  "spine_w": 112
  },
  "k3948cd36aa": {
   "added": "2026-12-06",
@@ -688,6 +1036,30 @@
   "spine_src": "gen",
   "spine_w": 92
  },
+ "k3cc67af4a2": {
+  "added": "2026-12-23",
+  "color": "#e51c24",
+  "cover_ar": 0.666,
+  "cover_sha1": "bd28fa1e64cfb5ffb82a300ce338ea161c923142",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13240199-L.jpg",
+  "spine_bg": "#e41f26",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "8677235101b77bc0a853dfb4876c7bf83791e486",
+  "spine_src": "gen",
+  "spine_w": 76
+ },
+ "k3f00517870": {
+  "added": "2026-12-23",
+  "color": "#624634",
+  "cover_ar": 0.662,
+  "cover_sha1": "a9fc995a04a0b5c415a242bc6636a4821dc67a7f",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14545976-L.jpg",
+  "spine_bg": "#56462a",
+  "spine_fg": "#ecedee",
+  "spine_hash": "7a8941a18f3d21d0b2ed901c632a5d70fa1bc126",
+  "spine_src": "gen",
+  "spine_w": 71
+ },
  "k3f1cfe2215": {
   "added": "2026-12-06",
   "color": "#120607",
@@ -736,6 +1108,18 @@
   "spine_src": "gen",
   "spine_w": 121
  },
+ "k4833b8df57": {
+  "added": "2026-12-23",
+  "color": "#010001",
+  "cover_ar": 0.666,
+  "cover_sha1": "6afb51185f55a94c4c994643f93bd21aad2d159f",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15164026-L.jpg",
+  "spine_bg": "#020202",
+  "spine_fg": "#59586f",
+  "spine_hash": "06fe762c525a4665a6dc97024e8e1310abb7373c",
+  "spine_src": "gen",
+  "spine_w": 84
+ },
  "k486042aaec": {
   "added": "2026-12-23",
   "color": "#070a0f",
@@ -759,6 +1143,18 @@
   "spine_hash": "cec853cd357c74db3affff28664e6ca0ea602f0f",
   "spine_src": "gen",
   "spine_w": 119
+ },
+ "k48f17f63ab": {
+  "added": "2026-12-23",
+  "color": "#ad2a36",
+  "cover_ar": 0.7627,
+  "cover_sha1": "eb42291fc3a6bfe28d9dd354f549c0b85b35c1f9",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8509535-L.jpg",
+  "spine_bg": "#fdfefc",
+  "spine_fg": "#bf2532",
+  "spine_hash": "616242501b8f6fd8a149dd95860a3379ab9561a7",
+  "spine_src": "gen",
+  "spine_w": 196
  },
  "k49db0ab620": {
   "added": "2026-12-08",
@@ -844,6 +1240,42 @@
   "spine_src": "gen",
   "spine_w": 71
  },
+ "k4e5a7f258f": {
+  "added": "2026-12-23",
+  "color": "#040c19",
+  "cover_ar": 0.666,
+  "cover_sha1": "c8f6a600125666f431b706277adc0b3023f8d0de",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15162483-L.jpg",
+  "spine_bg": "#182e4b",
+  "spine_fg": "#e7eada",
+  "spine_hash": "dbae751afd520fa67b253c5b86a4d940aa249216",
+  "spine_src": "gen",
+  "spine_w": 93
+ },
+ "k4ec147a601": {
+  "added": "2026-12-23",
+  "color": "#000101",
+  "cover_ar": 0.658,
+  "cover_sha1": "c96fb2187dcc5346723c05d9c02e202a60e38872",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13252876-L.jpg",
+  "spine_bg": "#010101",
+  "spine_fg": "#9c90a3",
+  "spine_hash": "5a4dd92674bbcb3b9e4286420f31c51371cda3eb",
+  "spine_src": "gen",
+  "spine_w": 74
+ },
+ "k50008df42f": {
+  "added": "2026-12-23",
+  "color": "#212153",
+  "cover_ar": 0.7302,
+  "cover_sha1": "919cb6c863e91fa18ca7f990ba7b9c471c3f7612",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13218934-L.jpg",
+  "spine_bg": "#212153",
+  "spine_fg": "#72738c",
+  "spine_hash": "4852c5e0ef3f4491505b0428c0c32226001ae985",
+  "spine_src": "gen",
+  "spine_w": 54
+ },
  "k5024f1ab0e": {
   "added": "2026-12-06",
   "color": "#bf4434",
@@ -855,6 +1287,18 @@
   "spine_hash": "39e31535fe00afc77acbb4b65aa7aab8496d7fce",
   "spine_src": "gen",
   "spine_w": 87
+ },
+ "k517ee7a0cd": {
+  "added": "2026-12-23",
+  "color": "#010116",
+  "cover_ar": 0.6021,
+  "cover_sha1": "e60075a920adcd5c2034bd0b2b41aa0fbb7e5150",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/372193-L.jpg",
+  "spine_bg": "#040114",
+  "spine_fg": "#c8dce7",
+  "spine_hash": "e75e6e43bc012579115acc5ff13ecec3429e6779",
+  "spine_src": "gen",
+  "spine_w": 106
  },
  "k53f6965709": {
   "added": "2026-12-06",
@@ -904,6 +1348,18 @@
   "spine_src": "gen",
   "spine_w": 102
  },
+ "k5cac92b135": {
+  "added": "2026-12-23",
+  "color": "#0380ba",
+  "cover_ar": 0.666,
+  "cover_sha1": "e879727da5afdbf83bc930a019f452b5f419a75e",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/6298061-L.jpg",
+  "spine_bg": "#3093bb",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "9b13b2eb6e10298dcc624744561759a287c55e81",
+  "spine_src": "gen",
+  "spine_w": 143
+ },
  "k5cded0159e": {
   "added": "2026-12-08",
   "color": "#533b27",
@@ -939,6 +1395,18 @@
   "spine_hash": "f8e9a8f76330781cb93bdab6e892e516da370dc1",
   "spine_src": "gen",
   "spine_w": 75
+ },
+ "k6024a73839": {
+  "added": "2026-12-23",
+  "color": "#252842",
+  "cover_ar": 0.55,
+  "cover_sha1": "db2e0ea95f49958e32202c9444329e7d7555e6c2",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8443364-L.jpg",
+  "spine_bg": "#3a3a58",
+  "spine_fg": "#e0dedf",
+  "spine_hash": "576e1ad9154edef69c7952ad86d60ac1e12156e3",
+  "spine_src": "gen",
+  "spine_w": 92
  },
  "k6097f897bd": {
   "added": "2026-12-08",
@@ -987,6 +1455,66 @@
   "spine_hash": "373b695bf7b8ff8fe2c67d1fe24bcdf0cee6d2e7",
   "spine_src": "gen",
   "spine_w": 110
+ },
+ "k65a8b8fb2a": {
+  "added": "2026-12-23",
+  "color": "#140525",
+  "cover_ar": 0.666,
+  "cover_sha1": "7a74637a5299968f526ee52496e78e89af3500f7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15162502-L.jpg",
+  "spine_bg": "#b6276b",
+  "spine_fg": "#080205",
+  "spine_hash": "0f7c4282e0a2f2a33f747db361b3de935c70737c",
+  "spine_src": "gen",
+  "spine_w": 24
+ },
+ "k66c457df7f": {
+  "added": "2026-12-23",
+  "color": "#0e0c09",
+  "cover_ar": 0.648,
+  "cover_sha1": "5847c032ba3e008b821c58013dc86771fca37a52",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8802134-L.jpg",
+  "spine_bg": "#353229",
+  "spine_fg": "#d9d1b8",
+  "spine_hash": "0fda6bbf69a4f619fefa1a77afb2e86efd4fb72f",
+  "spine_src": "gen",
+  "spine_w": 125
+ },
+ "k676a592cde": {
+  "added": "2026-12-23",
+  "color": "#020001",
+  "cover_ar": 0.5981,
+  "cover_sha1": "66b97c2a36cb53ae8ee70ac3ef0a6ea95143b494",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/4143957-L.jpg",
+  "spine_bg": "#060403",
+  "spine_fg": "#eff5ea",
+  "spine_hash": "18971e77d0fd2237485f17436b5771f83c8db748",
+  "spine_src": "gen",
+  "spine_w": 116
+ },
+ "k68b614e8aa": {
+  "added": "2026-12-23",
+  "color": "#11234b",
+  "cover_ar": 0.66,
+  "cover_sha1": "e1856538b17689c37be91c45035608c9aa3ab098",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14794940-L.jpg",
+  "spine_bg": "#12254c",
+  "spine_fg": "#7a8080",
+  "spine_hash": "3ebec8972aba3aa2e4be4a23e46acb1c144081fd",
+  "spine_src": "gen",
+  "spine_w": 116
+ },
+ "k69b6c80ea6": {
+  "added": "2026-12-23",
+  "color": "#8c7770",
+  "cover_ar": 0.664,
+  "cover_sha1": "f53963a9a417acb577feec731943f8215814244d",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14834693-L.jpg",
+  "spine_bg": "#ecece9",
+  "spine_fg": "#482a29",
+  "spine_hash": "928a7fd31ecbab26a02b1e154479a1291b7109ea",
+  "spine_src": "gen",
+  "spine_w": 151
  },
  "k6a4773ab46": {
   "added": "2026-12-06",
@@ -1048,6 +1576,42 @@
   "spine_src": "gen",
   "spine_w": 64
  },
+ "k70539feabf": {
+  "added": "2026-12-23",
+  "color": "#383653",
+  "cover_ar": 0.6095,
+  "cover_sha1": "436b5ee64514376f5efa673bd01cb016ada8aa6a",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/4671864-L.jpg",
+  "spine_bg": "#383a63",
+  "spine_fg": "#c6c9d7",
+  "spine_hash": "1d6fc5be89d672727aa62d9662e32392b94b4505",
+  "spine_src": "gen",
+  "spine_w": 132
+ },
+ "k717504a067": {
+  "added": "2026-12-23",
+  "color": "#015a6e",
+  "cover_ar": 1.0,
+  "cover_sha1": "5d1f413c54448ddc60b90c4d57ad24f5794ee8f2",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7989984-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#01566c",
+  "spine_hash": "d83d26335e3cf78517dfdf5968a1d4f11eb793f0",
+  "spine_src": "gen",
+  "spine_w": 37
+ },
+ "k722c79e15f": {
+  "added": "2026-12-23",
+  "color": "#96407e",
+  "cover_ar": 0.7775,
+  "cover_sha1": "6c59b54df8da202575d291d191a838b2c41dfe14",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8513974-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#a53887",
+  "spine_hash": "7d9564be3dd29d478cd80d51052d65b3a4b6d11d",
+  "spine_src": "gen",
+  "spine_w": 46
+ },
  "k7230e005e1": {
   "added": "2026-12-06",
   "color": "#26294c",
@@ -1083,6 +1647,18 @@
   "spine_hash": "14a1553629228fcbdd2726167911e38ebe68e4f7",
   "spine_src": "gen",
   "spine_w": 87
+ },
+ "k76858be407": {
+  "added": "2026-12-23",
+  "color": "#5c3ff0",
+  "cover_ar": 0.666,
+  "cover_sha1": "54647d29b62cea1b9d0a454b3cf58212a5d78975",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15108928-L.jpg",
+  "spine_bg": "#f14c74",
+  "spine_fg": "#dbe0e4",
+  "spine_hash": "4417f5907359c9f2dfb386c2fe0b8fdb121e1f15",
+  "spine_src": "gen",
+  "spine_w": 101
  },
  "k7cbf264483": {
   "added": "2026-12-23",
@@ -1156,6 +1732,18 @@
   "spine_src": "gen",
   "spine_w": 89
  },
+ "k81009c56f6": {
+  "added": "2026-12-23",
+  "color": "#ff8c59",
+  "cover_ar": 0.666,
+  "cover_sha1": "bf2180130d49e751916108ae786c58e1f77d12f4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10476782-L.jpg",
+  "spine_bg": "#ff8c59",
+  "spine_fg": "#181614",
+  "spine_hash": "5aaa72cce4b2b23ce92ba98079158b1bad2d134c",
+  "spine_src": "gen",
+  "spine_w": 117
+ },
  "k8160655110": {
   "added": "",
   "color": "#2d2b28",
@@ -1168,17 +1756,17 @@
   "spine_src": "gen",
   "spine_w": 229
  },
- "k84bd40c24c": {
-  "added": "",
-  "color": "#182a1c",
-  "cover_ar": 0.648,
-  "cover_sha1": "ef9a713ce164133f5be0466d72eff094f3f9d652",
-  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg",
-  "spine_bg": "#0f2c14",
-  "spine_fg": "#ffffff",
-  "spine_hash": "0a04e45a2cde826324b942fa252ea0fded845d80",
+ "k853e470e68": {
+  "added": "2026-12-23",
+  "color": "#b35049",
+  "cover_ar": 0.654,
+  "cover_sha1": "dd948be15755dd3cdc5b88778463462b6806320a",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10873906-L.jpg",
+  "spine_bg": "#825f52",
+  "spine_fg": "#d7d0a2",
+  "spine_hash": "1b81946f8836e9dd8ec0bdfd020e1c646216fd28",
   "spine_src": "gen",
-  "spine_w": 158
+  "spine_w": 100
  },
  "k8659947e9d": {
   "added": "",
@@ -1204,6 +1792,30 @@
   "spine_src": "gen",
   "spine_w": 57
  },
+ "k882bb21b51": {
+  "added": "2026-12-23",
+  "color": "#9acada",
+  "cover_ar": 0.624,
+  "cover_sha1": "24349385bb0ac7bc3aa22ed66311320e856e119b",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15134455-L.jpg",
+  "spine_bg": "#9ecddc",
+  "spine_fg": "#29385b",
+  "spine_hash": "57778c410e08e3497076e6298853d2b45a4ea920",
+  "spine_src": "gen",
+  "spine_w": 140
+ },
+ "k89cefa692a": {
+  "added": "2026-12-23",
+  "color": "#010102",
+  "cover_ar": 0.676,
+  "cover_sha1": "c208b9a5c9b5406186b6a86ec2f2e3f5a49152ad",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13008483-L.jpg",
+  "spine_bg": "#010101",
+  "spine_fg": "#bbb4ab",
+  "spine_hash": "c04f0ff184579933feb290f6ddd3459423370819",
+  "spine_src": "gen",
+  "spine_w": 45
+ },
  "k8a3bd1a264": {
   "added": "2026-12-06",
   "color": "#d8d7d7",
@@ -1227,6 +1839,18 @@
   "spine_hash": "e956d2eeca5b978aab4900f673eb226bf58d0df3",
   "spine_src": "gen",
   "spine_w": 62
+ },
+ "k8c591aff96": {
+  "added": "2026-12-23",
+  "color": "#2f1411",
+  "cover_ar": 0.6232,
+  "cover_sha1": "0396ba7de63bc9b0dd0dcf29730af39fd2c4bc67",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/95742-L.jpg",
+  "spine_bg": "#716661",
+  "spine_fg": "#f5edcd",
+  "spine_hash": "f6b0eeadc21dadf8549d1bfa6c2a5ce9390bba60",
+  "spine_src": "gen",
+  "spine_w": 71
  },
  "k8d3fa1d2dd": {
   "added": "",
@@ -1276,6 +1900,30 @@
   "spine_src": "gen",
   "spine_w": 149
  },
+ "k95f1f3d86b": {
+  "added": "2026-12-23",
+  "color": "#080504",
+  "cover_ar": 0.7563,
+  "cover_sha1": "bafb49b99192b6985c96a8d16119ca41c49e2a92",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14949057-L.jpg",
+  "spine_bg": "#110d0c",
+  "spine_fg": "#3894b2",
+  "spine_hash": "df0b0554f8782d5b3ecc4dbe9d8b3b0d7a2c99a5",
+  "spine_src": "gen",
+  "spine_w": 85
+ },
+ "k97f4dff635": {
+  "added": "2026-12-23",
+  "color": "#215081",
+  "cover_ar": 0.65,
+  "cover_sha1": "21f96774e480797aa6a97448d7bfa4bb7226ebe4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15127690-L.jpg",
+  "spine_bg": "#e0c4ab",
+  "spine_fg": "#06437b",
+  "spine_hash": "b30ccf0db533e66d716496cd4df47ae54ff6bcae",
+  "spine_src": "gen",
+  "spine_w": 105
+ },
  "k98366d0270": {
   "added": "2026-12-08",
   "color": "#c02d3a",
@@ -1324,6 +1972,18 @@
   "spine_src": "gen",
   "spine_w": 31
  },
+ "k9910aab892": {
+  "added": "2026-12-23",
+  "color": "#6d533a",
+  "cover_ar": 0.8,
+  "cover_sha1": "21fd5eca3312731a8d5880779c2592a1bcc14541",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10088959-L.jpg",
+  "spine_bg": "#0e0e0d",
+  "spine_fg": "#eddcc2",
+  "spine_hash": "7c9feea96ac72b3aeef9a4a843e220ed8329d93a",
+  "spine_src": "gen",
+  "spine_w": 36
+ },
  "k9986cc627a": {
   "added": "2026-12-06",
   "color": "#3e403f",
@@ -1348,6 +2008,18 @@
   "spine_src": "gen",
   "spine_w": 210
  },
+ "k9e69dc7b9e": {
+  "added": "2026-12-23",
+  "color": "#ae2e42",
+  "cover_ar": 0.76,
+  "cover_sha1": "cce1372332a30bbdcc382fd0063e415e2f11b29f",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7548132-L.jpg",
+  "spine_bg": "#fcfcfc",
+  "spine_fg": "#ab243a",
+  "spine_hash": "17fbca75a2e8c0f2c978ae0c81fc3ed1aa15f3ea",
+  "spine_src": "gen",
+  "spine_w": 117
+ },
  "k9f0507f150": {
   "added": "2026-12-08",
   "color": "#b5303d",
@@ -1359,6 +2031,18 @@
   "spine_hash": "5b877635100de570c936cca7ef9cce1666c687b3",
   "spine_src": "gen",
   "spine_w": 63
+ },
+ "ka3c5c6b9e8": {
+  "added": "2026-12-23",
+  "color": "#171511",
+  "cover_ar": 0.624,
+  "cover_sha1": "c8a768db8c9e4451f7702753b7737ba14f449b20",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/14324535-L.jpg",
+  "spine_bg": "#32342a",
+  "spine_fg": "#9ba292",
+  "spine_hash": "6eac51e1a1d8ff4450949c363947d416994729a2",
+  "spine_src": "gen",
+  "spine_w": 58
  },
  "ka3cc82cc31": {
   "added": "2026-12-23",
@@ -1396,6 +2080,18 @@
   "spine_src": "gen",
   "spine_w": 115
  },
+ "ka65786cac3": {
+  "added": "2026-12-23",
+  "color": "#e565a4",
+  "cover_ar": 0.624,
+  "cover_sha1": "4109bc14bdcd4e9b4cb824bfca2d3dce4fd14003",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13195225-L.jpg",
+  "spine_bg": "#fad6df",
+  "spine_fg": "#dd318d",
+  "spine_hash": "7704e372ae55083898bd66c974829b26299232ee",
+  "spine_src": "gen",
+  "spine_w": 153
+ },
  "ka6e802ebfa": {
   "added": "2026-12-06",
   "color": "#cf302d",
@@ -1431,6 +2127,18 @@
   "spine_hash": "3b718b71a9cbfee4a3d04f9ee142cc4aa640c008",
   "spine_src": "gen",
   "spine_w": 84
+ },
+ "kab88b18eee": {
+  "added": "2026-12-23",
+  "color": "#ff825a",
+  "cover_ar": 0.6633,
+  "cover_sha1": "227f8fdab53dee8fbf5ac4a815d0dae56a5aaa00",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/12725772-L.jpg",
+  "spine_bg": "#ff825a",
+  "spine_fg": "#181614",
+  "spine_hash": "9f424f96b095fd7942d66fe7fd37e68d4489c8b1",
+  "spine_src": "gen",
+  "spine_w": 125
  },
  "kafccfc8016": {
   "added": "2026-12-08",
@@ -1468,6 +2176,42 @@
   "spine_src": "gen",
   "spine_w": 97
  },
+ "kb35599d587": {
+  "added": "2026-12-23",
+  "color": "#080b13",
+  "cover_ar": 0.6506,
+  "cover_sha1": "a86fd4cff04771ea2bcdacca6942772668dbb145",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15098528-L.jpg",
+  "spine_bg": "#1d2048",
+  "spine_fg": "#e6e5e3",
+  "spine_hash": "c81b8767f2d197e1c64767115ad12480fc222529",
+  "spine_src": "gen",
+  "spine_w": 100
+ },
+ "kb3d011fb8e": {
+  "added": "2026-12-23",
+  "color": "#72c5cd",
+  "cover_ar": 0.662,
+  "cover_sha1": "5ea6bb651bcfdcd1b44548efb34220182cb0cc20",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8805106-L.jpg",
+  "spine_bg": "#72c5cd",
+  "spine_fg": "#4d7377",
+  "spine_hash": "46e6c21f8c2ab7218a89d742fad8f38ccea1f538",
+  "spine_src": "gen",
+  "spine_w": 85
+ },
+ "kb4dea6faef": {
+  "added": "2026-12-23",
+  "color": "#0e0604",
+  "cover_ar": 0.624,
+  "cover_sha1": "b116a076a92839e8d069f51f79058bb44342e116",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15154430-L.jpg",
+  "spine_bg": "#231110",
+  "spine_fg": "#9c937a",
+  "spine_hash": "3909940d63f26ff74041176ac70689c6398a862a",
+  "spine_src": "gen",
+  "spine_w": 71
+ },
  "kb5ff404041": {
   "added": "2026-12-23",
   "color": "#000009",
@@ -1504,6 +2248,30 @@
   "spine_src": "gen",
   "spine_w": 158
  },
+ "kbbb89431f1": {
+  "added": "2026-12-23",
+  "color": "#69342b",
+  "cover_ar": 0.658,
+  "cover_sha1": "0e84dc5dc2ba79f8dfc8cf06fc15aacee9692ca2",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/12113148-L.jpg",
+  "spine_bg": "#411610",
+  "spine_fg": "#d2bdaf",
+  "spine_hash": "2336256ff7b907ec7d9ae41bd072ad88c2ff0dfc",
+  "spine_src": "gen",
+  "spine_w": 117
+ },
+ "kbc61bb2c0d": {
+  "added": "2026-12-23",
+  "color": "#200a06",
+  "cover_ar": 0.6653,
+  "cover_sha1": "6c43d310b6103e5cc2dc20301ce17848f71949cd",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/12750210-L.jpg",
+  "spine_bg": "#310e04",
+  "spine_fg": "#bfc8e5",
+  "spine_hash": "05a4807cab59701039abcafe673c9c63c1337b02",
+  "spine_src": "gen",
+  "spine_w": 80
+ },
  "kbda020a50d": {
   "added": "2026-12-06",
   "color": "#2a2924",
@@ -1515,6 +2283,18 @@
   "spine_hash": "1409fccfd3f7f270f227f88742920ab8f4edfb2a",
   "spine_src": "gen",
   "spine_w": 100
+ },
+ "kbda60c031e": {
+  "added": "2026-12-23",
+  "color": "#ad0119",
+  "cover_ar": 0.5675,
+  "cover_sha1": "38d62d61ebb3670401cb4baef1b4d37edb0d56bf",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15773558-L.jpg",
+  "spine_bg": "#ad0119",
+  "spine_fg": "#f1ded4",
+  "spine_hash": "cf602f924d34aa90c01b5635e6be19e00d2e7e74",
+  "spine_src": "gen",
+  "spine_w": 127
  },
  "kbdb0919655": {
   "added": "",
@@ -1539,6 +2319,18 @@
   "spine_hash": "78c0f32d205cfa9ae0d84e3a45dd31af60ea2f2a",
   "spine_src": "gen",
   "spine_w": 71
+ },
+ "kc2809785f7": {
+  "added": "2026-12-23",
+  "color": "#665454",
+  "cover_ar": 0.7484,
+  "cover_sha1": "58454d8deac351e9e7ae466271df6a0399647b32",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13088574-L.jpg",
+  "spine_bg": "#959595",
+  "spine_fg": "#442729",
+  "spine_hash": "3a96a1e0cc3f3731181032b2abedfb251c68153a",
+  "spine_src": "gen",
+  "spine_w": 321
  },
  "kc3c48987b7": {
   "added": "2026-12-08",
@@ -1576,6 +2368,18 @@
   "spine_src": "gen",
   "spine_w": 81
  },
+ "kc9a8db2854": {
+  "added": "2026-12-23",
+  "color": "#f3e096",
+  "cover_ar": 0.64,
+  "cover_sha1": "a03bc95c471d26b68a20e36d79cc0bd229b5c822",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/666661-L.jpg",
+  "spine_bg": "#fefefd",
+  "spine_fg": "#9f6b68",
+  "spine_hash": "25b2df214adc93a8add5400c91130abae346b35a",
+  "spine_src": "gen",
+  "spine_w": 31
+ },
  "kcaaa0bcd3b": {
   "added": "2026-12-11",
   "color": "#0195d5",
@@ -1587,6 +2391,30 @@
   "spine_hash": "92402e34076eef41facd0bf3dd0f1659f1d5f0d4",
   "spine_src": "gen",
   "spine_w": 61
+ },
+ "kcab301053c": {
+  "added": "2026-12-23",
+  "color": "#88847d",
+  "cover_ar": 0.594,
+  "cover_sha1": "6de9702fc2a05de43a70cdd4d3f9a2b7550eca52",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8249757-L.jpg",
+  "spine_bg": "#faf1e8",
+  "spine_fg": "#6a665f",
+  "spine_hash": "95820ec134eafc01cbccd8ee004abbce8e3ec80a",
+  "spine_src": "gen",
+  "spine_w": 83
+ },
+ "kcb3ccb86d1": {
+  "added": "2026-12-23",
+  "color": "#0a0808",
+  "cover_ar": 0.628,
+  "cover_sha1": "5636b21204b7f88b58314d4a4e8157960ab355aa",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13010167-L.jpg",
+  "spine_bg": "#23191c",
+  "spine_fg": "#938f87",
+  "spine_hash": "52bad13fca47e0e4ec53c279977bb09d75b5d071",
+  "spine_src": "gen",
+  "spine_w": 53
  },
  "kcb486ebe62": {
   "added": "2026-12-08",
@@ -1609,6 +2437,18 @@
   "spine_bg": "#0032df",
   "spine_fg": "#cbd2db",
   "spine_hash": "2d64da4f21154073cb68bbffb845b1986561cc2a",
+  "spine_src": "gen",
+  "spine_w": 100
+ },
+ "kce427a3d4f": {
+  "added": "2026-12-23",
+  "color": "#031321",
+  "cover_ar": 0.6655,
+  "cover_sha1": "560bd4837de9246806154ac85698fd8c2e2986ce",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13147026-L.jpg",
+  "spine_bg": "#050f1d",
+  "spine_fg": "#b4b6b4",
+  "spine_hash": "aea9e769f635512c878986bf78013c46a9d4de45",
   "spine_src": "gen",
   "spine_w": 100
  },
@@ -1636,6 +2476,18 @@
   "spine_src": "gen",
   "spine_w": 59
  },
+ "kd212712151": {
+  "added": "2026-12-23",
+  "color": "#755b56",
+  "cover_ar": 0.6568,
+  "cover_sha1": "2bd631e48515ffc16fecdc49e864c490213dcff6",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/94958-L.jpg",
+  "spine_bg": "#f1f1ef",
+  "spine_fg": "#4b4945",
+  "spine_hash": "192436834acf938eaee3c80ac6555d048965b52c",
+  "spine_src": "gen",
+  "spine_w": 50
+ },
  "kd3cfda565b": {
   "added": "2026-12-06",
   "color": "#b3bbae",
@@ -1659,6 +2511,18 @@
   "spine_hash": "c7aeff31b8c1c58a674efe3503b3dd20209ecfe0",
   "spine_src": "gen",
   "spine_w": 109
+ },
+ "kd42bf51349": {
+  "added": "2026-12-23",
+  "color": "#010209",
+  "cover_ar": 0.664,
+  "cover_sha1": "578b0182cf2d701cc1532142809bb701de9a7ef7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/13472608-L.jpg",
+  "spine_bg": "#070f1c",
+  "spine_fg": "#c4c8cb",
+  "spine_hash": "34b4779e5cdaade4f2a59b5dbee883a8bf04fd00",
+  "spine_src": "gen",
+  "spine_w": 72
  },
  "kd43403f62f": {
   "added": "2026-12-06",
@@ -1696,6 +2560,18 @@
   "spine_src": "gen",
   "spine_w": 45
  },
+ "kd5c5152b47": {
+  "added": "2026-12-23",
+  "color": "#bf6637",
+  "cover_ar": 0.648,
+  "cover_sha1": "eca766f45ca23f7e4c76d6364fe3f8f922ffcbda",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10463004-L.jpg",
+  "spine_bg": "#8c675c",
+  "spine_fg": "#c8b9ad",
+  "spine_hash": "f8565ed0bee09d673ada91e476ef3c480e9f7a18",
+  "spine_src": "gen",
+  "spine_w": 67
+ },
  "kd7c2377e0a": {
   "added": "2026-12-23",
   "color": "#1d232b",
@@ -1707,6 +2583,18 @@
   "spine_hash": "290c39c8b3ca9a4379a0bda953783cb288077d22",
   "spine_src": "gen",
   "spine_w": 94
+ },
+ "kd94ce06e29": {
+  "added": "2026-12-23",
+  "color": "#1b1c1c",
+  "cover_ar": 0.628,
+  "cover_sha1": "26509c0e8444ee1aec45e950bdc8678beed2bc02",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/12013488-L.jpg",
+  "spine_bg": "#1f1f20",
+  "spine_fg": "#d8dede",
+  "spine_hash": "73c100fcd8423ebed14ea628c761780d5beb3fbe",
+  "spine_src": "gen",
+  "spine_w": 46
  },
  "kd9b65e8e44": {
   "added": "2026-12-06",
@@ -1727,6 +2615,18 @@
   "spine_hash": "786fafffbb8505a95209ab73cce8d27111c53427",
   "spine_src": "gen",
   "spine_w": 89
+ },
+ "kdd383a3d76": {
+  "added": "2026-12-23",
+  "color": "#bec3cc",
+  "cover_ar": 0.7965,
+  "cover_sha1": "e61576ba35af89c010e73619045619ac4f8afb91",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7932707-L.jpg",
+  "spine_bg": "#f6f6f7",
+  "spine_fg": "#858da0",
+  "spine_hash": "106ab7aff0773cf236100b55c95e868310660dda",
+  "spine_src": "gen",
+  "spine_w": 69
  },
  "kdd83dd6c72": {
   "added": "",
@@ -1752,6 +2652,18 @@
   "spine_src": "gen",
   "spine_w": 62
  },
+ "kdef69b392a": {
+  "added": "2026-12-23",
+  "color": "#010504",
+  "cover_ar": 0.614,
+  "cover_sha1": "8f811bb395d71f63eaa409288c9a2bc924ff60e8",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/380332-L.jpg",
+  "spine_bg": "#060908",
+  "spine_fg": "#aeba74",
+  "spine_hash": "379e8e47ff6736164dc10754980a782a8c12a140",
+  "spine_src": "gen",
+  "spine_w": 132
+ },
  "kdf1251c377": {
   "added": "2026-12-06",
   "color": "#fd2a30",
@@ -1763,6 +2675,30 @@
   "spine_hash": "4d15f6af88ebf57cfa69f4274e28581106ebcc15",
   "spine_src": "gen",
   "spine_w": 99
+ },
+ "ke140791792": {
+  "added": "2026-12-23",
+  "color": "#613f5d",
+  "cover_ar": 0.666,
+  "cover_sha1": "e7ae1b81ccd5e2bb39b1ddd7d421092b19a12010",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/11203708-L.jpg",
+  "spine_bg": "#ac6b68",
+  "spine_fg": "#f6c8a2",
+  "spine_hash": "531b740215b769ee0cb60fccd66eb3ebcb368692",
+  "spine_src": "gen",
+  "spine_w": 55
+ },
+ "ke33d223b88": {
+  "added": "2026-12-23",
+  "color": "#b5c2c4",
+  "cover_ar": 0.606,
+  "cover_sha1": "0e263bb2ec92850f802c24c382de82c674f101b4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15262530-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#728588",
+  "spine_hash": "fff79aa89cf94bac114ac07bf2eff6b64a567fb6",
+  "spine_src": "gen",
+  "spine_w": 78
  },
  "ke3498ae8ad": {
   "added": "2026-12-23",
@@ -1800,6 +2736,30 @@
   "spine_src": "gen",
   "spine_w": 65
  },
+ "ke494d94b57": {
+  "added": "2026-12-23",
+  "color": "#e7e6d7",
+  "cover_ar": 0.656,
+  "cover_sha1": "27a595bfa9e8266d3edf03dc7d3f976606bc23e4",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10161033-L.jpg",
+  "spine_bg": "#eee8d8",
+  "spine_fg": "#785e5a",
+  "spine_hash": "e6e9f9dfa4117716c5d130dbee91ff2ebbb2f2e8",
+  "spine_src": "gen",
+  "spine_w": 88
+ },
+ "ke6a396fe7a": {
+  "added": "2026-12-23",
+  "color": "#76a5a1",
+  "cover_ar": 0.72,
+  "cover_sha1": "43721283192678f742a6dc91201fdea6732bea02",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/7541463-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#75a4a0",
+  "spine_hash": "1addbfc2ba53ce2dca7177e0e0d821baa40501d8",
+  "spine_src": "gen",
+  "spine_w": 93
+ },
  "ke74fe79494": {
   "added": "2026-12-08",
   "color": "#545250",
@@ -1824,6 +2784,30 @@
   "spine_src": "gen",
   "spine_w": 171
  },
+ "ke7de93ad8a": {
+  "added": "2026-12-23",
+  "color": "#563f21",
+  "cover_ar": 0.6453,
+  "cover_sha1": "c17e4dbcdaf3180e0b9b778e10b9094db6c141f7",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/9423954-L.jpg",
+  "spine_bg": "#767938",
+  "spine_fg": "#f8f6ed",
+  "spine_hash": "128dfe7c8062009f4df42b4f92d00139d9703828",
+  "spine_src": "gen",
+  "spine_w": 91
+ },
+ "ke8334024e6": {
+  "added": "2026-12-23",
+  "color": "#1d1e22",
+  "cover_ar": 0.654,
+  "cover_sha1": "be6e4c6922ff95187c41d9dd14f9e1fa22023eba",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/11326818-L.jpg",
+  "spine_bg": "#79787a",
+  "spine_fg": "#27272b",
+  "spine_hash": "1036127bb56323fc3df66e8b9a4212b6a5f4a14d",
+  "spine_src": "gen",
+  "spine_w": 137
+ },
  "kea698e9473": {
   "added": "2026-12-08",
   "spine_bg": "#3a3c46",
@@ -1831,6 +2815,30 @@
   "spine_hash": "451341d3aa9a14e2831ad5ddc37022eadf004069",
   "spine_src": "gen",
   "spine_w": 75
+ },
+ "kebf305dcf0": {
+  "added": "2026-12-23",
+  "color": "#1e0405",
+  "cover_ar": 0.626,
+  "cover_sha1": "46270f9bfccc941ebdef65e34f9b88164c7cf68c",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10469291-L.jpg",
+  "spine_bg": "#810b0a",
+  "spine_fg": "#f4ca59",
+  "spine_hash": "342c7983d0c4c893b5ac53baa46eb1e6782afede",
+  "spine_src": "gen",
+  "spine_w": 119
+ },
+ "kec592fb25d": {
+  "added": "2026-12-23",
+  "color": "#182a1c",
+  "cover_ar": 0.648,
+  "cover_sha1": "ef9a713ce164133f5be0466d72eff094f3f9d652",
+  "cover_src": "url:https://images-na.ssl-images-amazon.com/images/I/41eJPwE6BDL.jpg",
+  "spine_bg": "#0f2c14",
+  "spine_fg": "#ffffff",
+  "spine_hash": "0a0ae6c9b3c05b74e663ff9086b1620d0efe1893",
+  "spine_src": "gen",
+  "spine_w": 158
  },
  "kece4510f5d": {
   "added": "2026-12-23",
@@ -1844,6 +2852,18 @@
   "spine_src": "gen",
   "spine_w": 55
  },
+ "ked181f3423": {
+  "added": "2026-12-23",
+  "color": "#65be02",
+  "cover_ar": 0.662,
+  "cover_sha1": "90ccd81e7468e17aa1a526c52d496251c4ce2894",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/8452721-L.jpg",
+  "spine_bg": "#65be02",
+  "spine_fg": "#6b5432",
+  "spine_hash": "52090fc74c7efb05d9f6a489044bc86a99efc98f",
+  "spine_src": "gen",
+  "spine_w": 82
+ },
  "kefe856413f": {
   "added": "2026-12-23",
   "color": "#010101",
@@ -1856,6 +2876,18 @@
   "spine_src": "gen",
   "spine_w": 53
  },
+ "kf06a112410": {
+  "added": "2026-12-23",
+  "color": "#061016",
+  "cover_ar": 0.626,
+  "cover_sha1": "9ebc7707eef0a8d374e5686d2cc3f6038ecfb509",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/11541266-L.jpg",
+  "spine_bg": "#061319",
+  "spine_fg": "#7eb0b9",
+  "spine_hash": "2fa1323a860b7ac1f8053b6e0c89d78576eea2b5",
+  "spine_src": "gen",
+  "spine_w": 111
+ },
  "kf22eba28d5": {
   "added": "2026-12-08",
   "color": "#3d6e9f",
@@ -1867,6 +2899,18 @@
   "spine_hash": "f8699240797ff13bfb6da344ed2cc19713b129b1",
   "spine_src": "gen",
   "spine_w": 70
+ },
+ "kf2fe1530f0": {
+  "added": "2026-12-23",
+  "color": "#080709",
+  "cover_ar": 0.624,
+  "cover_sha1": "ebeca05d58a241c36732f32c2394a65bb309f8af",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/15644961-L.jpg",
+  "spine_bg": "#060606",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "178c355a15d3db37d2e4366e6410ae1a7fd937a0",
+  "spine_src": "gen",
+  "spine_w": 95
  },
  "kf3887c8f28": {
   "added": "2026-12-08",
@@ -1928,6 +2972,18 @@
   "spine_src": "gen",
   "spine_w": 104
  },
+ "kf77b05b10b": {
+  "added": "2026-12-23",
+  "color": "#090a0a",
+  "cover_ar": 1.0,
+  "cover_sha1": "c84572df8c8f141a9476620245928e51f51a531b",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/5732007-L.jpg",
+  "spine_bg": "#ffffff",
+  "spine_fg": "#090908",
+  "spine_hash": "fe6912ff7f7c60d41aefc27060c5269a72c06706",
+  "spine_src": "gen",
+  "spine_w": 120
+ },
  "kf885bb5f89": {
   "added": "2026-12-08",
   "color": "#3d8243",
@@ -1952,6 +3008,18 @@
   "spine_src": "gen",
   "spine_w": 71
  },
+ "kfb1ab60e53": {
+  "added": "2026-12-23",
+  "color": "#9dd0e1",
+  "cover_ar": 0.706,
+  "cover_sha1": "3b48e71777590bd370fd18e9b059cd90e0a2a31b",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/11300391-L.jpg",
+  "spine_bg": "#9dd0e1",
+  "spine_fg": "#566d73",
+  "spine_hash": "8f8c400413c78d824dda958a35843c726919333c",
+  "spine_src": "gen",
+  "spine_w": 59
+ },
  "kfc21d68b4e": {
   "added": "2026-12-23",
   "color": "#020101",
@@ -1963,6 +3031,54 @@
   "spine_hash": "c341679dacddc01fe33d44ceef60aa269a717bbf",
   "spine_src": "gen",
   "spine_w": 76
+ },
+ "kfd5700d9d5": {
+  "added": "2026-12-23",
+  "color": "#2a271d",
+  "cover_ar": 0.6526,
+  "cover_sha1": "8dcd0364c5c68944ceb566a49e2bfa55fee866df",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/9426689-L.jpg",
+  "spine_bg": "#363224",
+  "spine_fg": "#a49d6c",
+  "spine_hash": "03236b621ef93382011564ca52d7811a03c2ca44",
+  "spine_src": "gen",
+  "spine_w": 90
+ },
+ "kfe0005939b": {
+  "added": "2026-12-23",
+  "color": "#000001",
+  "cover_ar": 0.65,
+  "cover_sha1": "a72525d143dcad5ee000b517b715e2224f770917",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10419780-L.jpg",
+  "spine_bg": "#020205",
+  "spine_fg": "#76b8cb",
+  "spine_hash": "f544c99b793902d36af781c6d0827cd84f27ee1d",
+  "spine_src": "gen",
+  "spine_w": 233
+ },
+ "kfe771dc1d9": {
+  "added": "2026-12-23",
+  "color": "#e74b2f",
+  "cover_ar": 0.65,
+  "cover_sha1": "82f7f160e873b16de960e47fba30fabd14479b16",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10648686-L.jpg",
+  "spine_bg": "#e64b2f",
+  "spine_fg": "#f5f0e4",
+  "spine_hash": "f5fa11b766841974d9a9e53531849e537fd79228",
+  "spine_src": "gen",
+  "spine_w": 90
+ },
+ "kfe9c57c875": {
+  "added": "2026-12-23",
+  "color": "#070f16",
+  "cover_ar": 0.6693,
+  "cover_sha1": "a74b5d3b2c55c9dcea4290e602fff0a3c65dce65",
+  "cover_src": "url:https://covers.openlibrary.org/b/id/10114653-L.jpg",
+  "spine_bg": "#050d13",
+  "spine_fg": "#759fb1",
+  "spine_hash": "96e7fab43e2f0a463ee956fb92f5e90d7452b629",
+  "spine_src": "gen",
+  "spine_w": 87
  },
  "kff260f7372": {
   "added": "2026-12-23",

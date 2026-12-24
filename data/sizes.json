@@ -839,9 +839,39 @@
   "pages": 333,
   "src": "openlibrary-search"
  },
+ "title:a-desolation-called-peace|martine": {
+  "fetched": "2026-12-23",
+  "pages": 496,
+  "src": "openlibrary-search"
+ },
+ "title:a-gentleman-in-moscow|towles": {
+  "fetched": "2026-12-23",
+  "pages": 511,
+  "src": "openlibrary-search"
+ },
+ "title:a-memory-called-empire|martine": {
+  "fetched": "2026-12-23",
+  "pages": 464,
+  "src": "openlibrary-search"
+ },
+ "title:ability-development-from-age-zero|suzuki": {
+  "fetched": "2026-12-23",
+  "pages": 96,
+  "src": "openlibrary-search"
+ },
  "title:after-the-flood|montag": {
   "fetched": "2026-12-23",
   "pages": 409,
+  "src": "openlibrary-search"
+ },
+ "title:all-these-worlds|taylor": {
+  "fetched": "2026-12-23",
+  "pages": 288,
+  "src": "openlibrary-search"
+ },
+ "title:american-turnaround|whitacre": {
+  "fetched": "2026-12-23",
+  "pages": 304,
   "src": "openlibrary-search"
  },
  "title:architects-of-memory|osborne": {
@@ -854,14 +884,53 @@
   "pages": 163,
   "src": "openlibrary-search"
  },
+ "title:autonomous|newitz": {
+  "fetched": "2026-12-23",
+  "pages": 300,
+  "src": "openlibrary-search"
+ },
+ "title:broken-stars|liu": {
+  "fetched": "2026-12-23",
+  "pages": 480,
+  "src": "openlibrary-search"
+ },
  "title:burning-paradise|wilson": {
   "fetched": "2026-12-23",
   "pages": 375,
   "src": "openlibrary-search"
  },
+ "title:call-sign-chaos|mattis": {
+  "fetched": "2026-12-23",
+  "pages": 320,
+  "src": "openlibrary-search"
+ },
+ "title:challenger|higginbotham": {
+  "fetched": "2026-12-23",
+  "pages": 568,
+  "src": "openlibrary-search"
+ },
+ "title:colony-one-mars|kilby": {
+  "fetched": "2026-12-23",
+  "pages": 240,
+  "src": "openlibrary-search"
+ },
+ "title:compulsory|wells": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
  "title:computing|ceruzzi": {
   "fetched": "2026-12-23",
   "pages": 216,
+  "src": "openlibrary-search"
+ },
+ "title:conquerors-pride|zahn": {
+  "fetched": "2026-12-23",
+  "pages": 397,
+  "src": "openlibrary-search"
+ },
+ "title:contact|sagan": {
+  "fetched": "2026-12-23",
+  "pages": 432,
   "src": "openlibrary-search"
  },
  "title:daemon|suarez": {
@@ -889,14 +958,63 @@
   "pages": 880,
   "src": "openlibrary-search"
  },
+ "title:eversion|reynolds": {
+  "fetched": "2026-12-23",
+  "pages": 153,
+  "src": "openlibrary-search"
+ },
+ "title:every-summer-after|fortune": {
+  "fetched": "2026-12-23",
+  "pages": 324,
+  "src": "openlibrary-search"
+ },
+ "title:every-tool-s-a-hammer|savage": {
+  "fetched": "2026-12-23",
+  "pages": 320,
+  "src": "openlibrary-search"
+ },
  "title:exiles|coile": {
   "fetched": "2026-12-23",
   "pages": 272,
   "src": "openlibrary-search"
  },
+ "title:exit-strategy|wells": {
+  "fetched": "2026-12-23",
+  "pages": 182,
+  "src": "openlibrary-search"
+ },
+ "title:falling-bodies|roanhorse": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
  "title:fearless|stroud": {
   "fetched": "2026-12-23",
   "pages": 256,
+  "src": "openlibrary-search"
+ },
+ "title:firefly-lane|hannah": {
+  "fetched": "2026-12-23",
+  "pages": 528,
+  "src": "openlibrary-search"
+ },
+ "title:forecasting|hyndman": {
+  "fetched": "2026-12-23",
+  "pages": 367,
+  "src": "openlibrary-search"
+ },
+ "title:fractal-noise|paolini": {
+  "fetched": "2026-12-23",
+  "pages": 332,
+  "src": "openlibrary-search"
+ },
+ "title:fugitive-telemetry|wells": {
+  "fetched": "2026-12-23",
+  "pages": 176,
+  "src": "openlibrary-search"
+ },
+ "title:functional-thinking|ford": {
+  "fetched": "2026-12-23",
+  "pages": 180,
   "src": "openlibrary-search"
  },
  "title:gravity-s-angels|swanwick": {
@@ -904,14 +1022,47 @@
   "pages": 326,
   "src": "openlibrary-search"
  },
+ "title:growing-object-oriented-software|freeman": {
+  "fetched": "2026-12-23",
+  "pages": 358,
+  "src": "openlibrary-search"
+ },
+ "title:hands-on-machine-learning|g-ron": {
+  "fetched": "2026-12-23",
+  "pages": 856,
+  "src": "openlibrary-search"
+ },
+ "title:home|wells": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:house-of-suns|reynolds": {
+  "fetched": "2026-12-23",
+  "pages": 512,
+  "src": "openlibrary-search"
+ },
+ "title:how-it-unfolds|corey": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
  "title:how-to-stop-time|haig": {
   "fetched": "2026-12-23",
   "pages": 336,
   "src": "openlibrary-search"
  },
+ "title:how-to-win-friends-and-influence|carnegie": {
+  "fetched": "2026-12-23",
+  "pages": 283,
+  "src": "openlibrary-search"
+ },
  "title:humankind|bregman": {
   "fetched": "2026-12-06",
   "pages": 480,
+  "src": "openlibrary-search"
+ },
+ "title:hyperion|simmons": {
+  "fetched": "2026-12-23",
+  "pages": 489,
   "src": "openlibrary-search"
  },
  "title:i-heard-there-was-a-secret-chord|levitin": {
@@ -923,9 +1074,19 @@
   "pages": 272,
   "src": "openlibrary-search"
  },
+ "title:ikigai|garc-a": {
+  "fetched": "2026-12-23",
+  "pages": 208,
+  "src": "openlibrary-search"
+ },
  "title:inaugural-addresses|graff": {
   "fetched": "2026-12-08",
   "pages": 438,
+  "src": "openlibrary-search"
+ },
+ "title:instant-pot-cookbook|chapin": {
+  "fetched": "2026-12-23",
+  "pages": 138,
   "src": "openlibrary-search"
  },
  "title:it-ain-t-over|kerns": {
@@ -938,9 +1099,23 @@
   "pages": 448,
   "src": "openlibrary-search"
  },
+ "title:just-out-of-jupiter-s-reach|okorafor": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:klara-and-the-sun|ishiguro": {
+  "fetched": "2026-12-23",
+  "pages": 330,
+  "src": "openlibrary-search"
+ },
  "title:lamb|moore": {
   "fetched": "2026-12-06",
   "pages": 440,
+  "src": "openlibrary-search"
+ },
+ "title:lessons-in-chemistry|garmus": {
+  "fetched": "2026-12-23",
+  "pages": 464,
   "src": "openlibrary-search"
  },
  "title:light-chaser|hamilton": {
@@ -948,9 +1123,39 @@
   "pages": 144,
   "src": "openlibrary-search"
  },
+ "title:make-your-own-neural-network|rashid": {
+  "fetched": "2026-12-23",
+  "pages": 222,
+  "src": "openlibrary-search"
+ },
+ "title:man-s-search-for-meaning|frankl": {
+  "fetched": "2026-12-23",
+  "pages": 192,
+  "src": "openlibrary-search"
+ },
+ "title:managing-the-unmanageable|mantle": {
+  "fetched": "2026-12-23",
+  "pages": 99999,
+  "src": "openlibrary-search"
+ },
  "title:many-worlds-in-one|vilenkin": {
   "fetched": "2026-12-23",
   "pages": 248,
+  "src": "openlibrary-search"
+ },
+ "title:maybe-someday|hoover": {
+  "fetched": "2026-12-23",
+  "pages": 560,
+  "src": "openlibrary-search"
+ },
+ "title:network-effect|wells": {
+  "fetched": "2026-12-23",
+  "pages": 333,
+  "src": "openlibrary-search"
+ },
+ "title:neural-networks|duval": {
+  "fetched": "2026-12-23",
+  "pages": 128,
   "src": "openlibrary-search"
  },
  "title:new-frontiers|bova": {
@@ -958,7 +1163,16 @@
   "pages": 334,
   "src": "openlibrary-search"
  },
+ "title:observer|lanza": {
+  "fetched": "2026-12-23",
+  "pages": 368,
+  "src": "openlibrary-search"
+ },
  "title:of-friction|lee": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:one-decisive-victory|haskell": {
   "fail": true,
   "retry_after": "2027-01-22"
  },
@@ -967,9 +1181,119 @@
   "pages": 358,
   "src": "openlibrary-search"
  },
+ "title:people-we-meet-on-vacation|henry": {
+  "fetched": "2026-12-23",
+  "pages": 432,
+  "src": "openlibrary-search"
+ },
+ "title:pines|crouch": {
+  "fetched": "2026-12-23",
+  "pages": 314,
+  "src": "openlibrary-search"
+ },
+ "title:pitch-anything|klaff": {
+  "fetched": "2026-12-23",
+  "pages": 225,
+  "src": "openlibrary-search"
+ },
+ "title:platform-decay|wells": {
+  "fetched": "2026-12-23",
+  "pages": 256,
+  "src": "openlibrary-search"
+ },
+ "title:python-for-data-analysis|mckinney": {
+  "fetched": "2026-12-23",
+  "pages": 508,
+  "src": "openlibrary-search"
+ },
+ "title:qed|feynman": {
+  "fetched": "2026-12-23",
+  "pages": 171,
+  "src": "openlibrary-search"
+ },
+ "title:rama-ii|clarke": {
+  "fetched": "2026-12-23",
+  "pages": 496,
+  "src": "openlibrary-search"
+ },
+ "title:rapport|wells": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:rendezvous-with-rama|clarke": {
+  "fetched": "2026-12-23",
+  "pages": 256,
+  "src": "openlibrary-search"
+ },
+ "title:revelation-space|reynolds": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:rogue-protocol|wells": {
+  "fetched": "2026-12-23",
+  "pages": 158,
+  "src": "openlibrary-search"
+ },
+ "title:sea-of-rust|cargill": {
+  "fetched": "2026-12-23",
+  "pages": 365,
+  "src": "openlibrary-search"
+ },
+ "title:service-model|tchaikovsky": {
+  "fetched": "2026-12-23",
+  "pages": 373,
+  "src": "openlibrary-search"
+ },
  "title:seveneves|stephenson": {
   "fetched": "2026-12-06",
   "pages": 861,
+  "src": "openlibrary-search"
+ },
+ "title:shards-of-earth|tchaikovsky": {
+  "fetched": "2026-12-23",
+  "pages": 560,
+  "src": "openlibrary-search"
+ },
+ "title:silent-sun|morris": {
+  "fetched": "2026-12-23",
+  "pages": 442,
+  "src": "openlibrary-search"
+ },
+ "title:slow-productivity|newport": {
+  "fetched": "2026-12-23",
+  "pages": 256,
+  "src": "openlibrary-search"
+ },
+ "title:slow-time-between-the-stars|scalzi": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:storytelling-with-data|knaflic": {
+  "fetched": "2026-12-23",
+  "pages": 288,
+  "src": "openlibrary-search"
+ },
+ "title:summers-at-the-saint|andrews": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:supernova-era|cixin": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:surely-you-re-joking-mr-feynman|feynman": {
+  "fetched": "2026-12-23",
+  "pages": 352,
+  "src": "openlibrary-search"
+ },
+ "title:system-collapse|wells": {
+  "fetched": "2026-12-23",
+  "pages": 203,
+  "src": "openlibrary-search"
+ },
+ "title:the-4-hour-body|ferriss": {
+  "fetched": "2026-12-23",
+  "pages": 587,
   "src": "openlibrary-search"
  },
  "title:the-ark|tomlinson": {
@@ -977,14 +1301,43 @@
   "pages": 352,
   "src": "openlibrary-search"
  },
+ "title:the-art-of-war|tzu": {
+  "fetched": "2026-12-23",
+  "pages": 92,
+  "src": "openlibrary-search"
+ },
+ "title:the-collapsing-empire|scalzi": {
+  "fetched": "2026-12-23",
+  "pages": 336,
+  "src": "openlibrary-search"
+ },
+ "title:the-consuming-fire|scalzi": {
+  "fetched": "2026-12-23",
+  "pages": 336,
+  "src": "openlibrary-search"
+ },
  "title:the-cybernetic-tea-shop|katz": {
   "fetched": "2026-12-06",
   "pages": 116,
   "src": "openlibrary-search"
  },
+ "title:the-daily-dad|holiday": {
+  "fetched": "2026-12-23",
+  "pages": 432,
+  "src": "openlibrary-search"
+ },
+ "title:the-deep-sky|kitasei": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
  "title:the-deluge|markley": {
   "fetched": "2026-12-23",
   "pages": 449,
+  "src": "openlibrary-search"
+ },
+ "title:the-demon-haunted-world|sagan": {
+  "fetched": "2026-12-23",
+  "pages": 472,
   "src": "openlibrary-search"
  },
  "title:the-dispossessed|guin": {
@@ -996,9 +1349,88 @@
   "pages": 240,
   "src": "openlibrary-search"
  },
+ "title:the-headspace-guide-to-meditation|puddicombe": {
+  "fetched": "2026-12-23",
+  "pages": 224,
+  "src": "openlibrary-search"
+ },
  "title:the-hilarious-world-of-depression|moe": {
   "fetched": "2026-12-23",
   "pages": 296,
+  "src": "openlibrary-search"
+ },
+ "title:the-hole|morris": {
+  "fetched": "2026-12-23",
+  "pages": 406,
+  "src": "openlibrary-search"
+ },
+ "title:the-holy-bible-english-standard|bibles": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-humans|haig": {
+  "fetched": "2026-12-23",
+  "pages": 142,
+  "src": "openlibrary-search"
+ },
+ "title:the-hunt-for-red-october|clancy": {
+  "fetched": "2026-12-23",
+  "pages": 479,
+  "src": "openlibrary-search"
+ },
+ "title:the-icarus-changeling|zahn": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-icarus-coda|zahn": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-icarus-job|zahn": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-icarus-needle|zahn": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-icarus-plot|zahn": {
+  "fetched": "2026-12-23",
+  "pages": 432,
+  "src": "openlibrary-search"
+ },
+ "title:the-icarus-twin|zahn": {
+  "fetched": "2026-12-23",
+  "pages": 434,
+  "src": "openlibrary-search"
+ },
+ "title:the-last-emperox|scalzi": {
+  "fetched": "2026-12-23",
+  "pages": 328,
+  "src": "openlibrary-search"
+ },
+ "title:the-last-letter-from-your-lover|moyes": {
+  "fetched": "2026-12-23",
+  "pages": 512,
+  "src": "openlibrary-search"
+ },
+ "title:the-left-hand-of-darkness|guin": {
+  "fetched": "2026-12-23",
+  "pages": 304,
+  "src": "openlibrary-search"
+ },
+ "title:the-long-game|leckie": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-making-of-a-manager|zhuo": {
+  "fetched": "2026-12-23",
+  "pages": 312,
+  "src": "openlibrary-search"
+ },
+ "title:the-manual|epictetus": {
+  "fetched": "2026-12-23",
+  "pages": 66,
   "src": "openlibrary-search"
  },
  "title:the-midnight-library|haig": {
@@ -1009,6 +1441,19 @@
  "title:the-nickel-boys|whitehead": {
   "fetched": "2026-12-23",
   "pages": 224,
+  "src": "openlibrary-search"
+ },
+ "title:the-object|calvert": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-pike-chronicles|hudson": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-remains-of-the-day|ishiguro": {
+  "fetched": "2026-12-23",
+  "pages": 253,
   "src": "openlibrary-search"
  },
  "title:the-ride-of-a-lifetime|iger": {
@@ -1025,6 +1470,24 @@
   "fail": true,
   "retry_after": "2027-01-05"
  },
+ "title:the-space-between-worlds|johnson": {
+  "fetched": "2026-12-23",
+  "pages": 336,
+  "src": "openlibrary-search"
+ },
+ "title:the-subtle-art-of-folding-space|chu": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-wandering-earth|cixin": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:the-wedding-people|espach": {
+  "fetched": "2026-12-23",
+  "pages": 384,
+  "src": "openlibrary-search"
+ },
  "title:the-yiddish-policemen-s-union|chabon": {
   "fetched": "2026-12-23",
   "pages": 428,
@@ -1035,9 +1498,28 @@
   "pages": 272,
   "src": "openlibrary-search"
  },
+ "title:these-burning-stars|jacobs": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:things-we-hide-from-the-light|score": {
+  "fetched": "2026-12-23",
+  "pages": 574,
+  "src": "openlibrary-search"
+ },
+ "title:things-we-never-got-over|score": {
+  "fetched": "2026-12-23",
+  "pages": 530,
+  "src": "openlibrary-search"
+ },
  "title:this-cursed-beautiful-land|gershkovich": {
   "fetched": "2026-12-23",
   "pages": 320,
+  "src": "openlibrary-search"
+ },
+ "title:thoughts-of-marcus-aurelius|aurelius": {
+  "fetched": "2026-12-23",
+  "pages": 317,
   "src": "openlibrary-search"
  },
  "title:time-enough-for-love|heinlein": {
@@ -1045,9 +1527,32 @@
   "pages": 589,
   "src": "openlibrary-search"
  },
+ "title:to-sleep-in-a-sea-of-stars|paolini": {
+  "fetched": "2026-12-23",
+  "pages": 880,
+  "src": "openlibrary-search"
+ },
+ "title:translation-state|leckie": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
+ "title:trap-line|zahn": {
+  "fail": true,
+  "retry_after": "2027-01-22"
+ },
  "title:truly|richie": {
   "fetched": "2026-12-23",
   "pages": 496,
+  "src": "openlibrary-search"
+ },
+ "title:verity|hoover": {
+  "fetched": "2026-12-23",
+  "pages": 341,
+  "src": "openlibrary-search"
+ },
+ "title:void|roth": {
+  "fetched": "2026-12-23",
+  "pages": 50,
   "src": "openlibrary-search"
  },
  "title:wakers|card": {
